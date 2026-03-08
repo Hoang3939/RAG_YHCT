@@ -1,0 +1,56 @@
+# ============================================
+# YHCT Pipeline Configuration
+# Pipeline Offline Số Hóa Sách Y Học Cổ Truyền
+# ============================================
+
+paths:
+  raw_dir: "data/raw"
+  markdown_dir: "data/markdown"
+  cleaned_dir: "data/cleaned"
+  chunks_dir: "data/chunks"
+  chroma_dir: "data/chroma_db"
+
+# Bước 2: Marker OCR
+marker:
+  force_ocr: true
+  use_llm: false                # Đặt true nếu đã cài Ollama + model
+  llm_service: "marker.services.ollama.OllamaService"
+  ollama_model: "qwen2.5:3b"
+  languages: ["vi", "zh"]
+  paginate_output: true
+
+# Bước 3: Làm sạch bằng Qwen2.5-VL-3B
+cleaning:
+  model_name: "Qwen/Qwen2.5-VL-3B-Instruct"
+  max_new_tokens: 4096
+  max_chars_per_chunk: 6000   # Kích thước chunk text (tăng = nhanh hơn, tốn VRAM hơn)
+  device: "cuda"
+  max_file_size_mb: 0.5       # Chỉ làm sạch các file dưới 500KB
+  # Giới hạn pixel để tiết kiệm VRAM trên RTX 3050
+  min_pixels: 200704    # 256 * 28 * 28
+  max_pixels: 802816    # 1024 * 28 * 28
+  # Bỏ qua các file part (trùng nội dung với file gốc)
+  skip_files:
+    - "[non-ocr] nam-y-nghiem-phuong-part-1"
+    - "[non-ocr] nam-y-nghiem-phuong-part-2"
+    - "[non-ocr] nam-y-nghiem-phuong-part-3"
+    - "[non-ocr] nam-y-nghiem-phuong-part-4"
+    - "[non-ocr] nam-y-nghiem-phuong-part-5"
+    - "[non-ocr] nam-y-nghiem-phuong-part-6"
+    - "[non-ocr] nam-y-nghiem-phuong-part-7"
+    - "[non-ocr] nam-y-nghiem-phuong-part-8"
+    - "[non-ocr] nam-y-nghiem-phuong-part-9"
+    - "[non-ocr] nam-y-nghiem-phuong-part-10"
+
+# Bước 4: Chunking
+chunking:
+  strategy: "recipe_based"    # recipe_based hoặc sliding_window
+  chunk_size: 1000            # cho sliding_window fallback
+  overlap: 200
+
+# Bước 5: Embedding + ChromaDB
+embedding:
+  model_name: "Qwen/Qwen3-Embedding-0.6B"
+  collection_name: "yhct_bai_thuoc"
+  distance_metric: "cosine"
+  batch_size: 8

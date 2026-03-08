@@ -1,0 +1,23 @@
+# ============================================
+# YHCT Pipeline - Dependencies
+# Python 3.10+ required
+# ============================================
+
+# ----- Bước 2: OCR & Số hóa -----
+marker-pdf[full]
+
+# ----- Bước 3: Làm sạch (Qwen2.5-VL-3B) -----
+transformers>=4.51.0
+accelerate
+qwen-vl-utils
+torch
+torchvision
+
+# ----- Bước 5: Embedding & Vector DB -----
+sentence-transformers>=2.7.0
+chromadb
+
+# ----- Pipeline utilities -----
+pyyaml
+tqdm
+Pillow
