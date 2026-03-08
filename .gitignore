@@ -23,8 +23,16 @@ Thumbs.db
 # Environment files
 .env
 .env.*
+!.env.example
 
 # Runtime outputs
+logs/
+
+# Data artifacts
+data/processed/
+data/vectorstore/
+storage/uploads/
+storage/exports/
 src/logs/
 src/data/markdown/
 src/data/cleaned/
@@ -32,6 +40,7 @@ src/data/chunks/
 src/data/chroma_db/
 
 # Raw data (keep folder only)
+data/raw/*
+!data/raw/.gitkeep
 src/data/raw/*
 !src/data/raw/.gitkeep
-
