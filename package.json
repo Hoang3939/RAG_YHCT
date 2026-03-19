@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "torch": "^0.2.7",
+    "transformer": "^1.2.8"
+  }
+}

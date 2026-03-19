@@ -1,0 +1,206 @@
+[
+  {
+    "id": "Bai 16 - Thuoc khang nam_chunk_0",
+    "text": "# Bài 16: THUỐC KHÁNG NẤM",
+    "metadata": {
+      "source": "Bai 16 - Thuoc khang nam",
+      "title": "Bài 16: THUỐC KHÁNG NẤM",
+      "chunk_index": 0,
+      "start_line": 2,
+      "end_line": 4,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 16 - Thuoc khang nam_chunk_1",
+    "text": "## MỤC TIÊU HỌC TẬP: Sau khi học xong bài này, sinh viên có khả năng:\n\n- 1. Trình bày được cơ chế tác dụng, tác dụng và độc tính của nhóm thuốc chống nấm toàn thân: amphotericin B, griseofulvin.\n- 2. Trình bày được cơ chế tác dụng, dược động học và độc tính của 3 thuốc trong nhóm azol.\n\nThành công của kháng sinh chống vi khuẩn và virus đã dẫn đến sự tăng đáng kể tỷ lệ nhiễm nấm. Nhiễm nấm thường được chia làm 2 loại, nhiễm nấm toàn thân và nhiễm nấm ngoài da, niêm mạc. Các thuốc chống nấm vì thế cũng được chia làm 2 loại, toàn thân và tại chỗ. Nhưng thực ra thuốc toàn thân cũng có tác dụng tại chỗ và ngược lại.",
+    "metadata": {
+      "source": "Bai 16 - Thuoc khang nam",
+      "title": "MỤC TIÊU HỌC TẬP: Sau khi học xong bài này, sinh viên có khả năng:",
+      "chunk_index": 1,
+      "start_line": 4,
+      "end_line": 11,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 16 - Thuoc khang nam_chunk_2",
+    "text": "## 1. THUỐC CHỐNG NẤM TOÀN THÂN",
+    "metadata": {
+      "source": "Bai 16 - Thuoc khang nam",
+      "title": "1. THUỐC CHỐNG NẤM TOÀN THÂN",
+      "chunk_index": 2,
+      "start_line": 11,
+      "end_line": 13,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 16 - Thuoc khang nam_chunk_3",
+    "text": "## 1.1. Amphotericin B\n\n1.1.1. Đặc điểm: Amphotericin được tìm ra từ năm 1956 (Gold) là một trong số 200 chất thuộc họ kháng sinh polyen macrolid, không tan trong nước, vì vậy thuốc tiêm dùng dưới dạng dịch treo.",
+    "metadata": {
+      "source": "Bai 16 - Thuoc khang nam",
+      "title": "1.1. Amphotericin B",
+      "chunk_index": 3,
+      "start_line": 13,
+      "end_line": 17,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 16 - Thuoc khang nam_chunk_4",
+    "text": "## 1.1.2. Tác dụng và cơ chế\n\nTác dụng trên các loại Candida albicans và Cryptococcus neoformans, Blastomyces dermatitidis, Histoplasma capsulatum, Coccidioides immitis, Aspergillus.\n\nAmphotericin B gắn vào ergosterol của vách tế bào nấm, tạo nên các ống dẫn làm rò rỉ các ion và các phân tử nhỏ từ trong tế bào nấm ra ngoài, gây chết tế bào. Sterol của vách tế bào nấm là ergosterol, còn sterol chính của vách vi khuẩn và tế bào người lại là cholesterol, vì vậy amphotericin B không có tác dụng diệt khuẩn và không độc với người.",
+    "metadata": {
+      "source": "Bai 16 - Thuoc khang nam",
+      "title": "1.1.2. Tác dụng và cơ chế",
+      "chunk_index": 4,
+      "start_line": 17,
+      "end_line": 23,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 16 - Thuoc khang nam_chunk_5",
+    "text": "### 1.1.3. Dược động học\n\nKhông hấp thu qua đường uống. Gắn vào protein huyết tương tới 95%, chủ yếu vào β-lipoprotein. Chỉ dùng đường truyền tĩnh mạch, thấm nhiều vào các mô gan, lách phổi, thận. Nồng độ trong dịch bao khớp bằng khoảng 2/3 nồng độ huyết tương, nhưng chỉ 2 -3% vào được dịch não tuỷ. Thời gian bán thải khoảng 15 ngày. Thải trừ chậm qua thận trong vài ngày.\n\n#### 1.1.4. Độc tính\n\n- Độc tính liên quan đến việc truyền thuốc: run, sốt, nôn, nhức đầu, hạ huyết áp. Cần giảm tốc độ truyền hoặc giảm liều. Có thể làm test bằng tiêm 1mg vào tĩnh mạch. Dùng thuốc hạ sốt, kháng histamin hoặc corticoid trước khi truyền.\n- Độc tính muộn:\n\nTổn thương ống thận, tăng urê-huyết (80%), toan huyết, tăng thải K<sup>+</sup>, Mg<sup>++</sup>. Truyền dung dịch NaCl 0,9% có thể làm giảm độc tính cho thận.\n\nNgoài ra có thể thấy bất thường test chức năng gan, thiếu máu do giảm sản xuất erythropoietin của thận.\n\n{1}------------------------------------------------",
+    "metadata": {
+      "source": "Bai 16 - Thuoc khang nam",
+      "title": "1.1.3. Dược động học",
+      "chunk_index": 5,
+      "start_line": 23,
+      "end_line": 38,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 16 - Thuoc khang nam_chunk_6",
+    "text": "## 1.1.5. Chế phẩm và liều lượng\n\n- Amphoterincin B (Fungizon) tiêm, truyền tĩnh mạch. Lọ 50 mg bột đông khô để pha thành dịch treo trong glucose 5%, truyền 0,5-0,6mg/kg trong 4 giờ.\n- Viên nén 100 mg. Ngậm (nấm miệng) hoặc uống (nấm ruột) 1-4 viên/ ngày.\n- Kem bôi 3%.",
+    "metadata": {
+      "source": "Bai 16 - Thuoc khang nam",
+      "title": "1.1.5. Chế phẩm và liều lượng",
+      "chunk_index": 6,
+      "start_line": 38,
+      "end_line": 44,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 16 - Thuoc khang nam_chunk_7",
+    "text": "### 1.2. Flucytosin",
+    "metadata": {
+      "source": "Bai 16 - Thuoc khang nam",
+      "title": "1.2. Flucytosin",
+      "chunk_index": 7,
+      "start_line": 44,
+      "end_line": 46,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 16 - Thuoc khang nam_chunk_8",
+    "text": "## 1.2.1. Đặc điểm\n\nFlucytosin (5-FC) được tìm ra năm 1957 trong khi nghiên cứu các thuốc chống ung thư (gần giống 5-FU). Flucytosin dễ tan trong nước, phổ kháng nấm hẹp hơn amphotericin B và không có tác dụng chống ung thư.",
+    "metadata": {
+      "source": "Bai 16 - Thuoc khang nam",
+      "title": "1.2.1. Đặc điểm",
+      "chunk_index": 8,
+      "start_line": 46,
+      "end_line": 50,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 16 - Thuoc khang nam_chunk_9",
+    "text": "## 1.2.2. Tác dụng và cơ chế\n\nChỉ có tác dụng trên Cryptococcus neoformans và vài loại Candida. Vì có tác dụng hiệp đồng với thuốc chống nấm khác nên thường được dùng phối hợp để tránh kháng thuốc.\n\nFlucytosin được nhập vào tế bào nấm nhờ enzym cytosin permease. Trong tế bào, 5-FC được chuyển thành 5-FU (5 fluorouracil), sau đó thành 5 fluorodeoxyuridin monophosphat (F-dUMP) ức chế tổng hợp DNA, và thành fluorouridin triphosphat (FUTP) ức chế tổng hợp RNA. Tế bào người và tế bào động vật có vú không chuyển được 5-FC thành 5-FU, vì thế 5-FC có tác dụng chọn lọc trên nấm.",
+    "metadata": {
+      "source": "Bai 16 - Thuoc khang nam",
+      "title": "1.2.2. Tác dụng và cơ chế",
+      "chunk_index": 9,
+      "start_line": 50,
+      "end_line": 56,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 16 - Thuoc khang nam_chunk_10",
+    "text": "## 1.2.3. Dược động học\n\nHấp thu dễ dàng qua đường tiêu hóa (>90%), đạt pic huyết tương sau 1-2 giờ, ít gắn vào protein huyết tương, thấm dễ vào các dịch trong cơ thể, vào dịch não tuỷ với nồng độ bằng 65-90% nồng độ huyết tương. Thải qua thận 80% dưới dạng không chuyển hoá. Thời gian bán thải là 3-6 giờ, ở người suy thận, có thể kéo dài tới 200 giờ.\n\n#### 1.2.4. Độc tính\n\nCó khả năng là vi khuẩn ruột đã chuyển hoá flucytosin thành hợp chất độc, gây ức chế tuỷ xương, dẫn đến thiếu máu, giảm bạch cầu, giảm tiểu cầu, rối loạn chức năng gan (5%) rối loạn tiêu hoá (nôn, tiêu chảy).",
+    "metadata": {
+      "source": "Bai 16 - Thuoc khang nam",
+      "title": "1.2.3. Dược động học",
+      "chunk_index": 10,
+      "start_line": 56,
+      "end_line": 64,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 16 - Thuoc khang nam_chunk_11",
+    "text": "## 1.2.5. Chế phẩm\n\nAncobon: viêm nang 250-500mg. Uống 100-150mg/kg/ngày chia làm 4 lần. Dùng phối hợp với amphotericin B (0,3mg/kg/ngày) để chữa nấm Candida.\n\nKhông dùng dạng tiêm.\n\n#### 1.3. Nhóm azol: Imidazol và Triazol",
+    "metadata": {
+      "source": "Bai 16 - Thuoc khang nam",
+      "title": "1.2.5. Chế phẩm",
+      "chunk_index": 11,
+      "start_line": 64,
+      "end_line": 72,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 16 - Thuoc khang nam_chunk_12",
+    "text": "### 1.3.1. Đặc điểm\n\nImidazol và triazol đều thuộc nhóm azol chống nấm, có cùng cơ chế và cùng phổ tác dụng. Triazol dùng đường toàn thân chậm bị chuyển hoá và ít tác dụng trên tổng hợp sterol của người hơn là imidazol. Vì vậy, các dẫn xuất mới đều phần lớn là từ triazol chứ không phải từ imidazol.\n\nViệc tìm ra azol (1980) là một bước tiến quan trọng trong nghiên cứu thuốc chống nấm.\n\n{2}------------------------------------------------\n\n![](_page_2_Picture_1.jpeg)",
+    "metadata": {
+      "source": "Bai 16 - Thuoc khang nam",
+      "title": "1.3.1. Đặc điểm",
+      "chunk_index": 12,
+      "start_line": 72,
+      "end_line": 82,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 16 - Thuoc khang nam_chunk_13",
+    "text": "X = C: Imidazol: ketoconazol, miconazol, clotrimazol X = N: Triazol: itraconazol, fluconazol\n\n#### Nhân triazol",
+    "metadata": {
+      "source": "Bai 16 - Thuoc khang nam",
+      "title": "X = C: Imidazol: ketoconazol, miconazol, clotrimazol X = N: Triazol: itraconazol, fluconazol",
+      "chunk_index": 13,
+      "start_line": 82,
+      "end_line": 86,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 16 - Thuoc khang nam_chunk_14",
+    "text": "## 1.3.2. Tác dụng và cơ chế\n\nPhổ tác dụng rộng, gồm: các loại Candida, Cryptococcus neoformans, Blastomyces dermatitidis, các bệnh nấm da.\n\nCác azol ức chế enzym cytochrom P450 của nấm nên làm giảm tổng hợp ergosterol của vách tế bào nấm, kìm hãm sự lớn lên và phát triển của nấm.",
+    "metadata": {
+      "source": "Bai 16 - Thuoc khang nam",
+      "title": "1.3.2. Tác dụng và cơ chế",
+      "chunk_index": 14,
+      "start_line": 86,
+      "end_line": 92,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 16 - Thuoc khang nam_chunk_15",
+    "text": "## 1.3.3. Dược động học, độc tính và áp dụng\n\nBa thuốc thường dùng của nhóm azol là:",
+    "metadata": {
+      "source": "Bai 16 - Thuoc khang nam",
+      "title": "1.3.3. Dược động học, độc tính và áp dụng",
+      "chunk_index": 15,
+      "start_line": 92,
+      "end_line": 96,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 16 - Thuoc khang nam_chunk_16",
+    "text": "## 1.3.3.1. Ketoconazol (Nizoral)\n\n- Uống dễ hấp thu, nhưng cần môi trường acid (nếu dùng cùng kháng H2 sẽ làm giảm hấp thu mạnh). Gắn vào protein huyết tương 84%, vào hồng cầu 15%, còn 1% ở dạng tự do. Thời gian bán thải tăng theo liều, uống 800mg thì t/2 = 7-8 giờ. Vào dịch não tuỷ bằng 1% liều dùng.\n- Độc tính: Khác fluconazol và itraconazol là ức chế cả cytochrom P450 của động vật có vú nên dẫn đến 2 hậu quả:\n- . Làm cản trở sinh tổng hợp hormon thượng thận, sinh dục, ở đàn ông gây chứng vú to, giảm tình dục; ở phụ nữ gây loạn kinh nguyệt, vô sinh.\n- . Làm tăng độc tính của thuốc kết hợp cùng chuyển hoá qua P450.\n\nNystatin là kháng sinh macrolid, tương tự amphotericin B cả về cấu trúc và cơ chế tác dụng, nhưng độc hơn nên chỉ để dùng ngoài vì không hấp thu qua da hoặc âm đạo.\n\nTác dụng điều trị các loại nấm Candida ở niêm mạng và kẽ da.\n\nNystatin (Mycostatin, Nilstrat), dạng pomat, kem bôi, thuốc bột, dạng phun, chứa 100.000 đơn vị/g. Bôi 2 - 3 lần/ngày × 7 ngày.",
+    "metadata": {
+      "source": "Bai 16 - Thuoc khang nam",
+      "title": "1.3.3.1. Ketoconazol (Nizoral)",
+      "chunk_index": 16,
+      "start_line": 96,
+      "end_line": 108,
+      "method": "recipe_based"
+    }
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_0",
+    "text": "# Bài 33: HISTAMIN VÀ THUỐC KHÁNG HISTAMIN\n\nMỤC TIÊU HỌC TẬP: Sau khi học xong bài này, sinh viên có khả năng:\n\n- 1. Nêu được vai trò sinh lý và bệnh lý của histamin\n- 2. Trình bày được cơ chế tác dụng, cách phân loại, chỉ định và độc tính của thuốc kháng histamin $H_1$.\n\n#### 1. HISTAMIN",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "Bài 33: HISTAMIN VÀ THUỐC KHÁNG HISTAMIN",
+      "chunk_index": 0,
+      "start_line": 2,
+      "end_line": 11,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_1",
+    "text": "### 1.1. Sinh tổng hợp và phân bố histamin\n\nHistamin là chất trung gian hóa học quan trọng có vai trò trong phản ứng viêm và dị ứng, trong sự bài tiết dịch vị và cũng có chức năng như chất dẫn truyền thần kinh và điều biến thần kinh, được tạo ra do sự khử carboxyl của histidin dưới sự xúc tác của decarboxylase. Do histamin tích điện dương nên dễ dàng liên kết với chất tích điện âm như protease, chondroitin sulfat, proteoglycan hoặc heparin tạo thành phức hợp không có tác dụng sinh học. Phức hợp này được dự trữ trong các hạt trong dưỡng bào, bạch cầu ưa base, tế bào niêm mạc dạ dày, ruột, tế bào thần kinh v.v... Da, niêm mạc, cây khí phế quản là những mô có nhiều dưỡng bào nên dự trữ nhiều histamin.",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "1.1. Sinh tổng hợp và phân bố histamin",
+      "chunk_index": 1,
+      "start_line": 11,
+      "end_line": 15,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_2",
+    "text": "## 1.2. Sự giải phóng histamin\n\nNhiều yếu tố kích thích sự giải phóng histamin, nhưng chủ yếu là do phản ứng kháng nguyên - kháng thể xảy ra trên bề mặt dưỡng bào. Khi có phản ứng kháng nguyên - kháng thể làm thay đổi tính thấm của màng tế bào với ion calci làm tăng calci đi vào trong nội bào, đồng thời tăng giải phóng calci từ kho dự trữ nội bào. Ca<sup>2+</sup> nội bào tăng làm vỡ các hạt dự trữ giải phóng histamin.\n\nÁnh sáng mặt trời, bỏng, nọc độc của côn trùng, morphin, D-tubocurarin làm tăng giải phóng histamin. Ngoài ra, một số yếu tố khác cũng được giải phóng trong phản ứng dị ứng như: yếu tố hoạt hóa tiểu cầu (PAF); các prostaglandin, bradykinin, leucotrien.",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "1.2. Sự giải phóng histamin",
+      "chunk_index": 2,
+      "start_line": 15,
+      "end_line": 21,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_3",
+    "text": "## 1.3. Chuyển hóa histamin\n\nHistamin có thể chuyển hóa qua 2 con đường khác nhau nhờ histaminase và N-methyltransferase tạo thành acid imidazol acetic và methyhistamin không có tác dụng sinh học.",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "1.3. Chuyển hóa histamin",
+      "chunk_index": 3,
+      "start_line": 21,
+      "end_line": 25,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_4",
+    "text": "## 1.4. Receptor của histamin\n\nHiện nay đã tìm thấy 4 receptor khác nhau của histamin là H<sub>1</sub>, H<sub>2</sub>, H<sub>3</sub> và H<sub>4</sub>. Sự phân bố số lượng receptor và chức năng của từng loại receptor rất khác nhau.\n\nKhi histamin gắn vào receptor H<sub>1</sub> sẽ làm tăng IP<sub>3</sub> (inositol 1,4,5-triphosphat) và diacylglycerol từ phospholipid. IP<sub>3</sub> làm tăng giải phóng calci từ lưới nội bào.\n\nDiacylglycerol (DAG) và calci làm hoạt hóa protein lipase C, protein kinase phụ thuộc Ca<sup>2+</sup>/calmodulin và phospholipase A<sub>2</sub> ở các tế bào đích khác nhau gây các phản ứng sinh học khác nhau.\n\nHistamin gắn vào receptor H<sub>2</sub> kích thích adenylcyclase làm hoạt hóa protein kinase phụ thuộc AMP<sub>v</sub> ở các tế bào đích gây nên phản ứng sinh học. Receptor H<sub>2</sub> có nhiều ở niêm mạc dạ dày, khi kích thích gây tăng tiết dịch vị acid (xin xem bài \"Thuốc chữa viêm loét dạ dày\"). Cimetidin, ranitidin, famotidin là những thuốc kháng trên receptor H<sub>2</sub>.\n\nReceptor H<sub>3</sub> là receptor trước synap, có mặt ở nút tận cùng neuron hệ histaminergic ở thần kinh trung ương, có vai trò điều hòa sinh tổng hợp và giải phóng histamin. Cũng giống receptor H<sub>1</sub>, H<sub>2</sub>, receptor H<sub>3</sub> là receptor cặp với protein G và được phân bố trong nhiều mô. Hiện nay đã tìm được một số chất chủ vận và đối kháng trên receptor H<sub>3</sub>: thioperamid, iodophenpropit, clobenpropit, Imipromidin, Burimamid.\n\nReceptor H<sub>4</sub> có mặt ở tế bào ưa acid, dưỡng bào, tế bào T và tế bào hình cây (dendritic cell). Thông qua receptor này histamin làm thay đổi hoá hướng động một số tế bào và sự sản xuất cytokin. Các chất đối kháng trên receptor H<sub>4</sub> đang nghiên cứu có tác dụng chống viêm in vivo và có tác dụng chống hen và viêm đại tràng trên mô hình động vật thực nghiệm.",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "1.4. Receptor của histamin",
+      "chunk_index": 4,
+      "start_line": 25,
+      "end_line": 39,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_5",
+    "text": "### 1.5. Tác dụng sinh học của histamin\n\n#### 1.5.1. Trên hê tim-mạch\n\n- Histamin làm giãn các mạch máu nhỏ, tiểu động mạch, mao mạch và tiểu tĩnh mạch làm giảm sức cản ngoại vi, giảm huyết áp và tăng cường dòng máu đến mô: thông qua receptor H<sub>1</sub> sự xuất hiện tác dụng nhanh, cường độ mạnh nhưng không kéo dài, còn đối với receptor H<sub>2</sub> sự xuất hiện tác dụng giãn mạch chậm, nhưng kéo dài.\n- Thông qua receptor H<sub>1</sub> histamin làm co tế bào nội mô mao mạch, tách sự kết gắn các tế bào nội mô làm bộc lộ màng cơ bản tạo thuận lợi cho sự thoát dịch và protein ra ngoại bào gây phù nề, nóng, đỏ, đau.\n- Trên tim: Histamin có tác dụng trực tiếp trên cơ tim và thần kinh nội tại làm tăng co bóp cả tâm nhĩ, tâm thất, chậm khử cực nút xoang và chậm dẫn truyền nhĩ thất.",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "1.5. Tác dụng sinh học của histamin",
+      "chunk_index": 5,
+      "start_line": 39,
+      "end_line": 47,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_6",
+    "text": "## 1.5.2. Trên khí phế quản - phổi:\n\nThông qua receptor H<sub>1</sub> histamin làm co cơ trơn khí phế quản, gây cơn hen. Ngoài ra, histamin còn gây xuất tiết niêm mạc khí phế quản, gây viêm phù nề niêm mạc và tăng tính thấm mao mạch phổi.\n\n#### 1.5.3. Trên hê tiêu hóa\n\nHistamin làm tăng tiết dịch acid thông qua receptor H<sub>2</sub>, làm tăng nhu động và bài tiết dịch ruột.\n\n#### 1.5.4. Co tron\n\n{2}------------------------------------------------\n\nỞ một số loài vật, histamin làm tăng co bóp cơ trơn tử cung, nhưng tử cung người, cơ trơn bàng quang, niệu đao, túi mật rất ít bị ảnh hưởng.",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "1.5.2. Trên khí phế quản - phổi:",
+      "chunk_index": 6,
+      "start_line": 47,
+      "end_line": 61,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_7",
+    "text": "### 1.5.5. Hệ bài tiết\n\nHistamin làm tăng bài tiết nước mắt, nước mũi, nước bọt, dịch tụy.",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "1.5.5. Hệ bài tiết",
+      "chunk_index": 7,
+      "start_line": 61,
+      "end_line": 65,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_8",
+    "text": "### 1.5.6. Trên hệ thần kinh\n\nKích thích đầu mút sợi thần kinh ngoại vi gây ngứa, đau. Trên thần kinh trung ương histamin gây giảm thân nhiệt, gây mất ngủ, có thể chán ăn, tăng tiết ADH. Tác dụng này thông qua cả 2 loại receptor H<sub>1</sub> và H<sub>2</sub>.",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "1.5.6. Trên hệ thần kinh",
+      "chunk_index": 8,
+      "start_line": 65,
+      "end_line": 69,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_9",
+    "text": "### 2. CÁC THUỐC KHÁNG HISTAMIN",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "2. CÁC THUỐC KHÁNG HISTAMIN",
+      "chunk_index": 9,
+      "start_line": 69,
+      "end_line": 71,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_10",
+    "text": "### 2.1. Cấu trúc - phân loại\n\nCó nhiều chất đối kháng chọn lọc trên 3 receptor khác nhau của histamin. Thuốc đối kháng H<sub>2</sub> receptor (xin đọc bài thuốc chữa viêm loét dạ dày). Các chất đối kháng H<sub>3</sub> đang trong giai đoạn nghiên cứu. Trong phạm vi bài này, chỉ giới thiệu thuốc đối kháng chọn lọc trên receptor H<sub>1</sub>.\n\n- **Thế hệ I:** gồm các thuốc có thể đi qua hàng rào máu não dễ dàng, có tác dụng trên receptor $H_1$ cả trung ương và ngoại vi, có tác dụng an thần mạnh, chống nôn và có tác dụng kháng cholinergic giống atropin.\n- **Thế hệ II:** gồm các thuốc rất ít đi qua hàng rào máu não, có thời gian bán thải dài, ít tác dụng trên $H_1$ trung ương, chỉ có tác dụng trên $H_1$ ngoại vi, không có tác dụng kháng cholinergic, không an thần và không có tác dụng chống nôn, chống say tàu xe.\n\nBảng 33.1: Liều lượng một số thuốc kháng histamin $H_1$\n\n| Dạng 33.1. Liều lượng một số thuốc kháng histamin $H_1$ |                 |                          |  |  |\n|--------------------------------------------------------------|-----------------|--------------------------|--|--|\n| Tên gốc                                                  | Tên biệt dược   | Liều lượng cho người lớn |  |  |\n|                                                        |                 | (mg)                     |  |  |\n| Thế hệ I                                                  |                 |                          |  |  |\n| - Alimemazin                                              | Allerlene       | 5 - 20                   |  |  |\n| - Brompheniramin                                           | Dimetan         | 4 - 12                   |  |  |\n| - Carbinoxamin                                             | Cardec          | 4 - 8                    |  |  |\n| - Clemastin                                                 | Tavist          | 1,3 - 2,7                |  |  |\n| - Clopheniramin                                             | Chlor-Trimeton | 4 - 12                   |  |  |\n| - Cyclizin                                                 | Marexin         | 50                       |  |  |\n| - Dimenhydrinat                                          | Dramamin        | 50 - 100                 |  |  |\n| - Dimethinden                                              | Fenistil        | 4                        |  |  |\n| - Diphenhydramin                                          | Benadryl        | 2,5 - 50                  |  |  |\n| - Hydroxyzin                                               | Atarax          | 25 - 100                  |  |  |\n| - Meclizin                                                 | Antivert         | 12,5 - 50                 |  |  |\n| - Promethazin                                              | Phenergan       | 10 - 25                   |  |  |\n| - Pyrilamin                                                | Nisaval         | 25 - 50                   |  |  |\n| Thế hệ II                                                |                 |                                                                    |\n| - Acrivastin                                              | Semprex         | 24; không dùng cho trẻ dưới<br>12 tuổi     |\n| - Astemizol                                                | Hismanal        | Có tác dụng không mong<br>muốn trên tim hiện không<br>được sử dụng |\n| - Cetirizin                                                | Zyrtec          | 5 - 10                    |  |  |\n| - Desloratadin (chất<br>chuyển hóa của<br>Loratadin) | Aerius*         | 5                        |  |  |\n| - Fexofenadin(chất<br>chuyển hóa của<br>terfenadin)  | Telfast         | 60                       |  |  |\n| - Loratadin                                                | Claritin        | 10                       |  |  |\n| - Mizolastin                                                | Mizollen        | 10                       |  |  |\n| Terfenadin                                                | Seldan          | Có tác dụng không mong<br>muốn trên tim hiện không<br>được sử dụng |\n\n#### 2.2. Tác dụng dược lý",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "2.1. Cấu trúc - phân loại",
+      "chunk_index": 10,
+      "start_line": 71,
+      "end_line": 110,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_11",
+    "text": "### 2.2.1. Tác dụng kháng histamin thực thụ\n\nThuốc kháng histamin $H_1$ ức chế có cạnh tranh với histamin tại receptor $H_1$ làm mất các tác dụng của histamin trên recetor. Khi dư thừa histamin, thì histamin đẩy chất đối kháng ra khỏi receptor, từ đó thuốc giảm hoặc hết tác dụng kháng histamin.\n\nĐể có tác dụng dược lý kéo dài, cần tìm chất vừa đối kháng cạnh tranh và không cạnh tranh, khi đó thuốc chậm bị đẩy khỏi receptor bởi histamin. Terfenadin, astemizol... có hai kiểu ức chế (có cạnh tranh và không cạnh tranh) với histamin tại receptor, nên tác dụng dài hơn nhưng do có nhiều tác dụng không mong muốn trên tim nên hai thuốc này hiện nay không được sử dụng.\n\nThuốc kháng $H_1$ có tác dụng dự phòng tốt hơn là chữa, vì khi histamin được giải phóng tạo hàng loạt phản ứng và sẽ giải phóng đồng thời các chất trung gian khác mà thuốc kháng $H_1$ không đối kháng được. Tác dụng của thuốc mạnh nhất ở cơ trơn phế quản, cơ trơn ruột. Thuốc cho kết quả không rõ rệt trong chữa hen hoặc chữa những bệnh tắc nghẽn phế quản. Cần phối hợp hai loại kháng $H_1$ và kháng $H_2$ để ức chế toàn vẹn sự hạ huyết áp do histamin gây nên.\n\n#### 2.2.2. Tác dụng khác\n\n- Trên thần kinh trung ương: Các thuốc kháng histamin thế hệ I có tác dụng ức chế thần kinh trung ương, làm dịu, giảm khả năng tập trung tư tưởng, ngủ gà, chóng mặt. Tác dụng ức chế receptor $H_1$ trung ương này có thể kéo theo tác dụng kháng cholinergic, làm tăng tác dụng làm dịu, giảm khả năng nhớ.\n\nMột số thuốc kháng $H_1$ thế hệ II, do tính ưa nước và có ái lực với receptor $H_1$ ngoại biên, nên ít qua hàng rào máu - não, và rất ít có tác dụng trung ương, ví dụ fexofenadin, loratidin...\n\nNhiều thuốc kháng $H_1$ thế hệ I như promethazin, dimenhydrinat, diphenhydramin...) có tác dụng kháng cholinergic ngay với liều điều trị và trong một số trường hợp phải chống chỉ định.\n\n- + Thay đổi hệ giao cảm: Promethazin ức chế receptor α-adrenergic, làm hạ huyết áp. Diphenhydramin, dexclopheniramin... ức chế thu hồi catecholamin, làm tăng tiềm lực tác dụng của catecholamin.\n- Chống say tàu xe — chống nôn: Do kháng cholinergic, an thần, chống nôn; tốt nhất là promethazin (có hiệu lực ngang scopolamin). Hiện nay diphenhydramin (Nautamin) và dimenhydrinat hay được dùng chống nôn trên lâm sàng.\n- Chống ho: Nhiều thuốc kháng $H_1$ chống được ho theo cơ chế ngoại biên do ức chế sự co phế quản gây phản xạ ho (promethazin, oxomemazin, doxylamin, dexclopheniramin...) nhưng hiệu lực kém thuốc chống ho trung tâm. Thuốc kháng $H_1$ làm tăng tiềm lực của thuốc giãn phế quản khác (như các amin cường giao cảm loại ephedrin).\n- Tác dụng khác:\n- + Kháng serotonin receptor tại vùng dưới đồi gây kích thích ăn ngon (cyproheptadin, doxylamin).\n- + Chống ngứa, gây tê (không có liên hệ với tác dụng kháng histamin), như mepyramin, diphenhydramin.",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "2.2.1. Tác dụng kháng histamin thực thụ",
+      "chunk_index": 11,
+      "start_line": 110,
+      "end_line": 133,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_12",
+    "text": "## 2.3. Tương tác thuốc\n\n| Thuốc dùng cùng kháng $H_1$ | Biểu hiện tác dụng                                                |\n|-----------------------------|-------------------------------------------------------------------|\n|                             | Làm tăng tác dụng<br>trung ương của thuốc<br>kháng H <sub>1</sub> |\n\n{5}------------------------------------------------\n\n| Thuốc kháng cholinergic:  - Loại atropin, scopolamin  - Thuốc an thần kinh (trừ butyroph enon)  - Thuốc chống trầm cảm loại ba vòng, ức chế MAO, thuốc chống Parkinson, dispyramid, thuốc chống co thắt | Làm tăng tác dụng<br>kháng cholinergic của<br>thuốc kháng H <sub>1</sub>      |\n|-----------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------|\n| Thuốc cường phó giao cảm và ức chế cholinesterase:  Ambenoniclorid, neostigminbromid, pyridostigminbromid, fluostigmin, paraoxon                                                                        | Đối kháng với tác dụng<br>kháng cholinergic của<br>thuốc kháng H <sub>1</sub> |",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "2.3. Tương tác thuốc",
+      "chunk_index": 12,
+      "start_line": 133,
+      "end_line": 145,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_13",
+    "text": "## 2.4. Tác dụng không mong muốn",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "2.4. Tác dụng không mong muốn",
+      "chunk_index": 13,
+      "start_line": 145,
+      "end_line": 147,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_14",
+    "text": "### 2.4.1. Do tác dụng trung ương\n\nThay đổi tuỳ theo từng cá thể, thường biểu hiện ức chế thần kinh (ngủ gà, khó chịu, giảm phản xạ, mệt), mất kết hợp vận động, chóng mặt. Những biểu hiện trên tăng mạnh nếu dùng thuốc kháng $H_1$ cùng rượu ethyl hoặc thuốc ức chế thần kinh trung ương. Cấm dùng khi lái xe, đang vận hành máy móc hoặc làm việc nơi nguy hiểm (trên cao).\n\nỞ một số người, tác dụng biểu hiện ở dạng kích thích (nhất là ở trẻ còn bú): Mất ngủ, dễ kích động, nhức đầu, có khi co giật nếu liều cao.\n\nĐể hạn chế tác dụng không mong muốn trên thần kinh trung ương có thể giảm liều hàng ngày hoặc dùng lúc chiều tối, hoặc dùng loại kháng $H_1$ thế hệ II.",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "2.4.1. Do tác dụng trung ương",
+      "chunk_index": 14,
+      "start_line": 147,
+      "end_line": 155,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_15",
+    "text": "## 2.4.2. Do tác dụng kháng cholinergic\n\nKhô miệng, hầu họng; khạc đờm khó; khó tiểu tiện, bí đái, liệt dương; rối loạn điều tiết thị giác, tăng áp lực trong mắt đặc biệt ở người có glôcôm góc đóng, đánh trống ngực; giảm tiết sữa.",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "2.4.2. Do tác dụng kháng cholinergic",
+      "chunk_index": 15,
+      "start_line": 155,
+      "end_line": 159,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_16",
+    "text": "## 2.4.3. Phản ứng quá mẫn và đặc ứng\n\nCó thể gặp quá mẫn nghiêm trọng sau khi dùng thuốc kháng $H_1$ bôi ngoài, nhất là khi có xước da. Có quá mẫn chéo giữa các loại kháng $H_1$. Biểu hiện ngoài da (ban đỏ, chàm) ngay cả khi uống hoặc tiêm, một phần được cắt nghĩa bởi vai trò là m giải phóng histamin của thuốc kháng $H_1$.",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "2.4.3. Phản ứng quá mẫn và đặc ứng",
+      "chunk_index": 16,
+      "start_line": 159,
+      "end_line": 163,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_17",
+    "text": "## 2.4.4. Tác dụng không mong muốn khác\n\n- Trên tim mạch: terfenadin, astemizol kéo dài khoảng QT có thể đưa đến hiện tượng xoắn đỉnh, hiện nay không dùng.\n- Không dung nạp, thay đổi huyết áp, rối loạn máu (thiếu máu tan máu, giảm bạch cầu, thoái hóa bạch cầu hạt) tăng nhạy cảm với ánh sáng.",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "2.4.4. Tác dụng không mong muốn khác",
+      "chunk_index": 17,
+      "start_line": 163,
+      "end_line": 168,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_18",
+    "text": "## 2.5. Chỉ định và chống chỉ định",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "2.5. Chỉ định và chống chỉ định",
+      "chunk_index": 18,
+      "start_line": 168,
+      "end_line": 170,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_19",
+    "text": "## 2.5.1.Chỉ định\n\n{6}------------------------------------------------\n\n- Thuốc kháng $H_1$ chỉ thuần tuý chữa triệu chứng mà không chữa được nguyên nhân gây ra dị ứng.\n\nThuốc không làm thay đổi phản ứng khán g nguyên - kháng thể; không đối kháng với những chất trung gian khác có vai trò rất quan trọng trong dị ứng, shock phản vệ, hen phế quản (như leucotrien). Như vậy, thuốc kháng $H_1$ hạn chế trong chữa hen, một số thuốc phòng được cơn hen (promethazin, clopheniramin, thiazinamin, diphenhydramin, clemasin...) có lẽ do kháng cholinergic. Kháng $H_1$ thế hệ II không kháng cholinergic như母亲pyramin dùng dư phòng co thắt phế quản khi tập luyện.\n\n- Thuốc kháng $H_1$ ít hiệu quả khi cần tác dụng nhanh và mạnh (phù thanh mô n, phản vệ có hệ thống).\n- * Chỉ định tốt nhất là:\n- Dị ứng: sổ mũi mùa, bệnh da dị ứng (mày đay cấp tính, phù nề ban đỏ; ngứa do dị ứng (như trong chàm); phù Quincke; ngứa do côn trùng đốt; dị ứng thuốc.\n- Bệnh huyết thanh.\n- Chỉ định khác: Chữa say tàu xe (promethazin, diphenhydramin, diphenhydrinat...); gây ngủ (promethazin); phối hợp với thuốc ho để làm tăng tác dụng chống ho; kích thích ăn ngon (doxylamin, cyproheptadin) hiện nay không dùng; dùng cùng thuốc kháng cholinergic để phòng tai biến do phản xạ khi thăm dò bằng nội soi hoặc khi phẫu thuật (như khi chọc màng phổi).",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "2.5.1.Chỉ định",
+      "chunk_index": 19,
+      "start_line": 170,
+      "end_line": 184,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]_chunk_20",
+    "text": "## 2.5.2. Chống chỉ định\n\n- + Liên quan tới tác dụng kháng cholinergic: Phì đại tuyến tiền liệt, glôcôm góc hẹp, nghẽn ống tiêu hóa và đường niệu, nhược cơ, khi dùng IMAO.\n- + Do tác dụng gây dị ứng của thuốc kháng histamin: Quá mẫn với thuốc; không dùng thuốc kháng $H_1$ ngoài da khi tổn thương da.\n- + Ở người có thai, không dùng cyclizin và dẫn xuất (có thể gây quái thai).\n- + Không dùng các thuốc thế hệ II như terfenadin, astemizol với erythromycin, ketoconazole, itraconazole.\n- + Khi lái tàu xe, vận hành máy móc.\n\n- 1. Trình bày vai trò sinh lý và bệnh lý của histamin.\n- 2. Trình bày đặc điểm dược động học, tác dụng của thuốc kháng histamin thế hệ I.\n- 3. Trình bày đặc điểm dược động học, tác dụng của thuốc kháng histamin thế hệ II.\n- 4. Trình bày các tác dụng không mong muốn và áp dụng điều trị của thuốc kháng histamin thế hệ I và thế hệ II.",
+    "metadata": {
+      "source": "Bai 33 - Histamin va khang Histamin [bacsihoasung.wordpress.com]",
+      "title": "2.5.2. Chống chỉ định",
+      "chunk_index": 20,
+      "start_line": 184,
+      "end_line": 196,
+      "method": "recipe_based"
+    }
+  }
+]

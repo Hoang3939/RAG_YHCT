@@ -1,0 +1,14 @@
+[
+  {
+    "id": "anh bia_chunk_0",
+    "text": "## DƯỢC LIỆU\n\n(SÁCH DÙNG ĐÀO TẠO DƯỢC SỸ TRUNG HỌC)\n\n![](https://example.com/page_0_Picture_3.jpeg)\n\n![](https://example.com/page_0_Picture_4.jpeg)",
+    "metadata": {
+      "source": "anh bia",
+      "title": "DƯỢC LIỆU",
+      "chunk_index": 0,
+      "start_line": 4,
+      "end_line": 11,
+      "method": "recipe_based"
+    }
+  }
+]

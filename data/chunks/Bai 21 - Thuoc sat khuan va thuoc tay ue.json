@@ -1,0 +1,218 @@
+[
+  {
+    "id": "Bai 21 - Thuoc sat khuan va thuoc tay ue_chunk_0",
+    "text": "# Bài 21: THUỐC SÁT KHUẨN - THUỐC TẨY UẾ\n\nMỤC TIÊU HỌC TẬP: Sau khi học xong bài này, sinh viên có khả năng:\n\n- 1. Phát biểu được định nghĩa thuốc sát khuẩn, chất tẩy uế. Tiêu chuẩn của một thuốc sát khuẩn lý tưởng.\n- 2. Trình bày được cơ chế tác dụng của các thuốc sát khuẩn thông thường\n- 3. Nêu được tác dụng, tác dụng ngoại ý (hoặc độc tính) và áp dụng trên lâm sàng của các thuốc sát khuẩn thông thường\n\n#### 1. ĐAI CƯƠNG",
+    "metadata": {
+      "source": "Bai 21 - Thuoc sat khuan va thuoc tay ue",
+      "title": "Bài 21: THUỐC SÁT KHUẨN - THUỐC TẨY UẾ",
+      "chunk_index": 0,
+      "start_line": 2,
+      "end_line": 12,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 21 - Thuoc sat khuan va thuoc tay ue_chunk_1",
+    "text": "### 1.1. Định nghĩa\n\n- Thuốc sát khuẩn, thuốc khử trùng (antiseptics) là thuốc có tác dụng ức chế sự phát triển của vi khuẩn cả in vitro và in vivo khi bôi trên bề mặt của mô sống (living tissue) trong những điều kiện thích hợp.\n- *Thuốc tẩy uế*, chất tẩy uế (disinfectants) là thuốc có tác dụng diệt khuẩn trên dụng cụ, đồ đạc, môi trường.",
+    "metadata": {
+      "source": "Bai 21 - Thuoc sat khuan va thuoc tay ue",
+      "title": "1.1. Định nghĩa",
+      "chunk_index": 1,
+      "start_line": 12,
+      "end_line": 17,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 21 - Thuoc sat khuan va thuoc tay ue_chunk_2",
+    "text": "### 1.2. Đặc điểm\n\n- Khác với kháng sinh hoặc các hóa trị liệu dùng đường toàn thân, các thuốc này ít hoặc không có độc tính đặc hiệu.\n- Tác dụng kháng khuẩn phụ thuộc nhiều vào nồng độ, nhiệt độ và thời gian tiếp xúc: nồng độ rất thấp có thể kích thích sự phát triển của vi khuẩn, nồng độ cao hơn có thể ức chế và nồng độ rất cao có thể diệt khuẩn.\n- Để làm vô khuẩn, có thể dùng các phương pháp khác:\n  - + Nhiệt độ\n- + Dung dịch không chịu nhiệt, có thể lọc qua màng có lỗ d = 0,22 micron, hoặc chiếu tia cực tím có bước sóng 254nm với liều khoảng 20 000 microwatt-sec/cm², hoặc chiếu tia δ, hoặc \"tiệt trùng\" lạnh (cho qua khí ethylene oxit hoặc ngâm trong dung dịch glutaraldehyde, rượu formaldehyde)",
+    "metadata": {
+      "source": "Bai 21 - Thuoc sat khuan va thuoc tay ue",
+      "title": "1.2. Đặc điểm",
+      "chunk_index": 2,
+      "start_line": 17,
+      "end_line": 25,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 21 - Thuoc sat khuan va thuoc tay ue_chunk_3",
+    "text": "# 1.3. Các thuốc sát khuẩn lý tưởng cần đạt được các tiêu chuẩn sau\n\n- Tác dụng ở nồng độ loãng\n- Không độc với mô hoặc làm hỏng dụng cụ\n- ổn định\n- Không làm mất màu hoặc không nhuộm màu\n\n{1}------------------------------------------------\n\n#### SÁCH DÙNG CHO SINH VIÊN HỆ BÁC SĨ ĐA KHOA\n\n- Không mùi\n- Tác dụng nhanh ngay cả khi có mặt protein lạ, dịch dính viêm\n- Rễ\n\nHiện chưa có chất nào đạt được!",
+    "metadata": {
+      "source": "Bai 21 - Thuoc sat khuan va thuoc tay ue",
+      "title": "1.3. Các thuốc sát khuẩn lý tưởng cần đạt được các tiêu chuẩn sau",
+      "chunk_index": 3,
+      "start_line": 25,
+      "end_line": 42,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 21 - Thuoc sat khuan va thuoc tay ue_chunk_4",
+    "text": "### 1.4. Phân loại theo cơ chế tác dụng\n\n- Oxy hóa: H₂O₂, phức hợp có clo, KMnO₄\n- Alkyl hóa: Ethylenoxit, Formaldehyde, Glutaraldehyde\n- Làm biến chất protein: cồn, phức hợp phenol, iod, kim loại nặng\n- Chất điện hoạt: các phức hợp amino bậc 4\n- Ion hóa cation: chất nhuộm\n- Chất gây tổn thương màng: clorhexidine",
+    "metadata": {
+      "source": "Bai 21 - Thuoc sat khuan va thuoc tay ue",
+      "title": "1.4. Phân loại theo cơ chế tác dụng",
+      "chunk_index": 4,
+      "start_line": 42,
+      "end_line": 51,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 21 - Thuoc sat khuan va thuoc tay ue_chunk_5",
+    "text": "### 1.5. Nguyên tắc dùng thuốc sát khuẩn",
+    "metadata": {
+      "source": "Bai 21 - Thuoc sat khuan va thuoc tay ue",
+      "title": "1.5. Nguyên tắc dùng thuốc sát khuẩn",
+      "chunk_index": 5,
+      "start_line": 51,
+      "end_line": 53,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 21 - Thuoc sat khuan va thuoc tay ue_chunk_6",
+    "text": "# 1.5.1. Ở da lành\n\n- Rửa sạch chất nhờn\n- Bôi thuốc sát khuẩn",
+    "metadata": {
+      "source": "Bai 21 - Thuoc sat khuan va thuoc tay ue",
+      "title": "1.5.1. Ở da lành",
+      "chunk_index": 6,
+      "start_line": 53,
+      "end_line": 58,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 21 - Thuoc sat khuan va thuoc tay ue_chunk_7",
+    "text": "### 1.5.2. Trên vết thương\n\n- Đo pH ở chỗ cần bôi. Xác định vi khuẩn (nếu cần)\n- Làm sạch vết thương\n- Rửa bằng nước diệt khuẩn\n- Bôi thuốc tùy theo pH vết thương",
+    "metadata": {
+      "source": "Bai 21 - Thuoc sat khuan va thuoc tay ue",
+      "title": "1.5.2. Trên vết thương",
+      "chunk_index": 7,
+      "start_line": 58,
+      "end_line": 65,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 21 - Thuoc sat khuan va thuoc tay ue_chunk_8",
+    "text": "# 2. CÁC THUỐC SÁT KHUẨN THÔNG THƯỜNG\n\n#### 2.1. Cồn\n\nThường dùng cồn ethyl (C₂H₅OH) và isopropyl (isopropanol) 60 - 70%. Tác dụng giảm khi độ cồn <60% và >90%.\n\nCơ chế: gây biến chất protein\n\nTác dụng: diệt khuẩn, nấm bệnh, siêu vi. Không tác dụng trên bào tử.\n\nDùng riêng hoặc phối hợp với tác nhân diệt khuẩn khác. Ở nồng độ thấp cồn có thể được sử dụng như các cơ chất cho một số vi khuẩn, nhưng ở nồng độ cao các phản ứng khử hydro sẽ bị ức chế.",
+    "metadata": {
+      "source": "Bai 21 - Thuoc sat khuan va thuoc tay ue",
+      "title": "2. CÁC THUỐC SÁT KHUẨN THÔNG THƯỜNG",
+      "chunk_index": 8,
+      "start_line": 65,
+      "end_line": 77,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 21 - Thuoc sat khuan va thuoc tay ue_chunk_9",
+    "text": "### 2.2. Nhóm halogen\n\n#### 2.2.1. Iod\n\n{2}------------------------------------------------\n\n- Cơ chế: Iod làm kết tủa protein và oxy hóa các enzim chủ yếu theo nhiều cơ chế: phản ứng với các nhóm NH, SH, phenol, các carbon của các acid béo không bão hòa, làm ngăn cản tao màng vi khuẩn.\n- Iod có tác dụng diệt khuẩn nhanh trên nhiều vi khuẩn, virus và nấm bệnh. Dung dịch 1: 20.000 có tác dụng diệt khuẩn trong 1 phút, diệt bào tử trong 15 phút và tương đối ít độc với mô.\n- Chế phẩm và cách dùng:\n\nIod được dùng như thuốc sát khuẩn và tẩy uế.\n\n- + Cồn iod: có iod 2% + kali iodid 2,4% (để làm iod dễ tan) + cồn 44 -50%. Nhược điểm là hơi kích ứng da, sót và nhuộm màu da.\n- + Povidon iod, là \"chất dẫn iod\" (iodophore), chế tạo bằng cách tạo phức iod với polyvinyl pyrolidon. Iod sẽ được giải phóng từ từ. Hiện được dùng nhiều vì vững bền hơn cồn iod ở nhiệt độ môi trường, ít kích ứng mô, ít ăn mòn kim loại. Tuy nhiên giá thành đắt. Với vết thương mở, do độc với nguyên bào sợi (fibroblast) nên có thể làm chậm lành.\n\nChế phẩm:\n\n- Betadin\n- Povidon\n\n#### 2.2.2. Clo\n\n- Tác dụng và cơ chế: clo nguyên tố phản ứng với nước tạo thành acid hypochlorite (HOCl). Cơ chế diệt khuẩn còn chưa rõ.\n- + Có thể HOCl giải phóng oxy mới sinh ra để oxy hóa các thành phần chủ yếu của nguyên sinh chất:\n\n$${}_2$$\nHOCl = $$H_2$$ O + $$Cl_2$$ + $$O$$ ↑\n\n- + Hoặc, Cl kết hợp với protein của màng tế bào để tạo thành phức hợp $$N\\,$$ Clo làm gián đoạn chuyển hóa màng tế bào.\n- + Hoặc, oxy hóa nhóm $$\\gamma$$ H của một số enzym làm bất hoạt không hồi phục.\n\nTác dụng ở pH trung tính hoặc acid nhẹ (tối ưu là 5) ở nồng độ 0,25 ppm (phần triệu) Clo có tác dụng diệt khuẩn trên nhiều chủng, trừ vi khuẩn lao có sức đề kháng 500 lần mạnh hơn.\n\nClo không còn được dùng như một thuốc sát khuẩn vì có tác dụng kích ứng và bị mất hoạt tính bởi các chất hữu cơ do chúng dễ kết hợp với các chất hữu cơ. Tuy nhiên, nó còn được dùng nhiều làm thuốc tẩy uế và khử trùng nước vì rẻ.\n\n- Các chế phẩm:\n- . Cloramin: là các dẫn xuất Cl N của sulfonamid, dẫn xuất guanidin, phức hợp N dị vòng, chứa 25 - 29% Clo. Tác dụng kéo dài, ít kích ứng mô, nhưng yếu.\n\n{3}------------------------------------------------\n\nThường dùng Cloramin T (Na-p-toluene sulfon cloramide), dung dịch 1-2% để rửa vết thương.\n\n. Halazon (acetic acid p-dichloro sulfamidobenzoic): viên 4mg đủ sát khuẩn cho 1 lít nước, uống được sau 30 phút.",
+    "metadata": {
+      "source": "Bai 21 - Thuoc sat khuan va thuoc tay ue",
+      "title": "2.2. Nhóm halogen",
+      "chunk_index": 9,
+      "start_line": 77,
+      "end_line": 121,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 21 - Thuoc sat khuan va thuoc tay ue_chunk_10",
+    "text": "### 3. CÁC CHẤT OXY HÓA\n\nThường dùng peroxyd hydro (H₂O₂, nước oxy già), thuốc tím (KMnO₄). Do có tác dụng oxy hóa, tạo gốc tự do, nên các thuốc này làm tổn hại màng vi khuẩn, ADN và một số thành phần chủ yếu khác của tế bào.\n\nNước oxy già 3-6% có tác dụng diệt khuẩn và virus, nồng độ cao hơn (10 - 25%) diệt được bào tử. Khi tiếp xúc với mô sẽ giải phóng oxy phân tử. Không thấm vào mô nên chỉ dùng để súc miệng và rửa các vết thương, các bộ phận giả. Catalase làm bất hoạt thuốc.\n\nNước oxy già độc với nguyên bào sợi nên có thể làm chậm liền sẹo vết thương. Không được dùng $H_2O_2$ dưới áp lực để rửa các vết thương sâu có rách nát vì có thể tạo hơi ở dưới da.\n\n- Thuốc tím: với nồng độ 1:10.000, có tác dụng diệt nhiều loại vi khuẩn trong 1 giờ. Nồng độ cao hơn dễ kích ứng da. Thường dùng rửa các vết thương ngoài da có rỉ nước.",
+    "metadata": {
+      "source": "Bai 21 - Thuoc sat khuan va thuoc tay ue",
+      "title": "3. CÁC CHẤT OXY HÓA",
+      "chunk_index": 10,
+      "start_line": 121,
+      "end_line": 131,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 21 - Thuoc sat khuan va thuoc tay ue_chunk_11",
+    "text": "### 4. CÁC KIM LOAI NĂNG\n\nMọi kim loại nặng đều có tác dụng diệt khuẩn. Thường dùng là Hg, Ag.",
+    "metadata": {
+      "source": "Bai 21 - Thuoc sat khuan va thuoc tay ue",
+      "title": "4. CÁC KIM LOAI NĂNG",
+      "chunk_index": 11,
+      "start_line": 131,
+      "end_line": 135,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 21 - Thuoc sat khuan va thuoc tay ue_chunk_12",
+    "text": "## 4.1. Thuỷ ngân\n\n- Tác dụng và cơ chế: ion Hg<sup>++</sup> làm kết tủa protein và ức chế các enzym mang gốc SH. Vì vậy các vi khuẩn bị ức chế bởi Hg, có thể hoạt động trở lại khi tiếp xúc với các phức hợp có nhóm SH. Thuỷ ngân hữu cơ có tác dụng kìm khuẩn và yếu hơn cồn, kém độc hơn Hg vô cơ.\n- Chế phẩm: Thuốc đỏ (mercurochrom) dung dịch 2%, chỉ dùng bôi ngoài da.\n\nKhông nên bôi diện rộng ở vùng đã mất da.\n\nKhông được uống, có thể gây độc cho ống thận.\n\nDùng thân trong ở trẻ sơ sinh.\n\n#### 4.2. Bac\n\n- Tác dụng và cơ chế: Bạc ion kết tủa protein và ngăn cản các hoạt động chuyển hóa cơ bản của tế bào vi khuẩn. Các dung dịch muối bạc vô cơ có tác dụng sát khuẩn.\n- Các chế phẩm:\n- . Bạc nitrat dung dịch 1% dùng nhỏ mắt cho trẻ mới đẻ, chống được bệnh lậu cầu gây viêm mắt. Hiện đang thay thế bằng pomat kháng sinh.\n\n{4}------------------------------------------------\n\n- . Bạc Sulfadiazin 1% dưới dạng kem bôi chữa bỏng, làm giải phóng từ từ cả bạc và sulfadiazin, có tác dụng diệt khuẩn tốt và làm giảm đau. Bôi diện rộng và kéo dài, đôi khi có thể gây giảm bạch cầu.\n- . Các chế phẩm bạc dưới dạng keo (collargol, protargol, arg yrol) có tác dụng kìm khuẩn tốt, ít gây thương tổn cho mô. Chế phẩm chứa 20% bạc dùng sát khuẩn niêm mạc. Thuốc bị huỷ bởi ánh sáng nên phải để trong lọ mầu.\n\nMọi chế phẩm bạc dùng lâu gây chứng nhiễm bạc (argyrism).\n\n#### 5. XÀ PHÒNG\n\nXà phòng là chất điện hoạt loại anion, thường là các muối Na hoặc K của một số acid béo. Vì NaOH và KOH là các base mạnh trong khi phần lớn acid béo lại là các acid yếu, vì vậy các xà phòng khi tan trong nước đều là các base mạnh (pH 8.0 - 10.0), dễ kích ứng da (pH của da = 5.5 - 6.5). Một số xà phòng được sản xuất với pH = 7.\n\nCác xà phòng loại bỏ trên bề mặt da các chất bẩn, các chất xuất tiết, biểu mô tróc vẩy và mọi vi khuẩn chứa trong đó. Để làm tăng tác dụng sát khuẩn của xà phòng, một số chất diệt khuẩn đã được cho thêm vào như hexaclorophan, phenol, carbanilid, là những chất sẽ trình bày ở dưới.",
+    "metadata": {
+      "source": "Bai 21 - Thuoc sat khuan va thuoc tay ue",
+      "title": "4.1. Thuỷ ngân",
+      "chunk_index": 12,
+      "start_line": 135,
+      "end_line": 165,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 21 - Thuoc sat khuan va thuoc tay ue_chunk_13",
+    "text": "### 6. CÁC HƠP CHẤT CHỨA PHENOL\n\nPhenol được Lister dùng đầu tiên từ năm 1867 để tiệt khuẩn. Do làm biến chất protein và kích ứng da nên độc, chỉ dùng để tẩy uế. Ngày nay dùng các chất thay thế.",
+    "metadata": {
+      "source": "Bai 21 - Thuoc sat khuan va thuoc tay ue",
+      "title": "6. CÁC HƠP CHẤT CHỨA PHENOL",
+      "chunk_index": 13,
+      "start_line": 165,
+      "end_line": 169,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 21 - Thuoc sat khuan va thuoc tay ue_chunk_14",
+    "text": "### 6.1. Hexaclorophen\n\nLà chất kìm khuẩn mạnh.\n\nXà phòng và chất tẩy uế chứa 3% hexaclorophen có tác dụng kìm khuẩn mạnh và lâu bền vì giữ lại ở lớp sừng của da. Nhưng dùng nhiều lần có thể bị nhiễm độc, nhất là ở trẻ nhỏ.",
+    "metadata": {
+      "source": "Bai 21 - Thuoc sat khuan va thuoc tay ue",
+      "title": "6.1. Hexaclorophen",
+      "chunk_index": 14,
+      "start_line": 169,
+      "end_line": 175,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 21 - Thuoc sat khuan va thuoc tay ue_chunk_15",
+    "text": "### 6.2. Carbanilid và Salicylanilid\n\nHiện dùng thay thế hexaclorophen trong \"xà phòng sát khuẩn\".\n\nDùng thường xuyên xà phòng này có thể làm giảm mùi của cơ thể do ngăn ngừa được sự phân huỷ của vi khuẩn với các chất hữu cơ cho trong mồ hôi.\n\nCác loại xà phòng này có thể gây dị ứng hoặc mẫn cảm với ánh sáng.\n\n#### 6.3. Clohexidin\n\nLà dẫn xuất của biguanid, có tác dụng làm phá vỡ màng bào tương của vi khuẩn, đặc biệt là chủng gram (+). Dùng trong \"xà phòng sát khuẩn\", nước súc miệng. Dung dịch 4% dùng rửa vết thương. Thuốc có thể được giữ lại lâu ở da nên tác dụng kìm khuẩn kéo dài. Tuy nhiên ít độc với người vì không kích ứng và không hấp thu qua da và niêm mạc lành.",
+    "metadata": {
+      "source": "Bai 21 - Thuoc sat khuan va thuoc tay ue",
+      "title": "6.2. Carbanilid và Salicylanilid",
+      "chunk_index": 15,
+      "start_line": 175,
+      "end_line": 187,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 21 - Thuoc sat khuan va thuoc tay ue_chunk_16",
+    "text": "# CÂU HỎI TƯ LƯƠNG GIÁ\n\n{5}------------------------------------------------",
+    "metadata": {
+      "source": "Bai 21 - Thuoc sat khuan va thuoc tay ue",
+      "title": "CÂU HỎI TƯ LƯƠNG GIÁ",
+      "chunk_index": 16,
+      "start_line": 187,
+      "end_line": 191,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 21 - Thuoc sat khuan va thuoc tay ue_chunk_17",
+    "text": "# DƯỢC LÝ HỌC 2007 - ĐẠI HỌC Y HÀ NỘI SÁCH DÙNG CHO SINH VIÊN HỆ BÁC SĨ ĐA KHOA\n\n- 1. Phát biểu định nghĩa về thuốc kháng sinh, thuốc sát khuẩn và thuốc tẩy uế.\n- 2. Kể cả tiêu chuẩn của một thuốc sát khuẩn lý tưởng và nguyên tắc dùng thuốc sát khuẩn\n- 3. Trình bày cơ chế tác dụng và phân tích ưu nhược điểm của các thuốc sát khuẩn: cồn, iod, clo.",
+    "metadata": {
+      "source": "Bai 21 - Thuoc sat khuan va thuoc tay ue",
+      "title": "DƯỢC LÝ HỌC 2007 - ĐẠI HỌC Y HÀ NỘI SÁCH DÙNG CHO SINH VIÊN HỆ BÁC SĨ ĐA KHOA",
+      "chunk_index": 17,
+      "start_line": 191,
+      "end_line": 196,
+      "method": "recipe_based"
+    }
+  }
+]

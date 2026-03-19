@@ -1,0 +1,830 @@
+{0}------------------------------------------------
+
+# Bài 14: THUỐC KHÁNG SINH KHÁNG KHUẨN
+
+# MỤC TIÊU HỌC TẬP: Sau khi học xong bài này, sinh viên có khả năng:
+
+- 1. Phát biểu được định nghĩa kháng sinh, tác dụng kìm khuẩn và diệt khuẩn
+- 2. Trình bày được cơ chế tác dụng, áp dụng điều trị và phân loại của nhóm β lactam
+- 3. Nêu được cơ chế tác dụng, áp dụng điều trị và độc tính của nhóm aminoglycosid
+- 4. Trình bày được cơ chế tác dụng, độc tính và áp dụng điều trị của kháng sinh nhóm cloramphenicol, tetracyclin, lincosamid & macrolid, quinolon 5-nitro-imidazol, dẫn xuất nitrofurantoin và sulfamid.
+- 5. Trình bày được những nguyên tắc sử dụng kháng sinh an toàn và hợp lý
+- 6. Phân tích được những nguyên nhân gây thất bại trong việc dùng kháng sinh và cách khắc phục
+
+## 1. ĐẠI CƯƠNG
+
+### 1.1. Định nghĩa
+
+Kỷ nguyên hiện đại của hóa trị liệu kháng khuẩn được bắt đầu từ việc tìm ra sulfonamid (Domagk, 1936), "Thời kỳ vàng son" của kháng sinh bắt đầu từ khi sản xuất penicillin để dùng trong lâm sàng (1941). Khi đó, "kháng sinh được coi là những chất do vi sinh vật tiết ra (vi khuẩn, vi nấm), có khả năng kìm hãm sự phát triển của vi sinh vật khác".
+
+Về sau, với sự phát triển của khoa học, người ta đã
+
+- Có thể tổng hợp, bán tổng hợp các kháng sinh tự nhiên (cloramphenicol)
+- Tổng hợp nhân tạo các chất có tính kháng sinh: sulfamid, quinolon
+- Chiết xuất từ vi sinh vật những chất diệt được tế bào ung thư (actinomycin)
+
+Vì thế định nghĩa kháng sinh đã được thay đổi: "Kháng sinh là những chất do vi sinh vật tiết ra hoặc những chất hóa học bán tổng hợp, tổng hợp, với nồng độ rất thấp, có khả năng đặc hiệu kìm hãm sự phát triển hoặc diệt được vi khuẩn"
+
+### 1.2. Cơ chế tác dụng của kháng sinh
+
+Sơ đồ dưới đây chỉ rõ vị trí và cơ chế tác dụng chính của các kháng sinh trên vi khuẩn:
+
+{1}------------------------------------------------
+
+![](_page_1_Picture_1.jpeg)
+
+Hình 14.1. Sơ đồ cơ chế tác động của các họ kháng sinh chính
+
+![](_page_1_Picture_3.jpeg)
+
+{2}------------------------------------------------
+
+Hình 14.2. Các kháng sinh ức chế quá trình tổng hợp protein
+
+![](_page_2_Picture_2.jpeg)
+
+- 1. Ức chế tảo cầu peptid (Cloramphenicol)
+- 2. Ngăn cản chuyển động chuyển đoạn của ribosom theo ARN<sub>m</sub> (Erythromycin)
+- 3. Ngăn cản sự gắn kết của ARN, vào phức hợp ribosom ARN, (Tetracyclin)
+- 4. Làm thay đổi hình dạng 30S mã hóa trên ARN<sub>m</sub> nên đọc nhằm (Streptomycin)
+
+Hình 14.3. Vị trí tác dụng của kháng sinh ức chế tổng hợp protein
+
+## 1.3. Phổ kháng khuẩn
+
+Do kháng sinh có tác dụng theo cơ chế đặc hiệu nên mỗi kháng sinh chỉ có tác dụng trên một số chủng vi khuẩn nhất định, gọi là phổ kháng khuẩn của kháng sinh
+
+## 1.4. Tác dụng trên vi khuẩn
+
+Kháng sinh ức chế sự phát triển của vi khuẩn, gọi là *kháng sinh kìm khuẩn*; kháng sinh huỷ hoại vĩnh viễn được vi khuẩn gọi là *kháng sinh diệt khuẩn*. Tác dụng kìm khuẩn và diệt khuẩn thường phụ thuộc vào nồng độ
+
+Nồng độ diệt khuẩn tối thiểu (MBC)
+
+{3}------------------------------------------------
+
+Nồng độ kìm khuẩn tối thiểu (MIC)
+
+Khi tỷ lệ > 4, kháng sinh có tác dụng kìm khuẩn. Khi tỷ lệ gần bằng 1, kháng sinh được xếp vào loại diệt khuẩn.
+
+### 1.5. Phân loại
+
+Các kháng sinh được phân loại theo cấu trúc hóa học, từ đó chúng có chung một cơ chế tác dụng và phổ kháng khuẩn tương tự. Mặt khác, trong cùng một họ kháng sinh, tính chất dược động học và sự dung nạp thường khác nhau, và đặc điểm về phổ kháng khuẩn cũng không hoàn toàn giống nhau, vì vậy cũng cần phân biệt các kháng sinh trong cùng một họ
+
+Một số nhóm (hoặc nhóm) kháng sinh chính:
+
+- Nhóm β lactam (các penicillin và các cephalosporin)
+- Nhóm aminosid hay aminoglycosid
+- Nhóm cloramphenicol
+- Nhóm tetracyclin
+- Nhóm macrolid và lincosamid
+- Nhóm quinolon
+- Nhóm 5-nitro-imidazol
+- Nhóm sulfonamid
+
+#### 2. CÁC KHÁNG SINH CHÍNH
+
+#### **2.1. Nhóm β lactam**
+
+Về cấu trúc đều có vòng β lactam (H)
+
+Về cơ chế đều gắn với transpeptidase (hay PBP: Penicillin Binding Protein), enzym xúc tác cho sự nối peptidoglycan để tạo vách vi khuẩn. Vách vi khuẩn là bộ phận rất quan trọng để đảm bảo sự tồn tại và phát triển. Thành phần đảm bảo cho tính bền vững cơ học của vách là mạng lưới peptidoglycan, gồm các chuỗi glycan nối chéo với nhau bằng chuỗi peptid. Khoảng 30 enzym của vi khuẩn tham gia tổng hợp peptidoglycan, trong đó có transpeptidase (hay PBP). Các β lactam và kháng sinh loại glycopeptid (như vancomycin) tạo phức bền vững với transpeptidase, ức chế tạo vách vi khuẩn, làm ly giải hoặc biến dạng vi khuẩn. Vách vi khuẩn gram (+) có mạng lưới peptidoglycan dày từ 50 - 100 phân tử, lại ở ngay bề mặt tế bào nên dễ bị tấn công. Còn ở vi khuẩn gram (-) vách chỉ dày 1 - 2 phân tử nhưng lại được che phủ ở lớp ngoài cùng một vỏ bọc lipopolysaccharid như 1 hàng rào không thấm kháng sinh, muốn có tác dụng, kháng sinh phải khuếch tán được qua ống dẫn (pores) của màng ngoài như amoxicillin, một số cephalosporin.
+
+Do vách tế bào của động vật đa bào có cấu trúc khác vách vi khuẩn nên không chịu tác động của β lactam (thuốc hầu như không độc). Tuy nhiên vòng β lactam rất dễ gây dị ứng.
+
+{4}------------------------------------------------
+
+# DƯỢC LÝ HỌC 2007 - ĐẠI HỌC Y HÀ NỘI SÁCH DÙNG CHO SINH VIÊN HỆ BÁC SĨ ĐA KHOA
+
+Các kháng sinh β lactam được chia thành 4 nhóm dựa theo cấu trúc hóa học
+
+- Các penam: vòng A có 5 cạnh bão hòa, gồm các penicillin và các chất phong tỏa β lactamase.
+- Các cephem: vòng A có 6 cạnh không bão hòa, gồm các cephalosporin.
+- Các penem: vòng A có 5 cạnh không bão hòa, gồm các imipenem, ertapenem.
+- Các monobactam: không có vòng A, là kháng sinh có thể tổng hợp như aztreonam.
+
+Cấu trúc cơ bản của 4 nhóm β lactam (B: vòng β lactam)
+
+## 2.1.1. Các penicillin
+
+Được Fleming tìm ra đầu tiên năm 1928, từ nấm Penicillium notatum hay P. chrysogenum. Sau nghiên cứu của Florey và Chain được dùng vào điều trị từ 1941, mở ra kỷ nguyên kháng sinh với penicilin G. Có 4 nhóm penicilin:
+
+![](https://example.com/page_5_figure_8.jpeg)
+
+Hình 14.4. Các kháng sinh ức chế tổng hợp vách tế bào vi khuẩn
+
+{6}------------------------------------------------
+
+#### 2.1.1.1. *Penicilin G*
+
+Là nhóm thuốc tiêu biểu, được tìm ra đầu tiên.
+
+* Nguồn gốc và đặc tính lý hóa
+
+Trong sản xuất công nghiệp, lấy từ Penicillium notatum, 1 mL môi trường nuôi cấy cho 300 UI; 1 đơn vị quốc tế (UI) = 0.6 μg Na benzylpenicilin hay 1.000.000 UI = 0.6g. Penicilin G là dạn g bột trắng, vững bền ở nhiệt độ thường, nhưng ở dung dịch nước, phải bảo quản lạnh và chỉ vững bền ở pH 6-6.5, mất tác dụng nhanh ở pH < 5>v > 7.5
+
+- * Phổ kháng khuẩn
+- Cầu khuẩn Gr (+); liên cầu (nhất là loại β tan huyết), phế cầu và tụ cầu không sản xuất penicilinase.
+- Cầu khuẩn Gr (-): lậu cầu, màng não cầu
+- Trực khuẩn Gr (+) ái khí (than, subtilis, bạch cầu) và yếm khí (clostridium hoại thư sinh hơi)
+- Xoắn khuẩn, đặc biệt là xoắn khuẩn giang mai (treponema pallidum)
+- * Dược động học
+- Hấp thu: bị dịch vị phá huỷ nên không uống được. Tiêm bắp, nồng độ tối đa đạt được sau 15-30 phút, nhưng giảm nhanh (cần tiêm 4h/ lần). Tiêm bắp 500.000 UI, pic huyết thanh 10 UI/mL.
+- Phân phối: gắn vào protein huyết tương 40-60%. Khó thấm vào xương và não. Khi màng não viêm, nồng độ trong dịch não tuỷ bằng 1/10 huyết tương. Trên người bình thường, t/2 là khoảng 30-60 phút.
+- Thải trừ: chủ yếu qua thận dưới dạng không hoạt tính 60-70%, phần còn lại vẫn còn hoạt tính. Trong giờ đầu, 60-90% thải trừ qua nước tiểu, trong đó 90% qua bài xuất ở ống thận (một số acid hữu cơ như probenecid ức chế quá trình này, làm chậm thải trừ penicilin)
+- * Đôc tính
+
+Penicilin rất ít độc, nhưng so với thuốc khác, tỷ lệ gây dị ứng khá cao (1-10%), từ phản ứng rất nhẹ đến tử vong do choáng phản vệ. Có dị ứng chéo với mọi β lactam và cephalosporin.
+
+- * Chế phẩm, liều lượng
+- Penicilin G lọ bột, pha ra dùng ngay. Liều lượng tuỳ theo tình trạng nhiễm khuẩn, từ 1 triệu đến 50 triệu UI/ 24h chia 4 lần, tiêm bắp hoặc truyền tĩnh mạch (pH dịch truyền 6-7). Trẻ em trung bình cho 100.000 UI/kg/ 24 h
+- Penicilin có phổ G, tác dụng kéo dài: kết hợp với các muối ít tan và chậm hấp thu sẽ kéo dài được tác dụng của penicilin G:
+- . *Bipenicilin* (natri benzylpenicilinat + procain benzylpenicilinat): mỗi ngày tiêm 1 lần, không dùng cho trẻ em.
+- . *Extencilin* (benzathin penicilin): tiêm bắp 1 lần, tác dụng kéo dài 3-4 tuần. Dùng điều trị lậu, giang mai và dự phòng thấp khớp cấp tái nhiễm lọ 600.000, 1.000.000 và 2.400.000 UI
+- Penicilin có phổ G, uống được
+
+{7}------------------------------------------------
+
+*Penicilin V* (Oracilin, Ospen): không bị dịch vị phá hủy, hấp thu ở tá tràng, nhưng phải dùng liều gấp đôi penicilin G mới đạt được nồng độ huyết thanh tương tự. Cách 6h/ lần.
+
+2.1.1.2. Penicilin kháng penicilinase: Methicilin
+
+Là penicilin bán tổng hợp
+
+Phổ kháng khuẩn và thời gian tác dụng tương tự penicilin G, nhưng cường độ tác dụng thì yếu hơn. Tiêm bắp hoặc tĩnh mạch 2-8 g/ 24h chia làm 4 lần. Không uống dược
+
+Một số thuốc khác vững bền với dịch vị, uống được: *oxacilin* (Bristopen), *cloxacilin* (Orbenin): uống 2-8 g một ngày chia làm 4 lần
+
+Chỉ đính tốt trong nhiễm tu cầu sản xuất penicilinase (tu cầu vàng)
+
+Có thể gặp viêm thận kẽ, ức chế tủy xương ở liều cao
+
+2.1.1.3. Penicilin có phổ rộng
+
+Ampicilin, amoxicilin
+
+Là penicilin bán tổng hợp, amino-benzyl penicilin có một số đặc điểm:
+
+- Trên các khuẩn Gr (+) tác dụng như penicilin G, nhưng có thêm tác dụng trên một số khuẩn gram (-): E. coli, salmonella, Shigella, proteus, hemophilus influenzae
+- Bị penicilinase phá huỷ
+- Không bị dịch vị phá hủy, uống được nhưng hấp thu không hoàn toàn (khoảng 40%). Hiện có nhiều thuốc trong nhóm này có tỷ lệ hấp thu qua đường uống cao (như amoxicilin tới 90%) nên nhiều nước đã không còn dùng ampicillin nữa
+- Liều lượng: Amoxicilin (clamoxyl, Oramox)
+
+Uống: 2-4 g/ ngày. Trẻ em 50 mg/kg/ ngày. Chia 4 lần
+
+- Chỉ định chính: viêm màng não mủ, thương hàn, nhiễm khuẩn đường mật, tiết niệu, nhiễm khuẩn sơ sinh.
+- 2.1.1.4. Các penicilin kháng trực khuẩn mủ xanh: Carboxypenicilin và ureidopenicilin.
+
+Là nhóm kháng sinh quan trọng được dùng điều trị các nhiễm khuẩn nặng do trực khuẩn gram (-) như trực khuẩn mủ xanh, Proteus, Enterobacter, vi khuẩn kháng penicilin và ampicilin. Thường là nhiễm khuẩn mắc phải tai bệnh viện, nhiễm khuẩn sau bỏng, nhiễm khuẩn tiết niệu, viêm phổi.
+
+Các kháng sinh này đều là bán tổng hợp và vẫn bị penicilinase phá huỷ.
+
+- Carbenicilin, ticarcilin: uống 2-20 g/ ngày.
+- Ureidopenicilin:
+  - . Mezlocilin: 5-15 g/ ngày. Tiêm bắp, truyền tĩnh mạch.
+  - . Piperacilin: 4-18 g/ ngày. Tiêm bắp, truyền tĩnh mạch.
+
+### 2.1.2. Các cephalosporin
+
+Được chiết xuất từ nấm cephalosporin hoặc bán tổng hợp, đều là dẫn xuất của acid amino-7-cephalosporanic, có mang vòng β lactam. Tuỳ theo tác dụng kháng khuẩn, chia thành 4 "thế hệ"
+
+2.1.2.1. Cephalosporin thế hệ 1:
+
+{8}------------------------------------------------
+
+Có phổ kháng khuẩn gần với methicillin và penicillin A. Tác dụng tốt trên cầu khuẩn và trực khuẩn gram (+), kháng được penicilinase của tụ cầu.
+
+Có tác dụng trên một số trực khuẩn gram (-), trong đó có các trực khuẩn đường ruột như Salmonella, Shigella.
+
+Bị cephalosporinase (β lactamase) phá huỷ.
+
+Chỉ đính chính: sốc nhiễm khuẩn, nhiễm khuẩn huyết do tụ cầu, nhiễm khuẩn kháng penicillin.
+
+Các chế phẩm dùng theo đường tiêm (bắp hoặc tĩnh mạch) có: *cefalotin* (Kezlin), *cefazolin* (Kefzol), liều 2-8 g/ ngày
+
+Theo đường uống có cefalexin (Keforal), cefaclor (Alfatil), liều 2 g/ngày.
+
+Để khắc phục 2 nhược điểm: ít tác dụng trên vi khuẩn gram (-) và vẫn còn bị cephalosporinase phá, các thế hệ cephalosporin tiếp theo đã và đang được nghiên cứu sản xuất.
+
+Hoạt tính kháng khuẩn trên gram (-) đã tăng, nhưng còn kém thế hệ 3. Kháng được cephalosporinase. Sự dung nạp thuốc cũng tốt hơn.
+
+Chế phẩm tiêm: cefamandole (Kefandol), cefuroxim (Curoxim) liều 3 - 6 g/ ngày.
+
+Chế phẩm uống: cefuroxim acetyl (Zinnat) 250 mg × 2 lần/ ngày.
+
+#### 2.1.2.3. Cephalosporin thế hê 3
+
+Tác dụng trên cầu khuẩn gram (+) kém thế hệ 1, nhưng tác dụng trên các khuẩn gram (-), nhất là trực khuẩn đường ruột, kể cả chủng tiết $\beta$ lactamase thì mạnh hơn nhiều.
+
+Cho tới nay, các thuốc nhóm này hầu hết đều là dạng tiêm:
+
+Cefotaxim (Claforan), ceftizoxim (Cefizox), ceftriaxon (Rocephin), liều từ 1 đến 6g/ngày, chia 3 - 4 lần tiêm.
+
+### 2.1.2.4. Cephalosporin thế hệ 4.
+
+Phổ kháng khuẩn rộng và vững bền với $\beta$ lactamase hơn thế hệ 3, đặc biệt dùng chỉ định trong nhiễm trực khuẩn gram (-) hiếu khí đã kháng với thế hệ 3.
+
+Chế phẩm: cefepim, tiêm t/ m 2g × 2 lần/ ngày.
+
+## 2.1.3. Các chất ức chế β lactamase (cấu trúc Penam)
+
+Là những chất có tác dụng kháng sinh yếu, nhưng gắn không hồi phục với $\beta$ lactamase và có ái lực với $\beta$ lactam, cho nên khi phối hợp với kháng sinh nhóm $\beta$ lactam sẽ làm vững bền và tăng cường hoạt tính kháng khuẩn của kháng sinh này. Hiện có các chế phẩm sau:
+
+| Chất (-) β lactamase | Kháng sinh phối hợp | Biệt dược                                                                  |  |
+|----------------------|---------------------|----------------------------------------------------------------------------|--|
+| Acid clavulinic      | Amoxicilin          | - Augmentin: viên nén 250, 500 mg, lọ 500 mg, 1g tiêm tĩnh mạch - Timentin |  |
+
+{9}------------------------------------------------
+
+|            | Ticarcilin  |                         |
+|------------|-------------|-------------------------|
+| Sulbactam  | Ampicilin   | Unasyn: viên nén 220 mg |
+|            |             | ống tiêm 500-1000 mg    |
+| Tazobactam | Piperacilin | Zosyn                   |
+
+## 2.1.4. Các penem
+
+## Imipenem
+
+Thuộc nhóm carbapenem, trong công thức vòng A thay S bằng C.
+
+Phổ kháng khuẩn rất rộng, gồm các khuẩn ái khí và kỵ khí: liên cầu, tụ cầu (kể cả chủng tiết penicilinase), cầu khuẩn ruột (enterococci), pseudomonas.
+
+Được dùng trong nhiễm khuẩn sinh dục - tiết niệu, đường hô hấp dưới, mô mềm, xương - khớp, nhiễm khuẩn bệnh viện.
+
+Không hấp thu qua đường uống. Chỉ tiêm tĩnh mạch liều 1 - 2g/ ngày.
+
+### Ertapenem
+
+Phổ kháng khuẩn như imipenem, nhưng mạnh hơn trên gram (-). Tiêm bắp hoặc truyền tĩnh mạch 1g/ ngày.
+
+#### 2.1.5. Monobactam Aztreonam
+
+Kém tác dụng trên khuẩn gram (+) và kỵ khí. Trái lại, tác dụng mạnh trên khuẩn gram (-), tương tự cephalosporin thế hệ 3 hoặc aminoglycosid. Kháng β lactamase.
+
+Không tác dụng theo đường uống. Dung nạp tốt, có thể dùng cho bệnh nhân dị ứng với penicilin hoặc cephalosporin.
+
+Tiêm bắp 1-4 g/ ngày. Trường hợp nặng, tiêm tĩnh mạch 2g, cách 6-8 giờ/ lần.
+
+## 2.1.6. Thuốc khác cũng ức chế tổng hợp vách vi khuẩn: Vancomycin
+
+Kháng sinh có nguồn gốc từ Streptococcus orientalis.
+
+Cơ chế tác dụng: ức chế transglycosylase nên ngăn cản kéo dài và tạo lưới peptidoglycan. Vi khuẩn không tao được vách nên bị ly giải. Vancomycin là kháng sinh diệt khuẩn.
+
+Tác dụng: chỉ diệt khuẩn gram (+): phần lớn các tụ cầu gây bệnh, kể cả tụ cầu tiết β lactamase và kháng methicilin. Hiệp đồng với gentamycin và streptomycin trên enterococcus.
+
+Động học: được hấp thu rất ít qua đường tiêu hóa nên chỉ được dùng điều trị viêm ruột kết giả mạc cùng với tetracyclin, clindamycin. Tiêm truyền tĩnh mạch, gắn với protein huyết tương khoảng 55%, thấm vào dịch não tuỷ 7 - 30% nếu có viêm màng não, trên 90% thải qua lọc cầu thận (khi có viêm thận phải giảm liều). Thời gian bán thải khoảng 6 h.
+
+*Chỉ định chính*: viêm màng trong tim do tụ cầu kháng methicilin, cho bệnh nhân có dị ứng penicilin. Liều lượng 1g × 2 lần/ ngày.
+
+{10}------------------------------------------------
+
+*Tác dụng không mong muốn:* chỉ khoảng 10% và nhẹ. Thường gặp là kích ứng viêm tĩnh mạch tại chỗ tiêm truyền, rét run, sốt, độc với dây VIII. Nồng độ truyền nên giữ từ 5 - 15 μg/ mL (dưới 60 μg/ mL) thì tránh được tác dụng phụ.
+
+*Chế phẩm:* Vancomycin (Vancocin, Vancoled): lọ bột đông khô để pha dịch tiêm truyền 500 mg và 1,0g.
+
+#### 2.2. Nhóm aminosid hay aminoglycosid
+
+Đều lấy từ nấm, cấu trúc hóa học đều mang đường (ose) và có chức amin nên có tên aminosid. Một số là bán tổng hợp.
+
+Có 4 đặc tính chung cho cả nhóm:
+
+- Hầu như không hấp thu qua đường tiêu hóa vì có P<sub>M</sub> cao.
+- Cùng một cơ chế tác dụng
+- Phổ kháng khuẩn rộng. Dùng chủ yếu để chống khuẩn hiếu khí gram (-).
+- Độc tính chọn lọc với dây thần kinh VIII và với thận (tăng creatinin máu, protein niệu. Thường phục hồi)
+
+{11}------------------------------------------------
+
+- Phân phối: do tan nhiều trong nước và bị ion hóa ở pH huyết tương, streptomycin khó thấm ra ngoài mạch. Gắn nhiều hơn vào thận, cơ, phổi, gan. Nồng độ trong máu thai nhi bằng 1/2 nồng độ huyết tương. Ít thấm vào trong tế bào (không diệt được BK trong đại thực bào như isoniazid). Không qua được hàng rào máu não.
+- Thải trừ: khoảng 85-90% liều tiêm bị thải trừ qua lọc cầu thận trong 24h.
+
+#### 2.2.1.4. Độc tính
+
+- Dây VIII rất dễ bị tổn thương, nhất là khi điều trị kéo dài và có suy thận. Độc tính ở đoạn tiền đình thường nhẹ và ngừng thuốc sẽ khỏi, còn độc ở đoạn ốc tai có thể gây điếc vĩnh viễn kể cả ngừng thuốc. Dihydrostreptomycin có tỷ lệ độc cho ốc tai cao hơn nên không còn được dùng nữa.
+- Độc với thận và phản ứng quá mẫn ít gặp. Có thể thấy viêm da do tiếp xúc ở y tá (người tiêm thuốc).
+- Có tác dụng mềm cơ kiểu cura nên có thể gây ngừng hô hấp do liệt cơ hô hấp vì dùng streptomycin sau phẫu thuật có gây mê.
+
+Không dùng cho người nhược cơ và phụ nữ có thai.
+
+### 2.2.1.5. Cách dùng:
+
+Do độc tính nên chỉ giới hạn giành cho các nhiễm khuẩn sau:
+
+- Lao: phối hợp với 1 hoặc 2 kháng sinh khác (xem bài "thuốc chống lao")
+- Một số nhiễm khuẩn tiết niệu, dịch hạch, brucellose: phối hợp với tetracyclin
+- Nhiễm khuẩn huyết năng do liên cầu: phối hợp với penicillin G.
+
+Lọ sulfat streptomycin 1g. Liều thông thường tiêm bắp 1g/ ngày. Trong điều trị lao, tổng liều không quá 80-100g.
+
+#### 2.2.2. Các aminosid khác
+
+#### - Kanamycin:
+
+Tác dụng, dược động học và độc tính tương tự như streptomycin. Thường dùng phối hợp (thuốc hàng 2) trong điều trị lao. Liều 1g/ ngày (xem bài "thuốc chống lao")
+
+#### - Gentamycin:
+
+Phổ kháng khuẩn rất rộng. Là thuốc được chọn lựa cho nhiễm khuẩn bệnh viện do Enterococcus và Pseudomonas aeruginosa. Dùng phối hợp với penicillin trong sốt giảm bạch cầu và nhiễm trực khuẩn gram (-) như viêm nôi tâm mac, nhiễm khuẩn huyết, viêm tai ngoài ác tính.
+
+Gentamycin sulfat đóng trong ống 160, 80, 40 và 10 mg. Liều hàng ngày là 3-5 mg/kg, chia 2-3 lần/ ngày, tiêm bắp.
+
+#### - Amikacin:
+
+Là thuốc có phổ kháng khuẩn rộng nhất trong nhóm và kháng được các enzym làm mất hoạt aminoglycosid nên có vai trò đặc biệt trong nhiễm khuẩn bệnh viện gram (-) đã kháng với gentamycin và tobramycin.
+
+Liều lượng một ngày 15 mg/kg tiêm bắp hoặc tĩnh mạch 1 lần, hoặc chia làm 2 lần. Ống 500 mg.
+
+- Neomycin:
+
+{12}------------------------------------------------
+
+Thường dùng dưới dạng thuốc bôi để điều trị nhiễm khuẩn da - niêm mạc trong bỏng, vết thương, vết loét và các bệnh ngoài da bội nhiễm. Dùng neomycin đơn độc hoặc phối hợp với polymyxin, bacitracin, kháng sinh khác hoặc corticoid.
+
+## 2.3. Cloramphenicol và dẫn xuất
+
+### 2.3.1. Nguồn gốc và tính chất lý hóa
+
+Phân lập từ nấm Streptomyces venezuelae (1947) và ngay sau đó đã tổng hợp được. Là bột trắng, rất đắng, ít tan trong nước, vững bền ở nhiệt độ thường và pH từ 2-9, vì thế có thể uống được.
+
+## 2.3.2. Cơ chế tác dụng và phổ kháng khuẩn
+
+Cloramphenicol có tác dụng kìm khuẩn, gắn vào tiểu phần 50s của ribosom nên ngăn cản ARN _m_ gắn vào ribosom, đồng thời ức chế transferase nên acid amin được mã hóa không gắn được vào polypeptid.
+
+Cloramphenicol cũng ức chế tổng hợp protein của ty thể ở tế bào động vật có vú (vì ribosom của ty thể cũng là loại 70s như vi khuẩn), hồng cầu động vật có vú đặc biệt nhạy cảm với cloramphenicol.
+
+Phổ kháng khuẩn rất rộng: phần lớn các vi khuẩn Gram (+) và Gram (-), xoắn khuẩn, tác dụng đặc hiệu trên thương hàn và phó thương hàn.
+
+#### 2.3.3. Dược động học
+
+- Hấp thu: sau khi uống, nồng độ tối đa trong máu đạt được sau 2 giờ, t/2 từ 1,5-3 giờ, khoảng 60% gắn vào protein huyết tương.
+- Phân phối: thấm dễ dàng vào các mô, nhất là các hạch mạc treo, nồng độ đạt được cao hơn trong máu (rất tốt cho điều trị thương hàn). Thấm tốt vào dịch não tuỷ nhất là khi màng não bị viêm, có thể bằng nồng độ trong máu. Qua được rau thai.
+- Chuyển hóa: phần lớn bị mất hoạt tính do quá trình glycuro hóa ở gan hoặc quá trình khử.
+- Thải trừ: chủ yếu qua thận, 90% dưới dạng chuyển hóa.
+
+#### 2.3.4. Độc tính
+
+Hai độc tính rất nguy hiểm:
+
+- Suy tủy:
+- Loại phụ thuộc vào liều: khi liều cao quá 25 μg/mL có thể thấy sau 5-7 ngày xuất hiện thiếu máu nặng, giảm mạnh hồng cầu lưới, bạch cầu, hồng cầu non. Liều uống 0,5g sẽ có pic huyết thanh 6-10 μg/mL
+- Loại không phụ thuộc liều, thường do đặc ứng: giảm huyết cầu toàn thể do suy tủy thực sự, tỷ lệ tử vong từ 50-80% và tần suất mắc từ 1:150.000 đến 1:6.000
+- Hội chứng xám (grey baby syndrome) gặp ở nhũ nhi sau khi dùng liều cao theo đường tiêm: nôn, đau bụng, tím tái, mất nước, người mềm nhũ n, trụy tim mạch và chết. Đó là do gan chưa trưởng thành, thuốc không được khử độc bằng quá trình glycuro hóa và thận không thải trừ kịp cloramphenicol.
+
+{13}------------------------------------------------
+
+- Ngoài ra, ở bệnh nhân thương hàn nặng, dùng ngay liều cao cloramphenicol, vi khuẩn chết giải phóng quá nhiều nội độc tố có thể gây trụy tim mạch và tử vong. Vì vậy, duy nhất trong trường hợp thương hàn nặng phải dùng từ liều thấp.
+
+Liều lượng: uống từ 25 - 50 mg/ kg/ 24h. Chia làm 4 - 6 lần. Không dùng cho người suy gan năng.
+
+- Thiophenicol (thiamphenicol): chế phẩm tổng hợp, nhóm NO $_2$  trong cloramphenicol được thay bằng CH $_3$ - SO $_2$ -. Độc tính ít hơn, dễ dung nạp, nhưng tác dụng cũng kém hơn, vì vậy liều dùng gấp 2 lần cloramphenicol. Không dùng cho người suy thận nặng.
+
+## 2.4. Nhóm tetracyclin
+
+### 2.4.1. Nguồn gốc và tính chất lý hóa
+
+Đều là kháng sinh có 4 vòng 6 cạnh, lấy từ Streptomyces aureofaciens (clotetracyclin, 1947), hoặc bán tổng hợp. Là bột vàng, ít tan trong nước, tan trong base hoặc acid.
+
+# 2.4.2. Cơ chế tác dụng và phổ kháng khuẩn
+
+Các tetracyclin đều là kháng sinh kìm khuẩn, có phổ kháng khuẩn rộng nhất trong các kháng sinh hiện có. Các tetracyclin đều có phổ tương tự, trừ minocyclin: một số chủng đã kháng với tetracyclin khác có thể vẫn còn nhạy cảm với minocyclin.
+
+Tác dụng kìm khuẩn là do gắn trên tiểu phần 30s của ribosom vi khuẩn, ngăn cản RNA thuyển acid amin vào vị trí A trên phức hợp ARNm - riboxom để tạo chuỗi polypeptid. Tác dụng trên:
+
+- Cầu khuẩn gram (+) và gram (-): nhưng kém penicilin
+- Trưc khuẩn gram (+) ái khí và yếm khí
+- Trưc khuẩn gram (-), nhưng proteus và trực khuẩn mủ xanh rất ít nhạy cảm
+- Xoắn khuẩn (kém penicilin), rickettsia, amip, trichomonas...
+
+#### 2.4.3. Chỉ định
+
+Do phổ kháng khuẩn rộng, tetracyclin được dùng bừa bãi, dễ gây kháng thuốc. Vì vậy chỉ nên dùng cho các bệnh gây ra do vi khuẩn trong tế bào vì tetracyclin rất dễ thấm vào đai thực bào.
+
+- Nhiễm rickettsia
+
+{14}------------------------------------------------
+
+- Nhiễm mycoplasma pneumoniae
+- Nhiễm chlamidia: bệnh Nicolas Favre, viêm phổi, phế quản, viêm xoang, psittacosis, bệnh mắt hột.
+- Bệnh lây truyền qua đường tình dục
+- Nhiễm trực khuẩn: brucella, tularemia, bệnh tả, ly, E.coli.
+- Trứng cá: do tác dụng trên vi khuẩn propionibacteria khu trú trong nang tuyến bã và chuyển hóa lipid thành acid béo tự do gây kích ứng vi khuẩn. Dùng liều thấp 250 × 21 ần/ ngày.
+
+## 2.4.4. Dược động học
+
+- Các tetracyclin khác nhau về tính chất dược động học, các dẫn xuất mới có đặc điểm hấp thu tốt hơn, thải trừ chậm hơn và do đó có thể giảm được liều dùng hoặc uống ít lần hơn.
+- Hấp thu qua tiêu hóa 60-70%. Dễ tạo phức với sắt, calci, magnesi và casein trong thức ăn và giảm hấp thu. Nồng độ tối đa trong máu đạt được sau 2-4 giờ.
+- Phân phối: gắn vào protein huyết tương từ 30% (oxytetracyclin) đến 50% (tetracyclin) hoặc trên 90% (doxycyclin). Thấm được vào dịch não tuỷ, rau thai, sữa nhưng ít. Đặc biệt là thấm được vào trong tế bào nên có tác dụng tốt trong điều trị các bệnh do brucella. Gắn mạnh vào hệ lưới nội mô của gan, lách, xương, răng. Nồng độ ở ruột cao gấp 5-10 lần nồng độ trong máu.
+- Thải trừ: qua gan (có chu kỳ gan ruột) và thận, phần lớn dưới dạng còn hoạt tính. Thời gian bán thải là từ 8h (tetracyclin) đến 20h (doxycyclin)
+
+Bảng 14.1. Các tetracyclin thường dùng
+
+| Tên thuốc       | Hấp thu theo<br>đường uống<br>(%) | Độ thanh thải<br>của thận (mL/<br>phút) | t/2     | Phân loại tác<br>dụng |
+|-----------------|-----------------------------------|-----------------------------------------|---------|-----------------------|
+| Chlortetracyclin | 30                                | 35                                      | 6- 8h   | Tác dụng              |
+| n               | 60- 70                            | 90                                      | -       | ngắn                  |
+| Oxytetracyclin  | -                                 | 65                                      | -       | -                     |
+| Tetracyclin     |                                   |                                         |         |                       |
+| Demeclocyclin   | -                                 | 35                                      | 12h     | Tác dụng              |
+| Methacyclin     | -                                 | 31                                      | _       | Trung bình            |
+| Doxycyclin      | 90- 100                           | 16                                      | 16- 18h | Tác dụng dài          |
+| Minocyclin      | -                                 | 10                                      | -       |                       |
+
+#### 2.4.5. Đôc tính
+
+- Rối loạn tiêu hóa: buồn nôn, nôn, tiêu chảy, do thuốc kích ứng niêm mạc, nhưng thường là do loạn khuẩn
+
+---
+
+
+
+{15}------------------------------------------------
+
+- Vàng răng trẻ em: tetracyclin lắng đọng vào răng trong thời kỳ đầu của sự vôi hóa (trong tử cung nếu người mẹ dùng thuốc sau 5 tháng có thai hoặc trẻ em dưới 8 tuổi)
+- Độc với gan thận: khi dùng liều cao, nhất là trên người có suy gan, thận, phụ nữ có thai có thể gặp vàng da gây thoái hóa mỡ, urê máu cao dẫn đến tử vong.
+- Các rối loạn ít gặp hơn: dị ứng, xuất huyết giảm tiểu cầu, tăng áp lực nội sọ ở trẻ đang bú, nhức đầu, phù gai mắt...
+
+Vì vậy, phải thận trọng theo dõi khi sử dụng và tránh dùng:
+
+- Cho phụ nữ có mang thai
+- Cho trẻ em dưới 8 tuổi
+
+# 2.4.6. Chế phẩm, cách dùng
+
+Dù sao, tetracyclin vẫn là kháng sinh có phổ rộng, ít gây dị ứng, ít độc, đặc biệt là thấm được vào trong tế bào nên được dành cho điều trị bệnh do brucella, nhiễm khuẩn đường mật, mũi - họng, phổi.
+
+Một số dẫn xuất chính:
+
+- Tetracyclin: uống 1-2 g/ ngày, chia 3-4 lần. Viên 250-500 mg; dịch treo 125 mg/5mL
+- Clotetracyclin (Aureomycin): uống, tiêm t/m 1-2 g.
+- Oxytetracyclin (Terramycin): uống 1-2 g; tiêm bắp, t/m 200 mg/1 g.
+- Minocyclin (Mynocin): uống 100 mg × 2 lần; tiêm bắp hoặc t/m 100-100 mg. Viên 50-100 mg; dịch treo 50-50 mg/5 mL
+- *Doxycyclin* (Vibramycin): uống liều duy nhất 100-200 mg. Viên 50-100 mg; dịch treo 25-50 mg/mL
+
+Nhóm macrolid phần lớn đều lấy từ streptomyces, công thức rất cồng kềnh, đại diện là erythromycin (1952), ngoài ra còn clarithromycin và azithromycin.
+
+Các lincosamid cũng lấy từ streptomyces, công thức đơn giản hơn nhiều, đại diện là lincomycin (1962), clindamycin.
+
+Hai nhóm này có đặc tính:
+
+- Tác dụng trên các chủng đã kháng penicilin và tetracyclin, đặc biệt là staphylococcus.
+- Giữa chúng có kháng chéo do cơ chế tương tự
+- Thải trừ chủ yếu qua đường mật
+- Ít độc và dung nạp tốt
+
+## 2.5.2. Cơ chế tác dụng và phổ kháng khuẩn
+
+{16}------------------------------------------------
+
+Gắn vào tiểu phần 50s của ribosom vi khuẩn, cản trở tạo chuỗi đa peptid (ngăn cản chuyển vị của ARN,) của vi khuẩn.
+
+Phổ tác dụng tương tự penicilin G: cầu khuẩn và rickettsia. Hoàn toàn không tác dụng trên trực khuẩn đường ruột và pseudomonas.
+
+Tác dụng kìm khuẩn, có tác dụng diệt khuẩn, nhưng yếu.
+
+#### 2.5.3. Dược động học
+
+Bị dịch vị phá hủy một phần, nếu dùng dạng bào chế thích hợp, có thể uống được tốt. Nồng độ tối đa đạt được trong máu sau 1 - 4h và giữ không quá 6 tiếng nên phải uống 4 lần mỗi ngày. Gắn vào protein huyết tương khoảng 70% (lincomycin) đến 90% (erythromycin), t/2 từ 1h 30 đến 3 h.
+
+Thấm mạnh vào các mô, đặc biệt là phổi, gan, lách, xương, tuyến tiền liệt. Nồng độ trong đại thực bào và bạch cầu đa nhân gấp 10 - 25 lần trong huyết tương do có vận chuyển tích cực. Rất ít thấm qua màng não.
+
+Thải trừ chủ yếu qua mật dưới dạng còn hoạt tính (nồng độ trong mật gấp 5 lần trong huyết tương).
+
+#### 2.5.4. Chỉ định
+
+Là thuốc được chọn lựa chỉ định cho nhiễm corynebacteria (bạch hầu, nhiễm nấm corynebacterium minutissimum - erythrasma); nhiễm clamidia đường hô hấp, sinh dục, mắt, viêm phổi mắc phải ở cộng đồng; thay thế penicilin cho bệnh nhân bị dị ứng với penicilin khi nhiễm tụ cầu, liên cầu hoặc phế cầu; dự phòng viêm nội tâm mạc trong phẫu thuật răng miệng cho những bệnh nhân có bệnh van tim.
+
+#### 2.5.5. Độc tính
+
+Nói chung ít độc và dung nạp tốt chỉ gặp các rối loạn tiêu hóa nhẹ (buồn nôn, nôn, tiêu chảy) và dị ứng ngoài da.
+
+Tuy nhiên, lincomycin và clindamycin có thể gây viêm ruột kết mạc giả, đôi khi nặng, dẫn đến tử vong; erythromycin và Tri Acetyl Oleandomycin (TAO) có thể gây viêm da ứ mật, vàng da.
+
+# 2.5.6. Chế phẩm, cách dùng
+
+#### 2.5.6.1. Nhóm macrolid
+
+- Erythromycin (Erythromycin, Erythrocin): uống 12g/ ngày, chia làm 4 lần
+- Spiramycin (Rovamycin): uống 1-3g/ ngày, truyền châm t/m 1,5 triệu UI ×3 lần/ ngày
+- Azithromycin: thấm rất nhiều vào mô (trừ dịch não tuỷ), đạt nồng độ cao hơn huyết tương tới 10- 100 lần, sau đó được giải phóng ra từ từ nên t/2 khoảng 3 ngày. Vì thế cho phép dùng 1 liều 1 lần/ ngày và thời gian điều trị ngắn. Thí dụ với viêm phổi cộng đồng, ngày đầu cho 500 mg uống 1 lần; 3 ngày sau uống 250 mg/ lần/ ngày chỉ dùng trong 4 ngày.
+
+Viên nang 250 mg
+
+#### 2.5.6.2. Nhóm lincosamid
+
+- Lincomycin (Lincocin): uống 2g/ ngày. Chia làm 4 lần. Viên nang 500 mg.
+
+tiêm bắp, t/m: 0,6 - 1,8g/ ngày
+
+{17}------------------------------------------------
+
+- *Clindamycin* (Dalacin): uống 0,6-1,2g/ ngày, chia làm 4 lần (0,15-0,3g/ lần)
+
+Kháng sinh 2 nhóm này thường dùng cho nhiễm cầu khuẩn gram (+), nhất là trong tai mũi họng, viêm phổi, nhiễm khuẩn đường hô hấp.
+
+Nhóm lincosamid do thấm mạnh được vào xương nên còn được chỉ định tốt cho các viêm xương tủy.
+
+#### 2.6. Nhóm Quinolon
+
+# 2.6.1. Nguồn gốc và tính chất lý hóa
+
+Là kháng sinh hoàn toàn tổng hợp. Loại kinh điển có acid nalidixic (1963) là tiêu biểu. Loại mới, do gắn thêm fluor vào vị trí 6, gọi là 6 - fluoroquinolon (pefloxacin 1985) có phổ kháng khuẩn rộng hơn, uống được. Tất cả đều là các acid yếu, cần tránh ánh sáng
+
+# 2.6.2. Cơ chế tác dụng và phổ kháng khuẩn
+
+Các quinolon đều ức chế ADN gyrase, là enzym mở vòng xoắn ADN, giúp cho sự sao chép và phiên mã, vì vậy ngăn cản sự tổng hợp ADN của vi khuẩn. Ngoài ra còn tác dụng cả trên ARN mên ức chế tổng hợp protein vi khuẩn. Các quinolon đều là thuốc diệt khuẩn.
+
+Acid nalidixic (còn gọi là quinolon thế hệ 1) chỉ ức chế ADN gyrase nên chỉ có tác dụng diệt khuẩn gram (-) đường tiết niệu và đường tiêu hóa. Không tác dụng trên trực khuẩn mủ xanh (Pseudomonas aeruginosa).
+
+Các fluoroquinolon có tác dụng lên 2 enzym đích là ADN gyr ase và topoisomerase IV của vi khuẩn (Drlica, 1997) nên phổ kháng khuẩn rộng hơn, hoạt tính kháng khuẩn cũng mạnh hơn từ 10- 30 lần. Các fluoroquinolon thế hệ đầu, còn gọi là quinolon thế hệ 2 (pefloxacin, norfloxacin, ofloxacin, ciprofloxacin... 1987 - 1997) có khác nhau tương đối về tác động trên gyrase và topoisomerase IV: trên vi khuẩn gram (-), hiệu lực kháng gyrase mạnh hơn; còn trên vi khuẩn gram (+), lại có hiệu lực kháng topoisomerase IV mạnh hơn. Các fluoroquinolon thế hệ mới còn gọi là quinolon thế hệ 3 (levofloxacin, trovafloxacin, từ 1999) có tác động cân bằng trên cả 2 enzym vì vậy phổ kháng mở rộng trên gram (+), nhất là các nhiễm khuẩn đường hô hấp, và vi khuẩn khó kháng thuốc hơn vì phải đột biến 2 lần trên 2 enzym đích.
+
+Phổ kháng khuẩn của fluoroquinolon gồm: E.coli, Salmonella, Shigella, Enterobacter, Neisseria, P.aeruginosa, Enterococci, phế cầu, tụ cầu (kể cả loại kháng methicilin). Các vi khuẩn trong tế bào cũng bị ức chế với nồng độ fluoroquinolon huyết tương như chlamidia, mycoplasma, brucella, mycobacterium...
+
+Các fluorquinolon có sinh khả dụng cao, tới 90% (pefloxacin), hoặc trên 95% (gatifloxacin và nhiều thuốc khác), ít gắn vào protein huyết tương (10% với ofloxacin, 30% với pefloxacin). Rất dễ thấm vào mô và vào trong tế bào, kể cả dịch não tuỷ. Bị chuyển hoá ở gan chỉ mộ t phần. Pefloxacin bị chuyển hóa thành norfloxacin vẫn còn hoạt tính và chính nó bị thải trừ qua thận 70%. Thời gian bán thải từ 4h (Ciprofloxacin) đến 12h (pefloxacin). Nồng độ thuốc trong tuyến tiền liệt, thân, đai thực bào, bach cầu hat cao hơn trong huyết tương.
+
+#### 2.6.4. Chỉ định
+
+{18}------------------------------------------------
+
+- Nhiễm khuẩn đường tiết niệu và viêm tuyến tiền liệt, acid nalixilic, norfloxacin, ciprofloxacin, ofloxacin, tác dụng giống nhau, tương tự như trimethoprim sulfamethoxazol
+- Bệnh lây theo đường tình dục:
+- .Bệnh lậu: uống liều duy nhất ofloxacin hoặc ciprofloxacin
+- . Nhuyễn hạ cam: 3 ngày ciprofloxacin
+- . Các viêm nhiễm vùng chậu hông: ofloxacin phối hợp với kháng sinh chống vi khuẩn kỵ khí (clindamycin, metronidazol)
+- Nhiễm khuẩn đường tiêu hóa: do E. coli, S.typhi, viêm phúc mạc trên bệnh nhân phải làm thẩm phân nhiều lần.
+- Viêm đường hô hấp trên và dưới, viêm phổi mắc phải tại cộng đồng, viêm xoang: các fluoroquinolon mới như levofloxacin, trovafloxacin, gatifloxacin.
+- Nhiễm khuẩn xương- khớp và mô mềm: thường do trực khuẩn gram (-) và tụ cầu vàng, liều lượng phải cao hơn cho nhiễm khuẩn tiết niệu (500-750 mg × 2 lần/ ngày) và thường phải kéo dài (7-14 ngày, có khi phải tới 4-6 tuần)
+
+#### 2.6.5. Độc tính
+
+Khoảng 10%, từ nhẹ đến nặng: buồn nôn, nôn, tiêu chảy, dị ứng ngoài da, tăng áp lực nội sọ (chóng mặt, nhức đầu, lú lẫn, co giật, ảo giác). Trên trẻ nhỏ, có acid chuyển hóa, đau và sưng khớp, đau cơ.
+
+Thực nghiệm trên súc vật còn non thấy mô sụn bị huỷ hoại cho nên không dùng cho trẻ em dưới 18 tuổi, phụ nữ có mang và đang nuôi con bú. Không dùng cho người thiếu G<sub>6</sub>PD.
+
+# 2.6.6. Chế phẩm và cách dùng
+
+2.6.6.1. Loại quinolon kinh điển, acid nalidixic (Negram): nhiễm khuẩn tiết niệu do trực khuẩn gram (-), trừ pseudomonas aeruginosa. Uống 2g/ ngày, chia 2 lần. Đường tiêm t/m chỉ được dùng trong bệnh viện khi cần thiết.
+
+2.6.6.2. Loại fluorquinolon: dùng cho các nhiễm khuẩn bệnh viện do các chủng đa kháng kháng sinh như viêm phổi, nhiễm khuẩn huyết, viêm màng não, màng tim, nhiễm khuẩn xương cần điều trị kéo dài.
+
+Một số chế phẩm đang dùng:
+
+Pefloxacin (Peflacin) : uống 800 mg/ 24h chia 2 lần Norfloxacin (Noroxin): uống 800 mg/ 24h chia 2 lần
+
+Ofloxacin (Oflocet) : uống 400 - 800 mg/ 24h chia 2 lần
+
+Ciprofloxacin (Ciflox): uống 0,5-1,5g/24 h chia 2 lần
+
+Levofloxacin (Levaquin): uống 500 mg
+
+Gatifloxacin (Tequin): uống liều duy nhất 400 mg/24h
+
+Hiện nay fluoroquinolon là thuốc kháng sinh được sử dụng rộng rãi vì:
+
+- Phổ rộng
+
+{19}------------------------------------------------
+
+- Hấp thu qua tiêu hóa tốt, đạt nồng độ huyết tương gần với truyền tĩnh mạch.
+- Phân phối rộng, cả các mô ngoài mạch
+- t/2 dài, không cần dùng nhiều lần
+- Dễ dùng nên có thể điều trị ngoại trú
+- Rẻ hơn so với điều trị bằng kháng sinh tiêm truyền khác.
+- Tương đối ít tác dụng không mong muốn
+
+Vì vậy đã sinh ra lạm dụng thuốc. Nên tránh dùng cho các nhiễm khuẩn thông thường. Hãy dành cho các nhiễm khuẩn nặng, khó trị như: Pseudomonas aeruginosa, tụ cầu vàng kháng methicilin, E. coli và khuẩn gram (-) kháng trimethoprim-sulfamethoxazol.
+
+#### 2.7. Nhóm 5-nitro-imidazol
+
+### 2.7.1. Nguồn gốc và tính chất
+
+Là dẫn xuất tổng hợp, ít tan trong nước, không ion hóa ở pH sinh lý, khuếch tán nhanh qua màng sinh học. Lúc đầu (1960) dùng chống đơn bào (trichomonas, amip) (xem bài "thuốc chữa amip"), sau đó (1970) thấy có tác dụng kháng khuẩn kỵ khí.
+
+# 2.7.2. Cơ chế tác dụng và phổ kháng khuẩn
+
+Nitroimidazol có độc tính chọn lọc trên các vi khuẩn kỵ khí và cả các tế bào trong tình trạng thiếu oxy. Trong các vi khuẩn này, nhóm nitro của thuốc bị khử bởi các protein vận chuyển electron đặc biệt của vi khuẩn, tạo ra các sản phẩm độc, diệt được vi khuẩn, là m thay đổi cấu trúc của ADN.
+
+Phổ kháng khuẩn: mọi cầu khuẩn kỵ khí, trực khuẩn kỵ khí gram (-), trực khuẩn kỵ khí gram (+) tạo được bào tử. Loại trực khuẩn kỵ khí gram (+) không tạo được bào tử thường kháng được thuốc (propionibacterium).
+
+# 2.7.3. Dược động học
+
+Hấp thu nhanh qua tiêu hóa, ít gắn vào protein huyết tương, thấm được vào mọi mô, kể cả màng não, t/2 từ 9h (metronidazol) đến 14h (ornidazol). Thải trừ qua nước tiểu phần lớn dưới dạng còn hoạt tính, làm nước tiểu có thể bị xẫm màu.
+
+#### 2.7.4. Độc tính
+
+Buồn nôn, sần da, rối loạn thần kinh, giảm bạch cầu, hạ huyết áp.
+
+# 2.7.5. Chế phẩm, cách dùng
+
+Thường được dùng trong viêm màng trong tim, apxe não, dự phòng nhiễm khuẩn sau phẫu thuật vùng bụng-hố chậu...
+
+Có tác dụng hiệp đồng với kháng sinh nhóm β-lactam và aminosid.
+
+Metronidazol (Flagyl), ornidazol (Tiberal): uống 1,5g hoặc 30 - 40 mg/ kg/ 24h.
+
+(Xin xem thêm bài "thuốc chống amip")
+
+Ngoài ra, sulfamid còn ức chế dihydrofolat synthetase, một enzym tham gia tổng hợp acid folic (xem sơ đồ mục 2.9). Vì vậy sulfamid là chất kìm khuẩn. Tế bào động vật có vú và vi khuẩn nào có thể sử dụng trực tiếp acid folic từ môi trường thì đều không chịu ảnh hưởng của sulfamid.
+
+### 2.8.3. Dược động học
+
+- Các sulfamid được hấp thu nhanh qua dạ dày và ruột (trừ loại sulfaguanidin), 70-80% liều uống vào được máu, gắn với protein huyết tương 40-80%, nồng độ tối đa đạt được sau 2-4 giờ.
+- Từ máu, sulfamid khuếch tán rất dễ dàng vào các mô, vào dịch não tuỷ (bằng 1/2 hoặc tương đương với nồng độ trong máu), qua rau thai, gây độc.
+- Các quá trình chuyển hóa chủ yếu ở gan của sulfamid gồm:
+  - Acetyl hóa, từ 10-50% tùy loại. Các sản phẩm acetyl hóa rất ít tan, dễ gây tai biến khi thải trừ qua thận. Các sulfamid mới có tỷ lệ acetyl hóa thấp (6-16%) và sản phẩm acetyl hóa lai dễ tan.
+  - Hợp với acid glucuronic (sulfadimethoxin), rất dễ tan
+  - Oxy hóa
+
+{21}------------------------------------------------
+
+Thải trừ: chủ yếu qua thận (lọc qua cầu thận và bài xuất qua ống thận). Dẫn xuất acetyl hóa (25-60% trong nước tiểu) không tan, tạo tinh thể có thể gây đái máu hoặc vô niệu. Vì vậy, cần uống nhiều nước (1g/0.5 lít).
+
+- **Phân loại sulfamid**: Vì tác dụng của sulfamid đều giống nhau, việc điều trị dựa vào dược động học của thuốc cho nên người ta chia các sulfamid làm 4 loại:
+  - Loại hấp thu nhanh, thải trừ nhanh: nồng độ tối đa trong máu sau uống là 2-4 giờ. t/2=6-8 giờ, thải trừ 95% trong 24 giờ. Gồm sulfadiazin, sulfisoxazol (Gantrisin), sulfamethoxazol (Gantazol). Dùng điều trị nhiễm khuẩn theo đường máu.
+  - Loại hấp thu rất ít: dùng chữa viêm ruột, viêm loét đại tràng. Gồm sufaguanidin (Ganidan), salazosulfapyridin (Salazopyrin).
+  - Loại thải trừ chậm: duy trì được nồng độ điều trị trong máu lâu, t/2 có thể tới 7-9 ngày nên chỉ cần uống 1 lần ngày. Hiện dùng sulfadoxin (Fansil), phối hợp với pyrimethamin trong Fansidar để dự phòng và điều trị sốt rét kháng cloroquin.
+  - Loại để dùng tại chỗ: ít hoặc khó tan trong nước. Dùng điều trị các vết thương tại chỗ (mắt, vết bỏng) dưới dạng dung dịch hoặc kem. Có sulfacetamid, silver sulfadiazin, mafenid.
+
+#### 2.8.4. Đôc tính
+
+- Tiêu hóa: buồn nôn, nôn, tiêu chảy.
+- Thận: do sulfamid ít tan và các dẫn xuất acetyl hóa kết tủa trong ống thận gây cơn đau bụng thận, đái máu, vô niệu (điều trị, dự phòng bằng uống nhiều nước và base hóa nước tiểu). Viêm ống kẽ thận do dị ứng.
+- Ngoài da: các biểu hiện dị ứng từ nhẹ đến rất nặng như hội chứn g Stevens- Johnson, hội chứng Lyell. Thường gặp với loại sulfamid châm.
+- Máu: thiếu máu tan máu (do thiếu G<sub>6</sub>PD), giảm bạch cầu, giảm tiểu cầu, mất bạch cầu hạt, suy tủy.
+- Gan: tranh chấp với bilirubin để gắn vào protein huyết tương, dễ gây vàng da, độc. Không dùng cho phụ nữ có thai và trẻ em mới đẻ.
+
+Không dùng cho người suy gan, suy thận, thiếu G<sub>6</sub>PD, địa tạng dị ứng.
+
+# 2.8.5. Chế phẩm cách dùng
+
+Do có nhiều độc tính và đã có kháng sinh thay thế, sulfamid ngày càng ít dùng một mình. Thường phối hợp sulfamethoxazol với trimethoprim (xin xem phần sau). Hiện còn được chỉ định trong các trường hợp sau:
+
+- Viêm đường tiết niệu:
+  - Sulfadiazin: viên nén 0,5g
+  - Sulfamethoxazol (Gantanol): viên nén 0,5g
+
+Ngày đầu uống 2g × 4 lần; những ngày sau 1g × 4 lần. Uống từ 5-10 ngày
+
+- Nhiễm khuẩn tiêu hóa:
+  - Sulfaguanidin (Ganidan): viên nén 0,5g uống 3-4g/ ngày
+
+{22}------------------------------------------------
+
+SÁCH DÙNG CHO SINH VIÊN HỆ BÁC SĨ ĐA KHOA
+
+- Sulfasalazin (Azalin): viên nén 0,5g uống 3-4 g/ ngày
+- Dùng bôi tại chỗ:
+  - Bac sulfadiazin (Silvaden): 10mg/g kem bôi
+
+# 2.9. Phối hợp sulfamid và trimethoprim
+
+# 2.9.1. Cơ chế tác dụng và phổ kháng khuẩn
+
+Sơ đồ dưới đây cho thấy vị trí tác dụng của sulfamid và trimethoprim trong quá trình tổng hợp acid folic. Hai thuốc ức chế tranh chấp với 2 enzym của vi khuẩn ở 2 khâu của quá trình tổng hợp nên có tác dụng hiệp đồng mạnh hơn 20-100 lần so với dùng sulfamid một mình.
+
+![](https://example.com/Figure_8.jpeg)
+
+Hình 14.5. Vị trí tác dụng của sulfamid và trimethoprim trong quá trình tổng hợp acid folic
+
+Trimethoprim là một chất hóa học tổng hợp có tác dụng ức chế dihydrofolat reductase của vi khuẩn 50.000-100.000 lần mạnh hơn trên người, và ức chế trên enzym của ký sinh trùng sốt rét 2000 lần mạnh hơn người.
+
+Phổ kháng khuẩn rộng và chủng kháng lại ít hơn so với sulfamid. Có tác dụng diệt khuẩn trên một số chủng. Không tác dụng trên Pseudomonas, S. perfringens, xoắn khuẩn.
+
+#### 2.9.2. Dược động học
+
+Tỷ lệ lý tưởng cho hiệp đồng tác dụng của nồng độ thuốc trong máu của sulfamethoxazol (SMZ) và trimethoprim (TMP) là 20:1. Vì TMP hấp thu nhanh hơn SMZ (pic huyết thanh là 2 và 4h) và t/2 ≈ 10h, cho nên nếu tỷ lệ SMZ: TMP trong viên thuốc là 5:1 (800 mg sulfamethoxazol + 160 mg trimethoprim), sau khi uống, nồng độ trong máu sẽ đạt được tỷ lệ 20:1 (40 μg/mL huyết tương sulfamethoxazol và 2 μg/mL trimethoprim).
+
+Cả hai thuốc được hấp thu qua đường uống, phân phối tốt vào các mô (dịch não tuỷ, mật, tuyến tiền liệt). Thải trừ chủ yếu qua nước tiểu với nồng độ còn hoạt tính.
+
+#### 2.9.3. Độc tính và chống chỉ định
+
+Thuốc phối hợp này có tất cả các độc tính của sulfamid. Ngoài ra, trên những người thiếu folat, TMP có thể gây thiếu máu nguyên hồng cầu khổng lồ, tỷ lệ bi ban cũng cao hơn.
+
+Không dùng cho phụ nữ có thai và trẻ em mới đẻ (nhất là đẻ non)
+
+- Phối hợp trimethoprim + sulfamethoxazol:
+- . Viên Bactrim, Cotrimoxazol, gồm trimethoprim (80 hoặc 160 mg) và sulfamethoxazol (400 hoặc 800 mg). Liều thường dùng là 4-6 viên (loại 80 mg TMP + 400 mg SMZ), uống trong 10 ngày
+- . Dịch treo: trong 5 mL có 400 mg TMP + 200 mg SMZ. Dùng cho trẻ em.
+- . Dịch tiềm truyền: TMP 80~mg + SMZ~400~mg trong ống 5~mL. Hoà trong 125~mL dextrose 5% truyền tĩnh mạch trong 60 90~phút.
+
+# 3. MỘT SỐ VẤN ĐỀ VỀ SỬ DỤNG KHÁNG SINH
+
+# 3.1. NGUYÊN TẮC DỤNG KHÁNG SINH
+
+- 1. Chỉ dùng kháng sinh cho nhiễm khuẩn. Không dùng cho nhiễm virus (có loại riêng). Dùng càng sớm càng tốt.
+- 2. Chỉ định theo phổ tác dụng. Nếu nhiễm khuẩn đã xác định, dùng kháng sinh phổ hẹp.
+- 3. Dùng đủ liều để đạt được nồng độ đủ và ổn định. Không dùng liều tăng dần.
+- 4. Dùng đủ thời gian: trên cơ thể nhiễm khuẩn, vi khuẩn ở nhiều giai đoạn khác nhau với kháng sinh. Nếu sau 2 ngày dùng kháng sinh, sốt không giảm, cần thay hoặc phối hợp kháng sinh. Khi điều trị đã hết sốt, vẫn cần cho thêm kháng sinh 2-3 ngày nữa.
+
+Nói chung, các nhiễm khuẩn cấp, cho kháng sinh 5-7 ngày. Các nhiễm khuẩn đặc biệt, dùng lâu hơn, như: viêm nội tâm mạc Osler, nhiễm khuẩn tiết niệu (viêm bể thận): 2-4 tuần; viêm tuyến nhiếp hộ: 2 tháng; nhiễm khuẩn khớp háng: 3-6 tháng; nhiễm lao: 9 tháng...
+
+- 5. Chọn thuốc theo được động học (hấp thu, phân phối, chuyển hóa, thải trừ) phụ thuộc vào nơi nhiễm khuẩn và tình trạng bệnh nhân.
+- 6. Cần phối hợp với biện pháp điều trị khác: khi nhiễm khuẩn có ổ mủ, hoại tử mô, vật lạ (sỏi) thì cho kháng sinh phải kèm theo thông mủ, phẫu thuật.
+
+#### 3.2. NHỮNG NGUYÊN NHÂN THẤT BẠI TRONG VIỆC DỤNG KHÁNG SINH
+
+- 1. Chọn kháng sinh không đúng phổ tác dụng
+- 2. Kháng sinh không đạt được tới ngưỡng tác dụng tại ổ nhiễm khuẩn, do liều lượng không hợp lý, do dược động học không thích hợp, do tương tác thuốc làm giảm tác dụng của kháng sinh
+- 3. Do vi khuẩn đã kháng thuốc. Cần thay kháng sinh khác hoặc phối hợp kháng sinh.
+
+#### 3.3. VI KHUẨN KHIẾN KHÁNG SINH
+
+{24}------------------------------------------------
+
+- 3.3.1. Kháng tự nhiên: vi khuẩn đã có tính kháng từ trước khi tiếp xúc với kháng sinh, như sản xuất β lactamase, cấu trúc của thành vi khuẩn không thấm với kháng sinh.
+- 3.3.2. Kháng mắc phải: vi khuẩn đang nhạy cảm với kháng sinh, sau một thời gian tiếp xúc, trở thành không nhạy cảm nữa, do:
+- \* Đột biến hoặc kháng qua nhiễm sắc thể.
+
+Mọi vi khuẩn đều có "protein đích" để gắn với kháng sinh cụ thể tại ribosom, DNA gyrase, RNA polymerase... Do đột biến, các "protein đích" đã thay đổi, không gắn kháng sinh nữa.
+
+\* Kháng qua plasmid: có nhiều dạng. Thường là sản xuất các enzym làm bất hoạt kháng sinh, hoặc giảm ái lực của kháng sinh với "protein đích", hoặc thay đổi đường chuyển hóa.
+
+Vi khuẩn kháng sinh có thể phát triển sự kháng chéo với kháng sinh trong cùng họ. Qua plasmid có thể kháng nhiều loại kháng sinh một lúc. Người lần đầu nếu nhiễm vi khuẩn đã kháng kháng sinh, mặc dù chưa dùng kháng sinh bao giờ đã có kháng kháng sinh ngay.
+
+Loại kháng mắc phải thường là do dùng kháng sinh không đúng liều hoặc lạm dụng thuốc, đang gây một trở ngại rất lớn cho việc điều trị.
+
+### 3.4. PHỐI HỢP KHÁNG SINH
+
+#### 3.4.1. CHỈ DỊNH PHỐI HỢP KHÁNG SINH
+
+- 1. Nhiễm 2 hoặc nhiều vi khuẩn một lúc
+- 2. Nhiễm khuẩn năng mà nguyên nhân chưa rõ
+- 3. Sử dụng tác dụng hiệp đồng làm tăng hoạt tính kháng sinh trong một số nhiễm khuẩn đặc biệt:
+  - . Viêm nội tâm mạc: penicilin + streptomycin
+  - . Trimethoprim + sulfamethoxazol
+  - . Kháng sinh β lactam + chất ức chế lactamase
+- 4. Phòng ngừa xuất hiện vi khuẩn kháng kháng sinh.
+
+Chỉ phối hợp kháng sinh cho một số ít các trường hợp nhiễm khuẩn trong bệnh viện như cầu khuẩn ruột, một số trực khuẩn gram (-) (trực khuẩn mủ xanh, trực khuẩn một loại Serratia, Enterobacter, Citrobacter...).
+
+# 3.4.2. NHƯỢC ĐIỂM CỦA PHỐI HỢP KHÁNG SINH
+
+Khi thay thuốc không hiểu rõ và phải phế bỏ không mong muốn:
+
+- . Dây gối không do sự chẩn đoán của vi khuẩn
+- . Ting tính của kháng sinh
+- . Hiểu hướng của kháng sinh
+- . Giảm thọ lâu dài
+
+Nói chung, nan hìn chỗ phế bỏ không mong muốn
+
+#### 3.4.3. MỘT SỐ VI KHUẨN THƯỜNG GẶP VÀ CÁCH CHỌN KHÁNG SINH.
+
+{25}------------------------------------------------
+
+# DƯỢC LÝ HỌC 2007 - ĐẠI HỌC Y HÀ NỘI SÁCH DÙNG CHO SINH VIÊN HỆ BÁC SĨ ĐA KHOA
+
+Bằng chứng i thiếu mét cách lựa chọn kháng sinh.
+
+{26}------------------------------------------------
+
+Bảng 14.2. Lựa chọn kháng sinh trong điều trị nhiễm khuẩn
+
+| Vi khuẩn                                       | Bệnh                                                                                                             | Thuốc được chọn                            |                                                         |                                                                         |
+|------------------------------------------------|------------------------------------------------------------------------------------------------------------------|--------------------------------------------|---------------------------------------------------------|-------------------------------------------------------------------------|
+| Vi khuẩn                                    | Đen                                                                                                             | Thuốc được chọn                            |                                                         |                                                                         |
+|                                                |                                                                                                                  | Thứ nhất                                   | Thứ hai                                                 | Thứ ba                                                                  |
+| Cầu khuẩn<br>Gr(+)<br>Tô cầu vàng              | Áp xe<br>Nhiễm khuẩn<br>huyết<br>Viam ném tìm<br>mục<br>Viam phế<br>Viam x-¬ng-<br>từu                          | Oxacillin<br>Nafcillin                     | Cephalosporin<br>I<br>Vancomycin                       | Clindamycin Erythromycin Trim+ sulfamethoxazol Ciprofloxacin + rifampin |
+| Li <sup>a</sup> n cầu sinh<br>mình (nhân A)      | Vi <sup>a</sup> m nhang<br>Vi <sup>a</sup> m tai giai,<br>xoang<br>Vi <sup>a</sup> m phế<br>Nhiễm khuẩn<br>huyết                                            | Penicillin<br>Amoxicillin                    | Cephalosporin<br>I<br>Vancomycin                       | Erythromycin<br>Clindamycin                                             |
+| Streptococcus viridans                         | Vi <sup>a</sup> m ném tìm<br>mục<br>Nhiễm khuẩn<br>huyết                                            | Penicillin G<br>Gentamycin                  | Ceptriaxon<br>(III)                                     | Vancomycin                                                              |
+| Phổ cầu                                      | Vi <sup>a</sup> m phế<br>Vi <sup>a</sup> m khí giai<br>Vi <sup>a</sup> m xoang<br>Vi <sup>a</sup> m tai            | Penicillin<br>Amoxicillin                    | Cephalosporin<br>I<br>TMP- SMZ                         | Chloramphenicol<br>macrolide<br>Clindamycin                              |
+| Cầu khuẩn<br>Gr(-)<br>Moraxella<br>catarrhalis | Vi <sup>a</sup> m tai<br>Vi <sup>a</sup> m xoang<br>Vi <sup>a</sup> m phế                                       | Amox+ clavulanat Ampi+ sulbactam TMP + SMZ | Cephalosporin<br>II- III                               | Ciprofloxacin<br>Tetracycline<br>Erythromycin                            |
+| Neisseria<br>meningitis                        |                                                                                                                  | Pen. G-<br>Rifampin                        | Ceft. Cefot.<br>minocyclin                              | Ciprofloxacin                                                           |
+| Trực khuẩn<br>Gr(+) Corynebacterium diphteriae    | Vi <sup>a</sup> m nhang<br>Vi <sup>a</sup> m phế<br>Vi <sup>a</sup> m thanh phong<br>quận                          | Erythromycin                               | Clindamycin                                             | Cephalosporin I<br>Rifampin                                            |
+| Corynebacterium<br>species, i<br>ký          | Vi <sup>a</sup> m ném tìm<br>mục<br>Nhiễm khuẩn<br>huyết                                            | Penicillin G + aminoglycoside Vancomycin    | Rifampicin + penicillin G<br>Ampicillin + sulbactam |                                                                         |
+| Trực khuẩn<br>Gr(-)<br>Escheria coli           | Nhiễm khuẩn<br>tiêu niệu                                                                                         | TMP- SMZ<br>Ciprofloxacin<br>Ampi+         | Pen + β-lactamase<br>penicillinase<br>Aminoglycoside             | Aztreonam<br>Nitrofurantoin<br>Doxycycline                              |
+
+|                           |                                                                                 | Aminogl                                                                           | id                                                        |                                         |
+|---------------------------|---------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|-----------------------------------------------------------|-----------------------------------------|
+| Proteus                   | Nhiễm khuẩn<br>tiết niệu                                                        | Ampi/ Amox                                                                        | Cephalosporin<br>Aminoglycosid                        | Ciprofloxacin hoặc Ofloxacin         |
+| Pseudomonas<br>aeruginosa | Nhiễm khuẩn<br>tiết niệu<br>Vi khuẩn<br>Nhiễm khuẩn<br>huyết      | Penicillin<br>G<br>Ceftazidim<br>Ciprofloxacin<br>Penicillin<br>Aminoglycosid | Aminoglycosid<br>Aztreonam<br>Ceftazidim + Aminogl | Imipenem<br>Imipenem + Aminogl<br>Aztreonam + |
+|                           |                                                                                 |                                                                                   | Ciprofloxacin                                             | aminoglycosid                           |
+| Salmonella                | Thêm<br>Phá thủng<br>Nhiễm khuẩn<br>huyết                            | Ciprofloxacin<br>Ceftriaxon<br>TMP + SMZ                                          | Ampicillin                                                 | Chloramphenicol                         |
+| Shigella                  | Viêm ruột cấp                                                                   | Ciprofloxacin                                                                     | TMP + SMZ                                                 | Amoxicillin                              |
+| Hemophilus<br>influenzae  | Vi khuẩn tai<br>giá<br>Vi khuẩn xoang<br>Vi khuẩn phế<br> | TMP + SMZ<br>Amoxicillin + Clavulanic acid                             | Cefuroxime<br>Amoxicillin/Ampicillin              | Ciprofloxacin<br>Azithromycin           |
+| Vibrio<br>cholerae        | Tổng<br>                                                                              | Doxycycline<br>Ciprofloxacin                                                       | TMP + SMZ                                                 | Chloramphenicol                         |
+
+# CÂU HỎI TỰ LƯỢNG GIÁ
+
+1. Trong các thuốc dưới đây, thuốc nào là kháng sinh? Kháng sinh diệt khuẩn? Kháng sinh kìm khuẩn?
+
+Penicillin, Streptomycin, Sulfonamide, Iod, Tetracycline, Erythromycin, Thuốc tím (KMnO4), Quinolone, Phenol.
+
+- 2. Hãy phân loại nhóm β-lactam theo cấu trúc hóa học và nêu đặc điểm.
+- 3. Hãy phân tích cơ chế tác dụng và tác dụng của Penicillin và Cephalosporin.
+- 4. Trình bày cơ chế tác dụng và áp dụng điều trị của aminoglycosid.
+- 5. Trình bày cơ chế tác dụng và áp dụng điều trị của:
+  - Nhóm Cloramphenicol
+  - Nhóm Tetracycline
+  - Nhóm Macrolide
+  - Nhóm Quinolone
+  - Thuốc phối hợp Sulfamid-Trimethoprim
+  - Nhóm 5-nitroimidazole.
+
+{28}------------------------------------------------
+
+# DƯỢC LÝ HỌC 2007 - ĐẠI HỌC Y HÀ NỘI SÁCH DÙNG CHO SINH VIÊN HỆ BÁC SĨ ĐA KHOA
+
+- 6. Hãy phân biệt độc tính của các nhóm kháng sinh β-lactam, aminoglycosid, Cloramphenicol, Tetracycline và Quinolone.
+- 7. Trình bày 6 nguy cơ tác động dồn dập và nguy cơ lý thuyết.
+- 8. Phân tích các nguy cơ tác động dồn dập trong việc di truyền sinh sản và phát triển.

@@ -3,3 +3,6 @@ transformers
 sentence-transformers
 chromadb
 accelerate
+fastapi
+uvicorn
+pydantic
