@@ -6,3 +6,6 @@ accelerate
 fastapi
 uvicorn
 pydantic
+pypdf
+docx2txt
+python-multipart
