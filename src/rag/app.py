@@ -147,6 +147,8 @@ def rank_chunks(query: str, chunks: list[str], top_k: int = ATTACHMENT_TOP_K) ->
 @app.post("/chat", response_model=ChatResponse)
 async def chat(
     message: Optional[str] = Form(None),
+    conversation_id: Optional[str] = Form(None),
+    custom_instructions: Optional[str] = Form(None),
     attachments: Optional[list[UploadFile]] = File(None),
 ):
     if not message or not message.strip():
@@ -185,7 +187,7 @@ async def chat(
             attachment_contexts.extend([f"[FILE: {filename}] {c}" for c in best_chunks])
 
     contexts = pipeline.retrieve(message, top_k=3, attachment_contexts=attachment_contexts)
-    reply = pipeline.generate(message, contexts)
+    reply = pipeline.generate(message, contexts, custom_instructions, conversation_id)
 
     if attachment_errors:
         error_note = "\n\n[Lưu ý file đính kèm]\n" + "\n".join(f"- {err}" for err in attachment_errors)
@@ -209,6 +211,7 @@ class RAGPipeline:
         print(f"3. Dang cau hinh mo hinh LLM {LLM_MODEL_NAME} de sinh cau tra loi...")
         api_key = "AIzaSyAlKDSo604-xIW99_r478ipCxIuXQE2VVw"
         self.llm_client = genai.Client(api_key=api_key)
+        self.chat_sessions = {}
 
         print("\n=> He thong da khoi dong thanh cong!")
 
@@ -236,7 +239,7 @@ class RAGPipeline:
 
         return trimmed_contexts
 
-    def generate(self, query: str, contexts: list):
+    def generate(self, query: str, contexts: list, custom_instructions: Optional[str] = None, conversation_id: Optional[str] = None):
         if not contexts:
             return "Xin lỗi, không có thông tin trong cơ sở dữ liệu liên quan đến câu hỏi này."
 
@@ -267,9 +270,14 @@ Bài thuốc 1: [Tên Bài Thuốc](https://vi.wikipedia.org/w/index.php?search=
 (Sau đó là lời hỏi về bệnh nền và lời khuyên bác sĩ)"""
 
         user_prompt = f"[NGỮ CẢNH TÌM ĐƯỢC MỚI NHẤT TỪ TÀI LIỆU]:\n{context_str}\n\n[CÂU HỎI HIỆN TẠI CỦA NGƯỜI DÙNG]: {query}"
+        
+        if custom_instructions and custom_instructions.strip():
+            user_prompt += f"\n\n[HƯỚNG DẪN TÙY CHỈNH TỪ NGƯỜI DÙNG BẮT BUỘC TUÂN THỦ]: {custom_instructions.strip()}"
 
-        if not hasattr(self, 'chat_session'):
-            self.chat_session = self.llm_client.chats.create(
+        session_key = conversation_id if conversation_id else "temp_session"
+
+        if session_key not in self.chat_sessions:
+            self.chat_sessions[session_key] = self.llm_client.chats.create(
                 model=LLM_MODEL_NAME,
                 config=types.GenerateContentConfig(
                     system_instruction=system_instruction,
@@ -278,7 +286,9 @@ Bài thuốc 1: [Tên Bài Thuốc](https://vi.wikipedia.org/w/index.php?search=
             )
 
         try:
-            response = self.chat_session.send_message(user_prompt)
+            response = self.chat_sessions[session_key].send_message(user_prompt)
+            if session_key == "temp_session":
+                del self.chat_sessions[session_key]
             return response.text
         except Exception as e:
             return f"[Lỗi từ Gemini API]: {e}"
