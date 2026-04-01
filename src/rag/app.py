@@ -46,6 +46,10 @@ class HealthResponse(BaseModel):
     status: str
 
 
+class ExtractFactsResponse(BaseModel):
+    facts: list[str]
+
+
 _pipeline: Optional['RAGPipeline'] = None
 
 
@@ -149,6 +153,8 @@ async def chat(
     message: Optional[str] = Form(None),
     conversation_id: Optional[str] = Form(None),
     custom_instructions: Optional[str] = Form(None),
+    history: Optional[str] = Form(None),
+    long_term_memory: Optional[str] = Form(None),
     attachments: Optional[list[UploadFile]] = File(None),
 ):
     if not message or not message.strip():
@@ -187,13 +193,59 @@ async def chat(
             attachment_contexts.extend([f"[FILE: {filename}] {c}" for c in best_chunks])
 
     contexts = pipeline.retrieve(message, top_k=3, attachment_contexts=attachment_contexts)
-    reply = pipeline.generate(message, contexts, custom_instructions, conversation_id)
+    reply = pipeline.generate(message, contexts, custom_instructions, conversation_id, history, long_term_memory)
 
     if attachment_errors:
         error_note = "\n\n[Lưu ý file đính kèm]\n" + "\n".join(f"- {err}" for err in attachment_errors)
         reply = f"{reply}{error_note}"
 
     return {"reply": reply}
+
+
+@app.post("/extract-facts", response_model=ExtractFactsResponse)
+async def extract_facts(
+    user_turn: Optional[str] = Form(None),
+    ai_turn: Optional[str] = Form(None),
+):
+    """Extract key health facts from a single conversation turn for long-term memory storage."""
+    if not user_turn and not ai_turn:
+        return {"facts": []}
+
+    pipeline = get_pipeline()
+
+    extraction_prompt = f"""Bạn là hệ thống phân tích cuộc trò chuyện y tế. 
+Hãy trích xuất các thông tin sức khỏe QUAN TRỌNG, CÁ NHÂN mà người dùng đã tiết lộ trong đoạn hội thoại sau.
+Chỉ lấy các thông tin như: dị ứng, bệnh nền, thuốc đang dùng, sở thích y tế cá nhân.
+KHÔNG lấy câu hỏi chung, câu trả lời của AI, hay thông tin không liên quan đến cá nhân người dùng.
+Trả về danh sách JSON thuần túy (không có markdown), ví dụ: ["Dị ứng với cam thảo", "Bị tiểu đường type 2"]
+Nếu không có thông tin cá nhân quan trọng, trả về: []
+
+Đoạn hội thoại:
+Người dùng: {user_turn or ''}
+AI: {ai_turn or ''}
+
+Danh sách thông tin cá nhân (JSON array):"""
+
+    try:
+        response = pipeline.llm_client.models.generate_content(
+            model=LLM_MODEL_NAME,
+            contents=extraction_prompt,
+            config=types.GenerateContentConfig(temperature=0.1),
+        )
+        raw = (response.text or "").strip()
+        # Strip markdown code fences if present
+        raw = re.sub(r"^```[a-z]*\n?", "", raw).strip()
+        raw = re.sub(r"\n?```$", "", raw).strip()
+        import json
+        facts = json.loads(raw)
+        if not isinstance(facts, list):
+            facts = []
+        # Only keep string entries
+        facts = [f for f in facts if isinstance(f, str) and f.strip()]
+    except Exception:
+        facts = []
+
+    return {"facts": facts}
 
 
 class RAGPipeline:
@@ -209,7 +261,7 @@ class RAGPipeline:
         self.embedding_model = SentenceTransformer(EMBEDDING_MODEL_NAME)
 
         print(f"3. Dang cau hinh mo hinh LLM {LLM_MODEL_NAME} de sinh cau tra loi...")
-        api_key = "AIzaSyAlKDSo604-xIW99_r478ipCxIuXQE2VVw"
+        api_key = "AIzaSyAWBnVyW_pelJp-fn6MCAngfu9tx0arjpc"
         self.llm_client = genai.Client(api_key=api_key)
         self.chat_sessions = {}
 
@@ -239,7 +291,7 @@ class RAGPipeline:
 
         return trimmed_contexts
 
-    def generate(self, query: str, contexts: list, custom_instructions: Optional[str] = None, conversation_id: Optional[str] = None):
+    def generate(self, query: str, contexts: list, custom_instructions: Optional[str] = None, conversation_id: Optional[str] = None, history: Optional[str] = None, long_term_memory: Optional[str] = None):
         if not contexts:
             return "Xin lỗi, không có thông tin trong cơ sở dữ liệu liên quan đến câu hỏi này."
 
@@ -269,8 +321,18 @@ Bài thuốc 1: [Tên Bài Thuốc](https://vi.wikipedia.org/w/index.php?search=
 
 (Sau đó là lời hỏi về bệnh nền và lời khuyên bác sĩ)"""
 
-        user_prompt = f"[NGỮ CẢNH TÌM ĐƯỢC MỚI NHẤT TỪ TÀI LIỆU]:\n{context_str}\n\n[CÂU HỎI HIỆN TẠI CỦA NGƯỜI DÙNG]: {query}"
-        
+        user_prompt = f"[NGỮ CẢNH TÌM ĐƯỢC MỚI NHẤT TỪ TÀI LIỆU]:\n{context_str}\n\n"
+
+        # Long-term memory: key health facts from past conversations
+        if long_term_memory and long_term_memory.strip():
+            user_prompt += f"[KÝ ỨC DÀI HẠN CỦA NGƯỜI DÙNG - BẮT BUỘC GHI NHỚ KHI TƯ VẤN]:\n{long_term_memory.strip()}\n\n"
+
+        # Short-term history: messages from same conversation
+        if history and history.strip():
+            user_prompt += f"[LỊCH SỬ TRÒ CHUYỆN TRƯỚC ĐÓ - HÃY GHI NHỚ CÁC THÔNG TIN NÀY]:\n{history.strip()}\n\n"
+
+        user_prompt += f"[CÂU HỎI HIỆN TẠI CỦA NGƯỜI DÙNG]: {query}"
+
         if custom_instructions and custom_instructions.strip():
             user_prompt += f"\n\n[HƯỚNG DẪN TÙY CHỈNH TỪ NGƯỜI DÙNG BẮT BUỘC TUÂN THỦ]: {custom_instructions.strip()}"
 
