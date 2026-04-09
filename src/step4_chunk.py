@@ -56,7 +56,7 @@ def _extract_title(text: str) -> str:
     return "Không có tiêu đề"
 
 
-def chunk_recipe_based(text: str, source_name: str) -> list[dict]:
+def chunk_recipe_based(text: str, source_name: str, ebook_id: str | None = None) -> list[dict]:
     """
     Chunking theo ranh giới bài thuốc.
     Mỗi chunk = 1 section hoàn chỉnh (Tên + Thành phần + Liều lượng + Cách dùng).
@@ -67,15 +67,18 @@ def chunk_recipe_based(text: str, source_name: str) -> list[dict]:
     if not boundaries:
         # Không tìm thấy pattern → trả về toàn bộ text như 1 chunk
         logger.warning(f"   ⚠️  Không detect được bài thuốc, dùng toàn bộ text")
+        meta = {
+            "source": source_name,
+            "title": _extract_title(text),
+            "chunk_index": 0,
+            "method": "full_text",
+        }
+        if ebook_id:
+            meta["ebookId"] = ebook_id
         return [{
             "id": f"{source_name}_chunk_0",
             "text": text.strip(),
-            "metadata": {
-                "source": source_name,
-                "title": _extract_title(text),
-                "chunk_index": 0,
-                "method": "full_text",
-            }
+            "metadata": meta,
         }]
     
     chunks = []
@@ -89,23 +92,26 @@ def chunk_recipe_based(text: str, source_name: str) -> list[dict]:
         
         title = _extract_title(chunk_text)
         
+        meta = {
+            "source": source_name,
+            "title": title,
+            "chunk_index": idx,
+            "start_line": start,
+            "end_line": end,
+            "method": "recipe_based",
+        }
+        if ebook_id:
+            meta["ebookId"] = ebook_id
         chunks.append({
             "id": f"{source_name}_chunk_{idx}",
             "text": chunk_text,
-            "metadata": {
-                "source": source_name,
-                "title": title,
-                "chunk_index": idx,
-                "start_line": start,
-                "end_line": end,
-                "method": "recipe_based",
-            }
+            "metadata": meta,
         })
     
     return chunks
 
 
-def chunk_sliding_window(text: str, source_name: str, chunk_size: int = 1000, overlap: int = 200) -> list[dict]:
+def chunk_sliding_window(text: str, source_name: str, chunk_size: int = 1000, overlap: int = 200, ebook_id: str | None = None) -> list[dict]:
     """
     Fallback: chunking theo sliding window (dùng khi recipe_based không hiệu quả).
     """
@@ -118,17 +124,20 @@ def chunk_sliding_window(text: str, source_name: str, chunk_size: int = 1000, ov
         chunk_text = text[start:end].strip()
         
         if chunk_text:
+            meta = {
+                "source": source_name,
+                "title": _extract_title(chunk_text),
+                "chunk_index": idx,
+                "char_start": start,
+                "char_end": end,
+                "method": "sliding_window",
+            }
+            if ebook_id:
+                meta["ebookId"] = ebook_id
             chunks.append({
                 "id": f"{source_name}_chunk_{idx}",
                 "text": chunk_text,
-                "metadata": {
-                    "source": source_name,
-                    "title": _extract_title(chunk_text),
-                    "chunk_index": idx,
-                    "char_start": start,
-                    "char_end": end,
-                    "method": "sliding_window",
-                }
+                "metadata": meta,
             })
             idx += 1
         
@@ -155,6 +164,7 @@ def chunk(clean_results: list[dict], config: dict, output_dir: str) -> list[dict
     strategy = config.get("strategy", "recipe_based")
     chunk_size = config.get("chunk_size", 1000)
     overlap = config.get("overlap", 200)
+    ebook_id = config.get("ebook_id", None)
 
     all_chunks = []
 
@@ -169,13 +179,13 @@ def chunk(clean_results: list[dict], config: dict, output_dir: str) -> list[dict
         source_name = Path(cleaned_path).stem
         
         if strategy == "recipe_based":
-            file_chunks = chunk_recipe_based(text, source_name)
+            file_chunks = chunk_recipe_based(text, source_name, ebook_id=ebook_id)
             # Nếu recipe_based chỉ tạo 1 chunk (toàn bộ text), thử sliding_window
             if len(file_chunks) == 1 and len(text) > chunk_size * 1.5:
                 logger.info(f"   🔄 Fallback sang sliding_window")
-                file_chunks = chunk_sliding_window(text, source_name, chunk_size, overlap)
+                file_chunks = chunk_sliding_window(text, source_name, chunk_size, overlap, ebook_id=ebook_id)
         else:
-            file_chunks = chunk_sliding_window(text, source_name, chunk_size, overlap)
+            file_chunks = chunk_sliding_window(text, source_name, chunk_size, overlap, ebook_id=ebook_id)
         
         # Lưu JSON
         json_path = out_path / f"{source_name}.json"

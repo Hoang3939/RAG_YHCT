@@ -9,6 +9,7 @@ paths:
   cleaned_dir: "data/cleaned"
   chunks_dir: "data/chunks"
   chroma_dir: "data/chroma_db"
+  epub_dir: "data/epub"
 
 # Bước 2: Marker OCR
 marker:
@@ -47,6 +48,7 @@ chunking:
   strategy: "recipe_based"    # recipe_based hoặc sliding_window
   chunk_size: 1000            # cho sliding_window fallback
   overlap: 200
+  ebook_id: null              # Sẽ được override bởi --ebook-id CLI arg
 
 # Bước 5: Embedding + ChromaDB
 embedding:
@@ -54,3 +56,14 @@ embedding:
   collection_name: "yhct_bai_thuoc"
   distance_metric: "cosine"
   batch_size: 8
+
+# Bước 2b: Làm nét ảnh (OpenCV)
+image_enhance:
+  amount: 1.5                 # Cường độ sharpening (1.0 = nhẹ, 2.0 = mạnh)
+  denoise: true               # Khử nhiễu trước khi sharpen
+
+# Bước 3b: EPUB Generation (Pandoc)
+epub:
+  language: "vi"
+  default_author: null        # Để null sẽ không gắs author
+  default_title: null         # Để null sẽ tự trích xuất từ file .md
