@@ -17,6 +17,13 @@ torchvision
 sentence-transformers>=2.7.0
 chromadb
 
+# ----- Bước 2b: Làm nét ảnh (OpenCV) -----
+opencv-python-headless
+
+# ----- Bước 3b: EPUB & Callback -----
+supabase
+requests
+
 # ----- Pipeline utilities -----
 pyyaml
 tqdm
