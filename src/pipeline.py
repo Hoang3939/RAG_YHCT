@@ -2,18 +2,23 @@
 YHCT Pipeline Runner - Quy trình số hóa sách Y Học Cổ Truyền
 =============================================================
 
-Chạy tuần tự 5 bước, mỗi bước tạo output kiểm tra được:
-  Bước 1: Thu thập & validate file đầu vào
-  Bước 2: Marker OCR → data/markdown/*.md
-  Bước 3: Qwen2.5-VL-3B làm sạch → data/cleaned/*.md
-  Bước 4: Chunking → data/chunks/*.json + *_preview.md
-  Bước 5: Embedding → data/chroma_db/ + embedding_report.md
+Chạy tuần tự các bước, mỗi bước tạo output kiểm tra được:
+  Bước 1:  Thu thập & validate file đầu vào
+  Bước 2:  Marker OCR → data/markdown/*.md
+  Bước 2b: Làm nét ảnh (OpenCV)
+  Bước 3:  Qwen2.5-VL-3B làm sạch → data/cleaned/*.md
+  Bước 3b: Pandoc → data/epub/*.epub
+  Bước 4:  Chunking → data/chunks/*.json + *_preview.md
+  Bước 5:  Embedding → data/chroma_db/ + embedding_report.md
+  Callback: Upload EPUB → Supabase + cập nhật DB
 
 Sử dụng:
-  python pipeline.py                      # Chạy full pipeline
-  python pipeline.py --step 2             # Chạy riêng bước 2
-  python pipeline.py --step 2 --step 3    # Chạy bước 2 và 3
-  python pipeline.py --config my.yaml     # Dùng config khác
+  python pipeline.py                          # Chạy full pipeline
+  python pipeline.py --step 2                 # Chạy riêng bước 2
+  python pipeline.py --step 2 --step 3        # Chạy bước 2 và 3
+  python pipeline.py --ebook-id <uuid>        # Truyền ebookId cho metadata
+  python pipeline.py --job-id <uuid>          # Truyền jobId cho callback
+  python pipeline.py --config my.yaml         # Dùng config khác
 """
 import argparse
 import logging
@@ -84,6 +89,33 @@ def run_step5(chunks: list[dict], config: dict) -> dict:
     )
 
 
+def run_step2b(config: dict) -> dict:
+    """Bước 2b: Làm nét ảnh (OpenCV Unsharp Mask)."""
+    from image_enhance import sharpen_all_books
+    return sharpen_all_books(
+        config["paths"]["markdown_dir"],
+        amount=config.get("image_enhance", {}).get("amount", 1.5),
+        denoise=config.get("image_enhance", {}).get("denoise", True),
+    )
+
+
+def run_step3b(clean_results: list[dict], config: dict) -> list[dict]:
+    """Bước 3b: Pandoc → EPUB."""
+    from step3b_epub import build_epub
+    return build_epub(
+        clean_results,
+        config.get("epub", {}),
+        config["paths"]["epub_dir"],
+        config["paths"]["markdown_dir"],
+    )
+
+
+def run_callback(epub_results: list[dict], ebook_id: str | None, job_id: str | None) -> dict:
+    """Callback: Upload EPUB → Supabase & cập nhật DB."""
+    from callback import run_callback as _run_callback
+    return _run_callback(epub_results, ebook_id, job_id)
+
+
 def main():
     parser = argparse.ArgumentParser(
         description="YHCT Pipeline - Số hóa sách Y Học Cổ Truyền",
@@ -97,6 +129,14 @@ def main():
     parser.add_argument(
         "--step", type=int, action="append",
         help="Chạy riêng bước cụ thể (1-5). Có thể dùng nhiều lần.",
+    )
+    parser.add_argument(
+        "--ebook-id", type=str, default=None,
+        help="UUID của ebook trong SQL Server (để gắn vào metadata chunk).",
+    )
+    parser.add_argument(
+        "--job-id", type=str, default=None,
+        help="UUID của pipeline job (để callback cập nhật status).",
     )
     args = parser.parse_args()
 
@@ -115,6 +155,12 @@ def main():
     # Xác định bước cần chạy
     steps = sorted(set(args.step)) if args.step else [1, 2, 3, 4, 5]
     logger.info(f"📋 Các bước sẽ chạy: {steps}")
+    if args.ebook_id:
+        logger.info(f"📚 Ebook ID: {args.ebook_id}")
+        # Inject ebookId vào chunking config
+        config.setdefault("chunking", {})["ebook_id"] = args.ebook_id
+    if args.job_id:
+        logger.info(f"🔧 Job ID: {args.job_id}")
     logger.info("")
 
     start_time = time.time()
@@ -123,6 +169,7 @@ def main():
     files = None
     digitize_results = None
     clean_results = None
+    epub_results = None
     chunks = None
     embed_stats = None
 
@@ -156,6 +203,15 @@ def main():
             digitize_results = run_step2(files, config)
             logger.info(f"⏱️  Bước 2 hoàn thành trong {time.time()-t:.1f}s\n")
 
+        # ----- Bước 2b: Làm nét ảnh -----
+        if 2 in steps or (not args.step):
+            logger.info("━" * 50)
+            logger.info("🖼️  BƯỚC 2b: Làm nét ảnh (OpenCV)")
+            logger.info("━" * 50)
+            t = time.time()
+            enhance_stats = run_step2b(config)
+            logger.info(f"⏱️  Bước 2b hoàn thành trong {time.time()-t:.1f}s\n")
+
         # ----- Bước 3 -----
         if 3 in steps:
             logger.info("━" * 50)
@@ -172,6 +228,28 @@ def main():
             t = time.time()
             clean_results = run_step3(digitize_results, config)
             logger.info(f"⏱️  Bước 3 hoàn thành trong {time.time()-t:.1f}s\n")
+
+        # ----- Bước 3b: EPUB Generation -----
+        if 3 in steps or (not args.step):
+            logger.info("━" * 50)
+            logger.info("📘 BƯỚC 3b: Đóng gói EPUB (Pandoc)")
+            logger.info("━" * 50)
+
+            if clean_results is None:
+                clean_results = _load_existing_cleaned(config)
+
+            t = time.time()
+            epub_results = run_step3b(clean_results, config)
+            logger.info(f"⏱️  Bước 3b hoàn thành trong {time.time()-t:.1f}s\n")
+
+            # Callback: Upload EPUB lên Supabase
+            if epub_results and (args.ebook_id or args.job_id):
+                logger.info("━" * 50)
+                logger.info("☁️  CALLBACK: Upload EPUB → Supabase")
+                logger.info("━" * 50)
+                t = time.time()
+                run_callback(epub_results, args.ebook_id, args.job_id)
+                logger.info(f"⏱️  Callback hoàn thành trong {time.time()-t:.1f}s\n")
 
         # ----- Bước 4 -----
         if 4 in steps:
@@ -220,7 +298,9 @@ def main():
     logger.info("")
     logger.info("📁 Output có thể kiểm tra:")
     logger.info(f"   📄 OCR Markdown:      data/markdown/*.md")
+    logger.info(f"   🖼️  Ảnh đã làm nét:    data/markdown/*/")
     logger.info(f"   🧹 Text đã sửa:       data/cleaned/*.md")
+    logger.info(f"   📘 EPUB:              data/epub/*.epub")
     logger.info(f"   ✂️  Chunks preview:     data/chunks/*_preview.md")
     logger.info(f"   📊 Chunks JSON:        data/chunks/*.json")
     logger.info(f"   🔍 Embedding report:   data/chunks/embedding_report.md")
