@@ -44,3 +44,8 @@ data/raw/*
 !data/raw/.gitkeep
 src/data/raw/*
 !src/data/raw/.gitkeep
+
+.roo
+.rooignore
+.roomodes
+roo-code-settings-optimized.json
