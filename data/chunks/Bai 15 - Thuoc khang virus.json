@@ -1,0 +1,170 @@
+[
+  {
+    "id": "Bai 15 - Thuoc khang virus_chunk_0",
+    "text": "# Bài 15: THUỐC KHÁNG VIRUS (NHÓM KHÁNG VIRUS SAO CHÉP NGƯỚC)",
+    "metadata": {
+      "source": "Bai 15 - Thuoc khang virus",
+      "title": "Bài 15: THUỐC KHÁNG VIRUS (NHÓM KHÁNG VIRUS SAO CHÉP NGƯỚC)",
+      "chunk_index": 0,
+      "start_line": 2,
+      "end_line": 4,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 15 - Thuoc khang virus_chunk_1",
+    "text": "# MỤC TIÊU HỌC TẬP: Sau khi học xong bài này, sinh viên có khả năng:\n\n- 1. Trình bày được các giai đoạn phát triển của virus sao chép ngược và vị trí có thể tác động của thuốc.\n- 2. Trình bày được cơ chế tác dụng và độc tính của zidovudin, nevirapin và indinavir.\n\nVirus gồm có loại 1 hoặc 2 chuỗi ADN hoặc ARN được bọc trong một vỏ protein gọi là *capsid*. Một số virus có cả vỏ lipoprotein, và giống như capsid, vỏ này có thể chứa các protein kháng nguyên. Virus bắt buộc phải sống ký sinh trong tế bào vật chủ, sự sao chép của chúng phụ thuộc chủ yếu vào các quá trình tổng hợp của tế bào vật chủ.\n\n- Loại ADN virus như poxvirus (gây bệnh đậu mùa), herpesvirus (gây thuỷ đậu, herpes, zona), adenovirus (viêm kết mạc, viêm họng), hepa AND virus (viêm gan B) và papillomavirus (hột cơm). Sau khi thâm nhập được vào nhân tế bào vật chủ, ADN virus được sao mã sớm vào ARN m bởi ARN polymerase của tế bào vật chủ, ARN được dịch mã theo cách thông thường của tế bào vật chủ để thành các protein đặc hiệu của virus. Riêng virus đậu mùa, do có ARN polymerase riêng nên có thể sao chép ngay trong bào tương của tế bào vật chủ.\n- Loại ARN virus gồm rubellavirus (gây bệnh sởi Đức [German measles], rubeon), rhabdovirus (bệnh dại), picoARNvirus (bệnh bại liệt, viêm màng não, cảm lạnh), arenavirus (viêm màng não, sốt Lassa), arbovirus (sốt vàng), orthomyxovirus (cúm), paramyxovirus (sởi, quai bị).\n\nVới ARN virus, việc sao chép trong tế bào vật chủ sẽ dựa vào hoặc là các enzym trong virion (hạt virus) để tổng hợp $ARN_m$ cho nó, hoặc là ARN virus được dùng như chính $ARN_m$ của nó. $ARN_m$ được dịch mã thành các protein virus, kể cả ARN polymerase, enzym chi phối sự tổng hợp nhiều $ARN_m$ virus.\n\nMột nhóm ARN virus trong loại này là retrovirus có chứa enzym reverse transcriptase (enzym sao mã ngược), tạo ADN từ ARN virus. Sau đó, bản sao ADN tích hợp vào genom (bộ gen) của vật chủ (lúc đó được coi như provirus) và được sao mã thành cả ARN genom và ARN $_{\\rm m}$ để dịch mã thành các protein virus (HIV).\n\nTrong nhiều bệnh nhiễm virus, đỉnh điểm của sự sao chép của virus là vào ngay trước lúc triệu chứng lâm sàng xuất hiện. Vì vậy, hiệu quả điều trị lâm sàng tối ưu là phải bắt đầu điều trị sớm. Các thuốc kháng virus cần phải: ngăn cản sự xâm nhập của virus vào tế bào và phải có hoạt tính với virus trong tế bào, nghĩa là phải có tính đặc hiệu.\n\nDựa vào các bước trong quá trình sao chép, nhân đôi của virus mà nghiên cứu các thuốc kháng virus, theo bảng 15.1\n\n#### Thuốc kháng virus sao chép ngược (Antiretroviral agents): thuốc chống HIV.\n\nHIV (human immunodeficiency virus) là virus sao chép ngược. ARN tấn công vào các tế bào lympho CD<sub>4</sub>, đại thực bào và tế bào thần kinh sợi nhánh (dendritic cells). Nghiên cứu vòng đời của HIV trong tế bào chính là tìm mục tiêu tác động của thuốc.\n\n{1}------------------------------------------------\n\nHình 15.1 dưới đây trình bày các giai đoạn phát triển của HIV và mục tiêu có thể tác động của thuốc.\n\nBảng 15.1: Các giai đoạn sao chép của virus và mục tiêu tác động của thuốc chống virus\n\n| Của thuốc chống virus |                                                                                                           |  |  |\n|------------------------|------------------------------------------------------------------------------------------------------|---|---|\n| Giai đoạn sao chép      | Các nhóm thuốc                                                                                   |  |  |\n| - Bám dính và xâm nhập  |                                                                                               |  |  |\n| Bám dính               | - Bẫy receptor hòa tan, kháng receptor kháng thể ức chế protein kết hợp.                     |  |  |\n| Xâm nhập                |                                                                                               |  |  |\n| - Tháo vỏ               | - Chẹn kênh ion, chất làm vững bền màng capsid.                                         |  |  |\n| Giải phóng genom của virus | Úc chế các enzym của virus: ADN polymerase, ARN polymerase, reverse transcriptase, helicase, primase hoặc integrase. |  |  |\n| - Sao mã của genom virus | - Interferon, antisense oligonucleotid ribozym.                                               |  |  |\n|                                     | - Các chất ức chế protein điều hòa.                                                  |  |  |\n| - Dịch mã của protein virus |                                                                                               |  |  |\n| Các protein điều hòa (sớm) |                                                                                           |  |  |\n| Các protein cấu trúc (muộn) | <ul><li>Các chất ức chế protease</li><li>Interferon, các chất ức chế protein tập hợp</li></ul> |  |  |\n| - Thay đổi sau dịch mã    |                                                                                           |  |  |\n| - Tập hợp các thành phần của virion | Chất ức chế neuraminidase, kháng thể kháng virus.                                       |  |  |\n| - Thoát khỏi tế bào vật chủ |                                                                                           |  |  |\n\n{2}------------------------------------------------\n\n![](https://example.com/Picture_1.jpeg)\n\nHình 15.1. Quá trình phát triển của HIV trong tế bào vật chủ\n\n- 1) Virus gắn vào các receptor CD<sub>4</sub>\n- 2) Hòa màng và thoát vỏ của virus\n- 3) Sao chép ngược từ ARN → ADN\n- 4) Tích hợp của ADN virus vào ADN vật chủ\n- 5) Sao mã muộn hay sự tổng hợp protein của virus\n- 6) Lắp ráp hay tổ hợp lại của virus và nẩy chồi; φ: ARN virus; φ. ARN và enzym reverse transcriptase.\n\nQua hình trên, về lý thuyết, có thể nghiên cứu các thuốc tác động vào các khâu sau:\n\n- Ngăn cản virus gắn vào các receptor tế bào (1)\n- Ngăn cản sự hòa màng và thoát vỏ của virus (2)\n- Kìm hãm sự sao chép ngược từ ARN (3)\n- Ngăn cản sự tích hợp của ADN virus vào ADN của tế bào vật chủ (4).\n- Ngăn cản sự sao mã muôn hay sự tổng hợp protein của virus (5)\n- Kìm hãm sự lắp ráp hay sự tổ hợp lại của virus và sự nẩy chồi (6).\n\nỞ mỗi giai đoạn trên đều có những cơ chế đặc hiệu và những enzym đặc hiệu riêng cho HIV, và như vậy có thể tìm ra các thuốc ức chế thích hợp cho từng giai đoạn. Tuy nhiên, do nhiều khó khăn, các nghiên cứu hiện nay phần lớn tập trung vào các loại thuốc ức chế enzym sao chép ngược (reverse transcriptase- RT), protease và integrase.\n\nRT là enzym có tác dụng chuyển mạch đơn ARN của HIV thành mạch kép ADN (giai đoạn 3 trên sơ đồ) trước khi xâm nhập vào nhiễm sắc thể của tế bào vật chủ. Thuốc ức chế RT có 2 loại:\n\n- Thuốc ức chế nucleosid reverse transcriptase (NRTI): tác dụng rất sớm ở giai đoạn sao chép của HIV, ngăn cản nhiễm khuẩn cấp tính của tế bào, rất ít tác dụng trên tế bào đã nhiễm HIV. Các thuốc này đều là \"tiền thuốc\", có cấu trúc tương tự như một thành phần cấu tạo của ADN nhưng phải được enzym ở bào tương của tế bào vật chủ phosphoryl hóa mới trở nên có hoạt tính là nhóm thuốc quan trọng nhất trong công thức phối hợp thuốc để điều trị HIV.\n- Thuốc ức chế non-nucleosid reverse transcriptase (NNRTI): Thuốc ức chế enzym sao chép ngược không phải nucleosid là thuốc tổng hợp có khả năng gắn vào canh vi trí tác động của RT,\n\n{3}------------------------------------------------\n\nlàm thay đổi hình dáng của vị trí này nên enzym bị mất hoạt tính. Thuốc không cần qua giai đoạn phosphoryl hóa như NRTI và chỉ có tác động trên HIV - 1. Tất cả đều chuyển hóa ở gan qua Cyt.  $P_{450}$ , gây cảm ứng enzym nên làm tăng chuyển hóa của chính nó (phải tăng liều khi dùng kéo dài) và một số thuốc dùng cùng.\n\nIntegrase là enzym có tác dụng găm ADN của provirus vào nhiễm sắc thể của tế bào vật chủ. Nếu ức chế được enzym này sẽ làm HIV không nhân lên được trong tế bào ký sinh và sẽ bị tiêu diệt. Hiện còn là bước nghiên cứu ở phòng thí nghiệm.\n\nCác protease là các enzym tham gia trong quá trình tổng hợp nhiều protein cấu trúc của lõi virus và các enzym chủ yếu, trong đó có cả RT và chính bản thân protease. Ức chế protease thì HIV chỉ là các virion (hạt virus) không trưởng thành và không gây bệnh được. Vì vậy, hướng nghiên cứu này rất hấp dẫn.\n\nTrong vòng đời của HIV, các enzym tác động như sau:\n\n![](_page_3_Figure_5.jpeg)\n\nBảng 15.2: Các thuốc chống HIV\n\n| Tên gốc                    | Tên thương mại          | Hiệu quả kháng HIV |\n|----------------------------|-------------------------|--------------------|\n| Ức chế nucleosid           |                         |                    |\n| reverse transcriptase(NRT) |                         |                    |\n| Zidovudin                  | AZT, Retrovir, Videx EC | ++                 |\n| Didanosin                  | ddI, Videx              | ++                 |\n|                            | D4T, Zerit              | ++                 |\n\n{4}------------------------------------------------\n\n| Stavudin                     | ddC, Hivid          | +   |\n|------------------------------|---------------------|-----|\n| Zalcitabin                   | 3 TC, Epivir        | ++  |\n| Lamivudin                    |                     |     |\n| Ức chế nonnucleosid          |                     |     |\n| reverse transcriptase (NNRT) | Viramune            | +++ |\n| Nevirapin                    | Sustiva             | +++ |\n| Efavirenz                    |                     |     |\n| Ức chế protease              | Invirase, Fortovase | ++  |\n| Saquinavir                   | Crixivan            | +++ |\n| Indinavir                    | Norvir              | +++ |\n| Ritonavir                    | Viracept            | +++ |\n| Nelfinavir                   | Agenerase           | +++ |\n| Amprenavir                   | Kaletra             | +++ |\n| Lopinavir                    |                     |     |\n|                              |                     |     |\n\nCác thuốc này phần lớn còn đang được nghiên cứu và đánh giá trên lâm sàng. Dưới đây là một số thuốc đã được sử dụng, hiện có ở Việt Nam.",
+    "metadata": {
+      "source": "Bai 15 - Thuoc khang virus",
+      "title": "MỤC TIÊU HỌC TẬP: Sau khi học xong bài này, sinh viên có khả năng:",
+      "chunk_index": 1,
+      "start_line": 4,
+      "end_line": 121,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 15 - Thuoc khang virus_chunk_2",
+    "text": "# 1. THUỐC ỨC CHẾ NRT\n\n#### 1.1. Zidovudin (azidothymidin, AZT)\n\nZidovudin là chất tổng hợp tương tự thymidin, lúc đầu để chống ung thư (Horwitz - 1964), sau thấy có tác dụng chống virus (Ostertag, 1974) và đến 1985 thì Mitsuya lần đầu tiên thấy có tác dụng ức chế được HIV-1 in vitro",
+    "metadata": {
+      "source": "Bai 15 - Thuoc khang virus",
+      "title": "1. THUỐC ỨC CHẾ NRT",
+      "chunk_index": 2,
+      "start_line": 121,
+      "end_line": 127,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 15 - Thuoc khang virus_chunk_3",
+    "text": "### 1.1.1. Cơ chế tác dụng\n\nSau khi nhập vào tế bào, zidovudin cũng phải được phosphoryl hóa 3 lần để thành zidovudin 5 - triphosphat mới có hoạt tính. Trong tế bào, dạng hoạt tính có t/2 ≈ 3 giờ. Zidovudin 5-triphosphat ức chế tranh chấp với deoxythymidin triphosphat của RT. Ngoài ra còn tranh chấp với thymidin triphosphat để tích hợp vào ADN provirus, làm kết thúc sớm chuỗi ADN, tạo ra ADN provirus không hoàn chỉnh. In vitro, zidovudin chống được HIV - 1, HIV- 2 và các virus hướng lympho T (T cell lymphotropic viruses) của người.",
+    "metadata": {
+      "source": "Bai 15 - Thuoc khang virus",
+      "title": "1.1.1. Cơ chế tác dụng",
+      "chunk_index": 3,
+      "start_line": 127,
+      "end_line": 131,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 15 - Thuoc khang virus_chunk_4",
+    "text": "### 1.1.2. Dược động học\n\nHấp thu nhanh qua tiêu hóa và phân bố vào mọi mô, nồng độ trong dịch não tuỷ bằng 60% trong huyết tương. Sinh khả dụng khoảng 65%; t/2 huyết tương là 1,1 giờ, nhưng dạng hoạt tính trong tế bào có t/2 ≈ 3 giờ. Thải trừ 90% qua thận dưới dạng chuyển hóa và không chuyển hóa.",
+    "metadata": {
+      "source": "Bai 15 - Thuoc khang virus",
+      "title": "1.1.2. Dược động học",
+      "chunk_index": 4,
+      "start_line": 131,
+      "end_line": 135,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 15 - Thuoc khang virus_chunk_5",
+    "text": "## 1.1.3. Tác dụng không mong muốn\n\n- Độc tính chính là thiếu máu thường xảy ra trong 4 tuần đầu (7%), giảm bạch cầu (37%), giảm tiểu cầu.\n\n- Các tác dụng không mong muốn khác là nhức đầu, mất ngủ, chán ăn, buồn nôn, mệt mỏi, đau cơ xảy ra trong vài tuần đầu. Dùng thuốc chữa triệu chứng.\n- Tác dụng phụ xuất hiện chậm hơn, sau 6-17 tháng là tụ sắc tố ở các móng, cơn co giật, hội chứng giống viêm nhiều cơ.\n- Các thuốc ức chế phản ứng glucuronyl transferase ở gan (phản ứng giáng hóa AZT) như acetaminophen, aspirin, indometacin, probenecid sẽ làm tăng tai biến độc tính về máu của AZT nên cần tránh dùng chung.",
+    "metadata": {
+      "source": "Bai 15 - Thuoc khang virus",
+      "title": "1.1.3. Tác dụng không mong muốn",
+      "chunk_index": 5,
+      "start_line": 135,
+      "end_line": 143,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 15 - Thuoc khang virus_chunk_6",
+    "text": "### 1.1.4. Chỉ định và liều lượng\n\nUống 200 mg, cách 8 giờ/ lần; hoặc 100 mg × 5 lần/ ngày. Dùng liên tục. Có thể phối hợp với thuốc ức chế RT khác hoặc thuốc ức chế protease.\n\nChế phẩm: AZT, Retrovir viên nang 100 mg; lọ 200 mg/20 mL.\n\n#### 1.2. Didanosin (ddI)\n\nDidanosin (2', 3' dideoxy inosin - ddI) là chất tương tự nucleosid purin, được nghiên cứu từ 1989 và dùng điều trị từ cuối năm 1991. Tác dụng cả trên HIV - 1 và HIV - 2.",
+    "metadata": {
+      "source": "Bai 15 - Thuoc khang virus",
+      "title": "1.1.4. Chỉ định và liều lượng",
+      "chunk_index": 6,
+      "start_line": 143,
+      "end_line": 153,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 15 - Thuoc khang virus_chunk_7",
+    "text": "## 1.2.1. Cơ chế tác dụng\n\nSau khi thâm nhập vào tế bào, dưới tác dụng của enzym chuyển hóa nội bào, didanosin được 3 lần phosphoryl hóa để thành dạng có hoạt tính là dideoxyadenosin triphosphat (dd ATP), tranh chấp với dATP (deoxyadenosin triphosphat) ức chế RT của virus, đồng thời ngăn cản kéo dài chuỗi ADN, ngăn cản tổng hợp ADN provirus.\n\n#### 1.2.2. Dược đông học\n\nDidanosin bị phá huỷ nhanh ở môi trường acid, vì vậy mọi chế phẩm uống đều chứa chất trung hòa pH của dịch vị. Cần uống lúc đói. Uống sau bữa ăn, làm giảm hấp thu tới 50%. Nồng độ đỉnh huyết tương của liều uống 300 mg là 1 μg/mL. Nồng độ trong dịch não tuỷ bằng 20% nồng độ huyết tương. Thời gian bán thải là 0,6 - 1,5 giờ, nhưng t/2 trong tế bào của ddATP là 8 - 24 giờ nên chỉ cần uống 2 lần/ ngày. Thải trừ qua thân.",
+    "metadata": {
+      "source": "Bai 15 - Thuoc khang virus",
+      "title": "1.2.1. Cơ chế tác dụng",
+      "chunk_index": 7,
+      "start_line": 153,
+      "end_line": 161,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 15 - Thuoc khang virus_chunk_8",
+    "text": "### 1.2.3. Tác dụng không mong muốn\n\n- Viêm tụy và viêm thần kinh ngoại biên thường gặp nhất, liên quan đến liều dùng, nhất là khi liều > 12,5 mg/kg. Tỷ lệ thường gặp là 6-28%.\n- Tiêu chảy: 17%, gần 2% là trường hợp nặng.\n- Các rối loạn khác: khoảng 2% gồm buồn nôn, nôn, sốt, rét run, nhức đầu, đau cơ, đái acid uric...\n- Một số rối loạn sinh hóa-huyết học giảm bạch cầu, giảm tiểu cầu, thiếu máu, tăng transaminase. Không liên quan đến liều điều trị.\n\n#### 1.2.4. Chỉ định, liều lượng\n\nDùng cho trẻ em trên 6 tháng tuổi và người lớn bị nhiễm HIV không dung nạp với AZT hoặc dùng AZT ≥ 4 tháng nhưng bệnh ít thuyên giảm.\n\nNgười lớn: 200 mg × 2 lần/ ngày. Giảm liều nếu nhẹ cân.\n\nTrẻ em, dựa theo diện tích cơ thể:\n\n{6}------------------------------------------------",
+    "metadata": {
+      "source": "Bai 15 - Thuoc khang virus",
+      "title": "1.2.3. Tác dụng không mong muốn",
+      "chunk_index": 8,
+      "start_line": 161,
+      "end_line": 178,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 15 - Thuoc khang virus_chunk_9",
+    "text": "# DƯỢC LÝ HỌC 2007 - ĐẠI HỌC Y HÀ NỘI\n\nSÁCH DÙNG CHO SINH VIÊN HỆ BÁC SĨ ĐA KHOA\n\n $0.8-1.2 \\text{ m}^2: 75 \\text{ mg} \\times 2 \\text{ lần/ ngày}$  $0.5-0.7 \\text{ m}^2: 50 \\text{ mg} \\times 2 \\text{ lần/ ngày}$ \n\nPhải uống lúc đói, trước bữa ăn 1 giờ. Nhai nát viên thuốc hoặc hòa vào nước cho thật tan rồi uống ngay.\n\nDidanosin (Videx) viên nén 25, 50, 100, 150 mg; bột hòa tan dùng cho trẻ em: 100, 200 mg.",
+    "metadata": {
+      "source": "Bai 15 - Thuoc khang virus",
+      "title": "DƯỢC LÝ HỌC 2007 - ĐẠI HỌC Y HÀ NỘI",
+      "chunk_index": 9,
+      "start_line": 178,
+      "end_line": 188,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 15 - Thuoc khang virus_chunk_10",
+    "text": "## 2. THUỐC ƯC CHẾ NNRT",
+    "metadata": {
+      "source": "Bai 15 - Thuoc khang virus",
+      "title": "2. THUỐC ƯC CHẾ NNRT",
+      "chunk_index": 10,
+      "start_line": 188,
+      "end_line": 190,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 15 - Thuoc khang virus_chunk_11",
+    "text": "## **Nevirapin**\n\n- 2.1. Cơ chế tác dụng: Nevirapin khuếch tán vào trong tế bào, gắn vào RT, làm thay đổi hình dáng và bất hoạt enzym. Tác động mạnh trên HIV 1, kể cả các virion ngoài tế bào.\n- 2.2. Dược động học. Dễ hấp thu qua đường tiêu hóa, thấm được qua rau thai và sữa. Nồng độ trong dịch não tuỷ bằng 45% nồng độ huyết tương. Thời gian bán thải là 25- 30 giờ. Chuyển hóa ở gan qua cytocrom P<sub>450</sub>.\n- 2.3. Tác dụng không mong muốn: phát ban, sốt, nhức đầu ngủ gà và tăng transaminase.\n- 2.4. Liều lượng: Nevirapin (Viramune) viên 200 mg × 1- 2 viên/ ngày.",
+    "metadata": {
+      "source": "Bai 15 - Thuoc khang virus",
+      "title": "**Nevirapin**",
+      "chunk_index": 11,
+      "start_line": 190,
+      "end_line": 197,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 15 - Thuoc khang virus_chunk_12",
+    "text": "## 3. THUỐC ƯC CHẾ PROTEASE\n\n#### 3.1. Indinavir\n\nỨc chế đặc hiệu HIV- 1 protease\n\nDùng kết hợp với một thuốc ức chế RT để làm chậm kháng thuốc. Uống 800 mg, cách 8 giờ uống 1 lần; để được hấp thu tốt, nên uống cách bữa ăn 2 giờ. Viên 200, 400 mg.\n\nTác dụng không mong muốn: tăng bilirubin máu, sỏi thận (nên uống nhiều nước), buồn nôn, tiêu chảy, giảm tiểu cầu. Indinavir ức chế mạnh cytochrom P<sub>450</sub> nên có tương tác với nhiều thuốc chuyển hóa qua cytochrom này.\n\n#### 3.2. Ritonavir\n\nỨc chế đặc hiệu HIV - 1 protease\n\nSinh khả dụng 60 - 80%. Uống liều 600 mg × 12 giờ/ lần.\n\nTác dụng không mong muốn: rối loạn tiêu hóa, tê bì, tăng transaminase, tăng triglycerid máu.\n\nCũng ức chế mạnh cytochrom P<sub>450</sub> như indinavir nên có tương tác với nhiều thuốc.\n\nRitonavir (Norvir): viên nang 100 mg, dung dịch uống 80 mg/mL.\n\nNguyên tắc sử dụng thuốc chống HIV\n\nSau nhiều năm theo dõi điều trị, WHO đã đưa ra một số khuyến cáo sau:\n\n- Các liệu pháp điều trị phải theo hướng dẫn toàn quốc. Liệu pháp hàng đầu có thể là:\n\nAZT + 3 TC + Nevirapin\n\nAZT + 3 TC + Nelfinavir\n\nAZT + 3 TC + Lopinavir/ indinavir/ Saquinavir\n\n{7}------------------------------------------------",
+    "metadata": {
+      "source": "Bai 15 - Thuoc khang virus",
+      "title": "3. THUỐC ƯC CHẾ PROTEASE",
+      "chunk_index": 12,
+      "start_line": 197,
+      "end_line": 233,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 15 - Thuoc khang virus_chunk_13",
+    "text": "# DƯỢC LÝ HỌC 2007 - ĐẠI HỌC Y HÀ NỘI SÁCH DÙNG CHO SINH VIÊN HỆ BÁC SĨ ĐA KHOA\n\n- Sử dụng 2 thuốc không còn được coi là thích hợp.\n- Sự tuần thủ có ý nghĩa quan trọng hơn sự lựa chọn thuốc.\n- Phụ nữ mang thai và trẻ nhỏ cũng phải được điều trị phối hợp thuốc tối ưu.",
+    "metadata": {
+      "source": "Bai 15 - Thuoc khang virus",
+      "title": "DƯỢC LÝ HỌC 2007 - ĐẠI HỌC Y HÀ NỘI SÁCH DÙNG CHO SINH VIÊN HỆ BÁC SĨ ĐA KHOA",
+      "chunk_index": 13,
+      "start_line": 233,
+      "end_line": 238,
+      "method": "recipe_based"
+    }
+  }
+]

@@ -1,0 +1,662 @@
+[
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_0",
+    "text": "# Bài 9: THUỐC GIẢM ĐAU LOẠI MORPHIN\n\nMỤC TIÊU HỌC TẬP: Sau khi học xong bài này, sinh viên có khả năng:\n\n- 1. Nêu được mối liên quan giữa cấu trúc và tác dụng của morphin.\n- 2. Phân tích được các tác dụng của morphin, từ đó nêu được áp dụng điều trị của morphin.\n- 3. Trình bày được triệu chứng và cách điều trị ngộ độc cấp và mạn của morphin.\n- 4. Nêu được đặc điểm tác dụng của một số opioid tổng hợp: pethidin, pentazoxin, methadon, fentanyl.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "Bài 9: THUỐC GIẢM ĐAU LOẠI MORPHIN",
+      "chunk_index": 0,
+      "start_line": 2,
+      "end_line": 11,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_1",
+    "text": "# 1. ĐAI CƯƠNG\n\nĐau là một cơ chế bảo vệ cơ thể. Đau là do các ngọn dây thần kinh cảm giác bị kích thích quá độ bởi tác nhân vật lý hay hóa học (nhiệt, cơ, điện, các acid hay base...). Dưới ảnh hưởng của các kích thích đau, cơ thể giải phóng ra một hoặc nhiều chất gây đau như histamin, chất P, các chất chuyển hóa acid, các kinin huyết tương (brady kinin, kallidin...).\n\nThuốc giảm đau được chia làm 3 loại:\n\n- Thuốc giảm đau loại morphin.\n- Thuốc giảm đau không phải loại morphin: paracetamol và thuốc chống viêm không steroid.\n- Thuốc giảm đau hỗ trợ: là những thuốc có tác dụng làm tăng hiệu quả giảm đ au hoặc giảm nhẹ tác dụng không mong muốn của các thuốc trên.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "1. ĐAI CƯƠNG",
+      "chunk_index": 1,
+      "start_line": 11,
+      "end_line": 21,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_2",
+    "text": "# 2. THUỐC GIẢM ĐAU LOẠI MORPHIN\n\nThuốc giảm đau loại morphin có chung một đặc tính là gây nghiện, vì vậy đều thuộc \"bảng A, gây nghiện\", không kê đơn quá 7 ngày.\n\nNhóm thuốc này bao gồm:\n\n- Opiat: là các dẫn xuất của thuốc phiện (opium), có tính chất giống như morphin.\n- Opioid: là các chất tổng hợp, bán tổng hợp, có tác dụng giống morphin hoặc gắn được vào các receptor của morphin.\n\nNhựa khô của quả cây thuốc phiện có chứa khoảng 25 alcaloid, trong đó morphin chiếm 10%, codein gần 0,5%, papaverin 0,8%...\n\nDưa vào cấu trúc hóa học, các alcaloid của thuốc phiện được chia làm 2 loại:\n\n- Nhân piperidin-phenanthren: morphin, codein..., tác dụng ưu tiên trên thần kinh trung ương.\n- Nhân benzyl-isoquinolein: papaverin\n\nPapaverin không gây ngủ, tác dụng chủ yếu là làm giãn cơ trơn (mạch vành, tiểu động mạch của tim, phổi, não, sợi cơ trơn của phế quản, ruột, đường mật và niệu quản).",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2. THUỐC GIẢM ĐAU LOẠI MORPHIN",
+      "chunk_index": 2,
+      "start_line": 21,
+      "end_line": 39,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_3",
+    "text": "### 2.1. Morphin\n\n{1}------------------------------------------------\n\nTrong lâm sàng dùng muối morphin clohydrat dễ tan trong nước, chứa 75% morphin.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.1. Morphin",
+      "chunk_index": 3,
+      "start_line": 39,
+      "end_line": 45,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_4",
+    "text": "### 2.1.1. Tác dụng\n\nMorphin có tác dụng chọn lọc với tế bào thần kinh trung ương, đặc biệt là vỏ não. Một số trung tâm bị ức chế (trung tâm đau, trung tâm hô hấp, trung tâm ho), trong khi có trung tâm lại bị kích thích gây co đồng tử, nôn, chậm nhịp tim. Tác dụng của thuốc thay đổi theo loài, gây hưng phấn ở mèo, chuột nhắt, loài nhai lại, cá... nhưng ức chế rõ ở người, chó, thỏ, chuột lang.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.1.1. Tác dụng",
+      "chunk_index": 4,
+      "start_line": 45,
+      "end_line": 49,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_5",
+    "text": "# 2.1.1.1. Receptor của morphin (và các opioid)\n\nReceptor đặc hiệu của morphin được tìm thấy từ cuối 1973, có 3 loại chính và mỗi loại lại có các phân loại nhỏ. Gần đây, một receptor mới được phát hiện, có tên là N/OFQ receptor. Các receptor này có rất nhiều ở sừng sau tuỷ sống của động vật có xương sống, ở nhiều vùng trong thần kinh trung ương: Đồi thị, chất xám quanh cầu não, não giữa. Các receptor của morphin còn tìm thấy ở trong vùng chi phối hành vi (hạnh nhân, hồi hải mã, nhân lục, vỏ não), vùng điều hòa hệ thần kinh thực vật (hành não) và chức phận nội tiết (lồi giữa). Ở ngoại biên, các receptor có ở tuỷ thượng thận, tuyến ngoại tiết dạ dày, đám rối thần kinh tạng. Về mặt điều trị, mỗi receptor được coi như có chức phận riêng.\n\n| r |\n|---|\n| ľ |\n\n| Tác dụng      | Loại receptor                            | Tác dụng của chất<br>đồng vận | Tác dụng của chất<br>đối kháng |\n|---------------|------------------------------------------|-------------------------------|--------------------------------|\n| Giảm đau      |                                          |                               |                                |\n| Trên tủy sống | $\\mu_1, \\kappa_3, \\delta_1, \\delta_2$ | Giảm đau                      | Không                          |\n| Tủy sống      | $\\mu_2, \\kappa_2, \\delta_2$              | Giảm đau                      | Không                          |\n| Hô hấp        | $\\mu_2$                                  | Giảm                          | Không                          |\n| Nhu động ruột | $\\mu_2$, $\\kappa$                       | Giảm                          | Không                          |\n| Tâm thần      | κ                                        | Tăng hoạt động                | Không                          |",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.1.1.1. Receptor của morphin (và các opioid)",
+      "chunk_index": 5,
+      "start_line": 49,
+      "end_line": 66,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_6",
+    "text": "# 2.1.1.2. Tác dụng trên thần kinh trung ương\n\nMorphin là thuốc giảm đau mạnh do làm tăng ngưỡng nhận cảm giác đau, thuốc còn làm giảm các đáp ứng phản xạ với đau. Tác dụng giảm đau của morphin là do thuốc kích thích trên receptor mu và kappa.\n\nMorphin ức chế tất cả các điểm chốt trên đường dẫn truyền cảm giác đau của hệ thần kinh trung ương như tuỷ sống, hành tuỷ, đồi thị và vỏ não. Như vậy, vị trí tác dụng của morphin và các opioid chủ yếu nằm trong hệ thần kinh trung ương. Khi dùng morphin, các trung tâm ở vỏ não vẫn hoạt động bình thường, nhưng cảm giác đau đã mất, chứng tỏ tác dụng giảm đau của morphin là chọn lọc. Khác với thuốc ngủ, khi tất cả các trung tâm ở vỏ não bị ức chế, bệnh nhân mới hết đau.\n\nTác dụng giảm đau của morphin được tăng cường khi dùng cùng thuốc an thần. Morphin làm tăng tác dụng của thuốc tê.\n\n<sup>\\*</sup> Tác dụng giảm đau\n\n{2}------------------------------------------------",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.1.1.2. Tác dụng trên thần kinh trung ương",
+      "chunk_index": 6,
+      "start_line": 66,
+      "end_line": 78,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_7",
+    "text": "# * Gây ngủ\n\nMorphin làm giảm hoạt động tinh thần và gây ngủ. Với liều cao có thể gây mê và làm mất tri giác.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "* Gây ngủ",
+      "chunk_index": 7,
+      "start_line": 78,
+      "end_line": 82,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_8",
+    "text": "### * Gây sảng khoái\n\nCùng với tác dụng giảm đau, morphin làm mất mọi lo lắng, bồn chồn, căng thẳng do đau gây ra nên người bệnh cảm thấy thanh thản, thư giãn và dễ dẫn tới sảng khoái.\n\nMorphin làm thay đổi tư thế, làm tăng trí tưởng tượng, người bệnh luôn ở trạng thái lạc quan và mất cảm giác đói.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "* Gây sảng khoái",
+      "chunk_index": 8,
+      "start_line": 82,
+      "end_line": 88,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_9",
+    "text": "### * Trên hô hấp\n\nMorphin tác dụng trên receptor $\\mu_2$ và ảnh hưởng trực tiếp đến trung tâm hô hấp. Morphin ức chế trung tâm hô hấp ở hành tuỷ, làm trung tâm này giảm nhạy cảm với $CO_2$ nên cả tần số và biên độ hô hấp đều giảm. Khi nhiễm độc, nếu chỉ cho thở $O_2$ ở nồng độ cao, có thể gây ngừng thở.\n\nỞ trẻ mới đẻ và trẻ còn bú, trung tâm hô hấp rất nhạy cảm với morphin và các dẫn xuất của morphin. Morphin qua được hàng rào rau thai, hàng rào máu - não. Vì vậy, cấm dùng morphin và các opioid cho người có thai hoặc trẻ em.\n\nMorphin còn ức chế trung tâm ho nhưng tác dụng này không mạnh bằng codein, pholcodin, dextromethorphan...",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "* Trên hô hấp",
+      "chunk_index": 9,
+      "start_line": 88,
+      "end_line": 96,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_10",
+    "text": "# * Tác dụng trên vùng dưới đồi\n\nMorphin làm mất thăng bằng cơ chế điều nhiệt làm thân nhiệt giảm nhẹ. Tuy nhiên, khi dùng liều cao kéo dài, thuốc có thể gây tăng nhiệt độ cơ thể.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "* Tác dụng trên vùng dưới đồi",
+      "chunk_index": 10,
+      "start_line": 96,
+      "end_line": 100,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_11",
+    "text": "### * Tác dụng nội tiết\n\nMorphin tác động ngay tại vùng dưới đồi, ức chế giải phóng GnRH (Gonadotropin-releasing hormone) và CRF (Corticotropin-releasing factor) do đó làm giảm LH, FSH, ACTH, TSH và beta endorphin.\n\nCác opioid kích thích receptor mu, làm tăng tiết ADH (hormon kháng niệu), trong khi chất chủ yếu của receptor kappa lai làm giảm tiết ADH, gây loét niệu.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "* Tác dụng nội tiết",
+      "chunk_index": 11,
+      "start_line": 100,
+      "end_line": 106,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_12",
+    "text": "### * Co đồng tử\n\nDo kích thích các receptor mu và kappa trên trung tâm thần kinh III, morphin và opioid có tác dụng gây co đồng tử. Khi ngộ độc morphin, đồng tử co rất mạnh, chỉ còn nhỏ như đầu đinh ghim.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "* Co đồng tử",
+      "chunk_index": 12,
+      "start_line": 106,
+      "end_line": 110,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_13",
+    "text": "## * Tác dụng gây buồn nôn và nôn\n\nMorphin kích thích trung tâm nôn ở sàn não thất IV, gây cảm giác buồn nôn và nôn. Khi dùng liều cao thuốc có thể ức chế trung tâm này.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "* Tác dụng gây buồn nôn và nôn",
+      "chunk_index": 13,
+      "start_line": 110,
+      "end_line": 114,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_14",
+    "text": "# 2.1.1.3. Tác dụng ngoại biên\n\n- * Trên tim mạch: ở liều điều trị morphin ít tác dụng trên tim mạch. Liều cao làm hạ huyết áp do ức chế trung tâm vân mạch.\n- * Trên cơ trơn:\n\n{3}------------------------------------------------\n\n- Cơ trơn của ruột: trên thành ruột và đám rối thần kinh có nhiều receptor với morphin nội sinh. Morphin làm giảm nhu động ruột, làm giảm tiết mật, dịch tụy, dịch ruột và làm tăng hấp thu nước, điện giải qua thành ruột, do đó gây táo bón. Làm co cơ vòng (môn vị, hậu môn...) co thắt cơ Oddi ở chỗ nối ruột táng mất chủ\n- Trên các cơ trơn khác: morphin làm tăng trương lực, tăng co bóp nên có thể gây bí đái (do co thắt cơ vòng bàng quang), làm xuất hiện cơn hen trên người có tiền sử bị hen (do co khí quản).\n- * Trên da: với liều điều trị morphin gây giãn mạch da và ngứa, mặt, cổ, nửa thân trên người bệnh bị đỏ.\n- * Trên chuyển hóa: làm giảm oxy hóa, giảm dự trữ base, gây tích lũy acid trong máu. Vì vậy, người nghiện mặt bị phù, móng tay và môi thâm tím.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.1.1.3. Tác dụng ngoại biên",
+      "chunk_index": 14,
+      "start_line": 114,
+      "end_line": 126,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_15",
+    "text": "# 2.1.2. Liên quan giữa cấu trúc và tác dụng\n\nHai nhóm ảnh hưởng nhiều đến tác dụng của morphin là:\n\n- Nhóm phenol ở vị trí 3: tác dụng giảm đau gây nghiện sẽ giảm đi khi alkyl hóa nhóm này, ví dụ codein (methyl morphin). Ngược lại, tác dụng của morphin sẽ được tăng cường nếu nhóm phenol ở vị trí 3 bị hóa ester, như acetyl morphin (acetyl hóa).",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.1.2. Liên quan giữa cấu trúc và tác dụng",
+      "chunk_index": 15,
+      "start_line": 126,
+      "end_line": 132,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_16",
+    "text": "Công thức:\n\n- Nhóm rượu ở vị trí 6: tác dụng giảm đau và độc tính sẽ tăng lên nhưng thời gian tác dụng lại giảm đi khi nhóm này bị khử H để cho nhóm ceton (hydro morfin) hay bị hóa ester, hóa ether.\n\nTác dụng giảm đau và gây nghiện sẽ tăng mạnh khi cả hai nhóm phenol và rượu đều bị acetyl hóa, ví dụ heroin (diacetyl morphin).",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "Công thức:",
+      "chunk_index": 16,
+      "start_line": 132,
+      "end_line": 138,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_17",
+    "text": "# 2.1.3. Dược động học\n\n#### 2.1.3.1. Hấp thu\n\nMorphin dễ hấp thu qua đường tiêu hóa, chủ yếu ở tá tràng, hấp thu qua niêm mạc trực tràng song vì phải qua chuyển hóa ban đầu ở gan nên sinh khả dụng của morphin dùng đường uống thấp hơn đường tiêm (chỉ khoảng 25%). Morphin hấp thu nhanh sau khi tiêm dưới da hoặc tiêm bắp và có thể thâm nhập tốt vào tuỷ sống sau khi tiêm ngoài màng cứng hoặc trong màng cứng (trong ống sống).",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.1.3. Dược động học",
+      "chunk_index": 17,
+      "start_line": 138,
+      "end_line": 144,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_18",
+    "text": "## 2.1.3.2. *Phân phối*\n\n{4}------------------------------------------------\n\nTrong huyết tương, khoảng 1/3 morphin gắn với protein. Morphin không ở lâu trong các mô. Mặc dù vị trí tác dụng chủ yếu của morphin là ở hệ thần kinh trung ương, nhưng chỉ có một lượng nhỏ qua được hàng rào máu - não vì morphin ít tan trong mỡ hơn các opioid khác, như codein, heroin và methadon.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.1.3.2. *Phân phối*",
+      "chunk_index": 18,
+      "start_line": 144,
+      "end_line": 150,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_19",
+    "text": "### 2.1.3.3. Chuyển hóa\n\nCon đường chính chuyển hóa morphin là liên hợp với acid glucuronic ở vị trí gắn OH (3 và 6), cho morphin - 3- glucuronid không có tác dụng dược lý và morphin - 6- glucuronid (chất chuyển hóa chính của morphin) có tác dụng giảm đau mạnh hơn morphin. Khi dùng lâu, morphin - 6- glucuronid cũng được tích lũy.\n\nThời gian bán thải của morphin khoảng 2 - 3 giờ; morphin - 6- glucuronid có thời gian bán thải dài hơn.\n\n#### 2.1.3.4. Thải trừ\n\nMorphin thải trừ dưới dạng nguyên chất rất ít. Trên 90% liều dùng được thải trừ qua thận trong 24 giờ đầu dưới dạng morphin - 3- glucuronid. Morphin có chu kỳ gan - ruột, vì thế nhiều ngày sau vẫn còn thấy chất chuyển hóa trong phân và nước tiểu.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.1.3.3. Chuyển hóa",
+      "chunk_index": 19,
+      "start_line": 150,
+      "end_line": 160,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_20",
+    "text": "# 2.1.4. Tác dụng không mong muốn\n\nKhi dùng morphin có thể gặp một số tác dụng không mong muốn:\n\n- * Thường gặp: buồn nôn và nôn (khoảng 20%), táo bón, ức chế thần kinh, co đồng tử, bí đái...\n- * Ít gặp: ức chế hô hấp, ngứa, toát mồ hôi, lú lẫn, ác mộng, ảo giác, co thắt túi mật, co thắt phế quản...\n\nMorphin tiêm ngoài màng cứng ít gây buồn nôn, nôn, co thắt đường mật hoặc đường niệu hơn khi dùng qua các đường khác.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.1.4. Tác dụng không mong muốn",
+      "chunk_index": 20,
+      "start_line": 160,
+      "end_line": 169,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_21",
+    "text": "# 2.1.5. Áp dụng điều trị",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.1.5. Áp dụng điều trị",
+      "chunk_index": 21,
+      "start_line": 169,
+      "end_line": 171,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_22",
+    "text": "### 2.1.5.1. Chỉ định\n\n- Giảm đau: dùng trong những cơn đau dữ dội cấp tính hoặc đau không đáp ứng với các thuốc giảm đau khác (đau sau chấn thương, đau sau phẫu thuật, đau ở thời kỳ cuối của bệnh, đau do ung thư...). Để giảm đau ở những bệnh không chữa khỏi được (như ung thư thời kỳ cuối), có thể dùng morphin quá 7 ngày.\n- Phối hợp khi gây mê và tiền mê\n\n#### 2.1.5.2. Chống chỉ định\n\n- Trẻ em dưới 30 tháng tuổi\n- Triệu chứng đau bùng cấp không rõ nguyên nhân\n- Suy hô hấp\n- Suy gan nặng\n- Chấn thương não hoặc tăng áp lực nội sọ\n- Hen phế quản (morphin gây co thắt cơ trơn phế quản)\n- Ngộ độc rượu cấp\n\n{5}------------------------------------------------\n\n- Đang dùng các chất ức chế monoaminoxidase\n\nCần chú ý khi dùng morphin ở người cao tuổi, suy gan, suy thận, thiểu năng tuyến giáp, suy thượng thận, người có rối loạn tiết niệu - tiền liệt (nguy cơ bí đái), bệnh nhược cơ.\n\n- Thuốc làm giảm sự tỉnh táo, vì vậy không nên lái xe hoặc vận hành máy khi dùng morphin.\n- Không nên dùng morphin trong thời kỳ mang thai và cho con bú.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.1.5.1. Chỉ định",
+      "chunk_index": 22,
+      "start_line": 171,
+      "end_line": 195,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_23",
+    "text": "### 2.1.6. Tương tác thuốc\n\n- Cấm phối hợp với thuốc ức chế monoaminoxidase vì có thể gây trụy tim mạch, tăng thân nhiệt, hôn mê và tử vong. Morphin chỉ được dùng sau khi đã ngừng thuốc MAOI ít nhất 15 ngày.\n- Các chất vừa chủ vận vừa đối kháng morphin như buprenorphin, nalbuphin, pentazocin làm giảm tác dụng giảm đau của morphin (do ức chế canh trán trên receptor)\n- Các thuốc chống trầm cảm loại 3 vòng, kháng histamin H<sub>1</sub> loại cổ điển, các barbiturat, benzodiazepin, rượu, clonidin làm tăng tác dụng ức chế thần kinh trung ương của morphin.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.1.6. Tương tác thuốc",
+      "chunk_index": 23,
+      "start_line": 195,
+      "end_line": 201,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_24",
+    "text": "### 2.1.7. Độc tính",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.1.7. Độc tính",
+      "chunk_index": 24,
+      "start_line": 201,
+      "end_line": 203,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_25",
+    "text": "# 2.1.7.1. Độc tính cấp",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.1.7.1. Độc tính cấp",
+      "chunk_index": 25,
+      "start_line": 203,
+      "end_line": 205,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_26",
+    "text": "# * Triệu chứng ngộ độc:\n\nCác biểu hiện của ngộ độc cấp morphin xuất hiện rất nhanh: người bệnh thấy nặng đầu, chóng mặt, miệng khô, mạch nhanh và mạnh, nôn. Sau đó ngủ ngày càng sâu, đồng tử co nhỏ như đầu đanh ghim và không phản ứng với ánh sáng. Thở chậm (2 - 4 nhịp/ phút), nhịp thở Cheyne-Stokes, có thể chết nhanh trong vài phút sau tiêm hoặc 1 - 4 giờ sau uống trong trạng thái ngừng thở, mặt tím xanh, thân nhiệt hạ, đồng tử giãn và trụy mạch.\n\nNếu hôn mê kéo dài có thể chết vì viêm phổi.\n\nHôn mê, đồng tử co nhỏ như đầu đanh ghim và suy giảm hô hấp là 3 triệu chứng thường gặp khi ngộ độc các opioid.\n\n#### * Xử trí\n\nCấp cứu bệnh nhân ngộ độc cấp morphin phải dựa vào tình trạng bệnh nhân lúc được đưa vào bệnh viện. Đầu tiên phải đảm bảo thông khí cho bệnh nhân bằng thở oxy, hô hấp nhân tạo... Truyền dịch để giữ vững huyết áp, nếu bệnh nhân hôn mê phải cho thở máy.\n\nGiải độc bằng naloxon (thuốc đối kháng với morphin). Tiêm tĩnh mạch naloxon 1 mL = 0.4 mg cho cả người lớn và trẻ em, có thể cho liều ban đầu 2 mg nếu ngộ độc nặng. Hai - ba phút sau bệnh nhân không tỉnh, dùng thêm 0.4 mg (có thể tới 4 liều), sau đó dùng naloxon qua đường tiêm bắp. Tổng liều naloxon có thể tới 10 - 20 mg/24 giờ.\n\nTrong xử trí ngộ độc cấp morphin nên dùng naloxon qua đường truyền tĩnh mạch liên tục để dự phòng suy hô hấp trở lại vì naloxon có thời gian bán thải ngắn.\n\n#### 2.1.7.2. Độc tính mãn",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "* Triệu chứng ngộ độc:",
+      "chunk_index": 26,
+      "start_line": 205,
+      "end_line": 223,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_27",
+    "text": "### * Quen thuốc\n\nQuen thuốc phụ thuộc vào liều dùng và sự dùng lặp lại. Người quen thuốc có thể dùng morphin với liều gấp 10- 20 lần liều ban đầu và cao hơn nhiều so với người bình thường.\n\n{6}------------------------------------------------\n\nTừ khi tìm ra morphin nội sinh, người ta đã cắt nghĩa được hiện tượng quen thuốc: chất chủ vận nội sinh của receptor morphinic là enkephalin bị giáng hóa quá nhanh, nên không gây quen thuốc. Enkephalin (và cả morphin) kích thích receptor, ức chế giải phóng một số chất trung gian hoá học, ức chế adenylcyclase, làm giảm sản xuất AMP vòng. Khi dùng thuốc lặp đi lặp lại, cơ thể phản ứng bằng tăng tổng hợp AMP vòng, vì vậy liều morphin sau đòi hỏi phải cao hơn liều trước để receptor đáp ứng mạnh như cũ, đó là hiện tượng quen thuốc.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "* Quen thuốc",
+      "chunk_index": 27,
+      "start_line": 223,
+      "end_line": 231,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_28",
+    "text": "### * Nghiện thuốc\n\nMột số tác giả cho rằng khi dùng morphin ngoại sinh lâu sẽ dẫn tới 2 hậu quả:\n\n- Receptor giảm đáp ứng với morphin\n- Cơ thể giảm sản xuất morphin nội sinh\n\nSự thiếu hụt morphin nội sinh làm người dùng phải lệ thuộc vào morphin ngoại lai, đó là nghiện thuốc.\n\nNgười nghiện morphin thường có rối loạn về tâm lý, nói điều, lười biếng, ít chú ý vệ sinh thân thể. Hay bị táo bón, co đồng tử, mất ngủ, chán ăn nên sút cân, thiếu máu, run... Khả năng đề kháng kém, vì vây ho dễ bi chết vì các bên h truyền nhiễm.\n\nNgười nghiện luôn \"đói morphin\", khi thôi thuốc đột ngột, morphin nội sinh không đủ, các receptor morphinic đang trong tình trạng chống lại sự tác động thường xuyên của morphin bị rơi vào trạng thái \"mất thăng bằng\"; tỉ lệ GMPv/AMPv bị đả o ngược, dẫn đến một số rối loạn lâm sàng: vật vã, đau cơ, đau quặn bụng, vã mồ hôi, nôn, ỉa lỏng, chảy nước mũi, run, sởn gai ốc, dị cảm, tăng nhịp tim, tăng huyết áp, tăng thân nhiệt, giãn đồng tử, mất nước, sút cân. Ngoài ra, còn gặp một số dấu hiệu về thần kinh như: thao thức, bồn chồn, chán ăn, ngáp vặt, u sầu. Các biểu hiện này nặng nhất là 36-72 giờ sau khi dùng liều thuốc cuối cùng và mất dần sau 2-5 tuần.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "* Nghiện thuốc",
+      "chunk_index": 28,
+      "start_line": 231,
+      "end_line": 244,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_29",
+    "text": "# * Cai nghiện morphin\n\nNgười nghiện cần được cách ly, kết hợp giữa lao động chân tay với tâm lý liệu pháp và dùng thuốc. Trong thực tế, dù đã cai được cũng dễ bị nghiện lại.\n\n- Dùng thuốc loại morphin\n\nPhương pháp cổ điển để cai nghiện morphin là dùng methadon, một opioid có tác dụng kéo dài. Methadon có tác dụng làm nhẹ cơn đói ma túy, phong tỏa tác dụng gây khoái cảm của các chất dạng thuốc phiện do đó làm các triệu chứng của hội chứng cai xảy ra êm đềm hơn, nhẹ nhàng hơn và không thôi thúc tìm ma túy cấp bách ở người nghiện.\n\nViệc điều trị bằng methadon được chia làm 2 giai đoạn:\n\nĐiều trị tấn công: liều thường dùng từ 10 - 40 mg/ngày (không quá 120 mg/ngày), kéo dài 3 - 5 ngày, sau đó bắt đầu giảm liều từng đợt, mỗi đợt giảm 5 mg.\n\nĐiều trị duy trì: kéo dài từ 9 - 12 tháng, sau đó giảm dần liều rồi ngừng hẳn.\n\nHiện nay, đang dùng thử levomethadyl acetate (L-α-acetylmethadone) trong cai nghiện heroin vì thuốc có thời gian tác dụng rất dài, 3 ngày mới cần uống 1 lần.\n\n- Điều trị triệu chứng: chống bồn chồn, vật vã bằng benzodiazepin hay thuốc an thần kinh. Chống đau bằng các thuốc giảm đau phi steroid (aspirin, paracetamol). Dùng loperamid (là opioid ít tác dụng trên thần kinh trung ương) để chống tiêu chảy. Chống nôn, chống mất ngủ...\n- Điều trị bằng clonidin: tại vùng nhân lục (locus ceruleus) có nhiều nơron của noradrena lin, các nơron này bình thường bị các opioid tác động trên các receptor muy ức chế. Khi cai thuốc, các nơron noradrenalin được thoát ức chế, gây nên các triệu chứng cường giao cảm, vì thế sẽ rất hiệu quả nếu dùng clonidin, thuốc cường $\\alpha_2$ adrenergic trước synap, có tác dụng làm giảm tiết noradrenalin. Clonidin thường được dùng 0,1 mg/lần, mỗi ngày 2 lần (tối đa 0,4 mg/ngày), trong 3- 4 tuần.\n\nNgoài ra có thể dùng các thuốc đối kháng với morphin như naloxon, naltrexon.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "* Cai nghiện morphin",
+      "chunk_index": 29,
+      "start_line": 244,
+      "end_line": 265,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_30",
+    "text": "# 2.2. Dẫn xuất của morphin\n\nMột số dẫn xuất của morphin như thebain, dionin, dicodid, eucodal... có tác dụng giảm đau, gây sảng khoái, gây nghiện như morphin. Người nghiện morphin có thể dùng những dẫn xuất này để thay thế. Đặc biệt có heroin gây nghiện mạnh hơn hẳn những dẫn xuất khác nên không dùng làm thuốc. Không cai heroin được.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.2. Dẫn xuất của morphin",
+      "chunk_index": 30,
+      "start_line": 265,
+      "end_line": 269,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_31",
+    "text": "# 2.3. Các opioid thường dùng",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.3. Các opioid thường dùng",
+      "chunk_index": 31,
+      "start_line": 269,
+      "end_line": 271,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_32",
+    "text": "# 2.3.1. Pethidin (meperidin, dolosal, dolargan)",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.3.1. Pethidin (meperidin, dolosal, dolargan)",
+      "chunk_index": 32,
+      "start_line": 271,
+      "end_line": 273,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_33",
+    "text": "### 2.3.1.1. Tác dụng\n\n- Sau khi uống 15 phút, pethidin đã có tác dụng giảm đau mặc dù không mạnh bằng morphin (kém 7- 10 lần). Ít gây nôn, không gây táo bón. Không giảm ho, pethidin cũng gây an thần, làm dịu, ức chế hô hấp như morphin.\n- Pethidin làm giảm huyết áp, nhất là ở tư thế đứng, do làm giảm sức cản ngoại vi và làm giảm hoat đông của hệ giao cảm.\n\nKhi dùng qua đường tĩnh mạch, pethidin làm tăng lưu lượng tim, làm tim đập nhanh, do đó có thể nguy hiểm cho người bị bệnh tim.\n\n- Ở đường mật, thuốc làm co thắt cơ Oddi, vì vậy khi đau đường mật phải dùng thêm atropin.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.3.1.1. Tác dụng",
+      "chunk_index": 33,
+      "start_line": 273,
+      "end_line": 282,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_34",
+    "text": "### 2.3.1.2. Dược động học\n\nHấp thu dễ qua các đường dùng. Sau khi uống, khoảng 50% pethidin phải qua chuyển hóa ban đầu ở gan. Thời gian bán thải là 3 giờ.\n\nGắn với protein huyết tương khoảng 60%\n\nPethidin ít tan trong lipid, nên có ái lực với thần kinh trung ương yếu hơn morphin.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.3.1.2. Dược động học",
+      "chunk_index": 34,
+      "start_line": 282,
+      "end_line": 290,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_35",
+    "text": "### 2.3.1.3. Tác dụng không mong muốn\n\nPethidin ít độc hơn morphin\n\nThường gặp: Buồn nôn, nôn, khô miệng.\n\nHiếm gặp các tác dụng không mong muốn trên thần kinh trung ương như buồn ngủ, suy giảm hô hấp, ngất.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.3.1.3. Tác dụng không mong muốn",
+      "chunk_index": 35,
+      "start_line": 290,
+      "end_line": 298,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_36",
+    "text": "# 2.3.1.4. Áp dụng điều trị\n\n- Chỉ định: giảm đau, tiền mê\n- Chống chỉ định như morphin\n- Liều lượng: uống hoặc đặt hậu môn 0,05g mỗi lần, ngày dùng 2- 3 lần\n\nTiêm bắp 1 mL dung dịch 1%, liều tối đa: 0,05 g mỗi lần, 0,15g trong 24 giờ.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.3.1.4. Áp dụng điều trị",
+      "chunk_index": 36,
+      "start_line": 298,
+      "end_line": 306,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_37",
+    "text": "### 2.3.1.5. Tương tác thuốc\n\n- Dùng pethidin cùng MAOI gây nguy hiểm: ức chế mạnh hô hấp, hôn mê, sốt cao, hạ huyết áp, co giật ....\n- Clopromazin làm tăng tác dụng ức chế hô hấp của pethidin\n- Scopolamin, barbiturat và rượu làm tăng độc tính của pethidin, do đó phải giảm liều pethidin khi dùng đồng thời.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.3.1.5. Tương tác thuốc",
+      "chunk_index": 37,
+      "start_line": 306,
+      "end_line": 312,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_38",
+    "text": "# 2.3.2. Methadon (dolophin, amidone, phenadon)\n\nLà thuốc tổng hợp, tác dụng chủ yếu trên receptor muy",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.3.2. Methadon (dolophin, amidone, phenadon)",
+      "chunk_index": 38,
+      "start_line": 312,
+      "end_line": 316,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_39",
+    "text": "# 2.3.2.1.Tác dụng\n\nMethadon có tác dụng tương tự morphin nhưng nhanh hơn và kéo dài hơn, ít gây táo bón. Gây giảm đau mạnh hơn pethidin. Dễ gây buồn nôn và nôn.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.3.2.1.Tác dụng",
+      "chunk_index": 39,
+      "start_line": 316,
+      "end_line": 320,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_40",
+    "text": "### 2.3.2.2.Dược động học\n\nHấp thu tốt qua đường tiêu hóa, 90% gắn với protein huyết tương. Nhờ có nhóm ceton và amin trong cấu trúc nên methadon có liên kết đồng hóa trị bền với protein não. Thuốc có thể tích luỹ nếu dùng liên tiếp. Chuyển hóa qua gan với phản ứng N - khử methyl. Thải trừ qua nước tiểu và mật. Thời gian bán thải khoảng 15 - 40 giờ.\n\n#### 2.3.2.3.Tác dụng không mong muốn\n\nTác dụng không mong muốn và độc tính giống như morphin. Khi dùng kéo dài, methadon có thể làm ra nhiều mồ hôi, tăng bạch cầu lympho, tăng nồng độ prolactin, albumin và globulin trong máu.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.3.2.2.Dược động học",
+      "chunk_index": 40,
+      "start_line": 320,
+      "end_line": 328,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_41",
+    "text": "# 2.3.2.4.Áp dụng điều trị\n\nTrên lâm sàng, methadon được dùng để giảm đau và cai nghiện morphin, heroin\n\nLiều lượng: uống mỗi lần 2,5 mg, ngày 2 - 3 lần, tuỳ thuộc mức độ đau và phản ứng của bệnh nhân.\n\n#### 2.3.3. Fentanyl (Submimaze, Fentanest, leptanal)\n\nThuốc tổng hợp, tác dụng chủ yếu trên receptor muy",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.3.2.4.Áp dụng điều trị",
+      "chunk_index": 41,
+      "start_line": 328,
+      "end_line": 338,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_42",
+    "text": "### 2.3.3.1.Tác dụng\n\nFentanyl giảm đau mạnh gấp 100 lần morphin, tác dụng nhanh (khoảng 3 - 5 phút sau khi tiêm tĩnh mạch) và kéo dài 1 - 2 giờ.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.3.3.1.Tác dụng",
+      "chunk_index": 42,
+      "start_line": 338,
+      "end_line": 342,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_43",
+    "text": "# 2.3.3.2.Duọc động học\n\nThuốc chỉ dùng tiêm bắp hoặc tĩnh mạch. 80% fentanyl gắn với protein huyết tương; phân bố một phần trong dịch não tuỷ, rau thai và sữa.\n\n{9}------------------------------------------------\n\nFentanyl bị chuyển hóa ở gan và mất hoạt tính. Thải trừ qua nước tiểu (khoảng 10% dưới dạng chưa chuyển hóa).",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.3.3.2.Duọc động học",
+      "chunk_index": 43,
+      "start_line": 342,
+      "end_line": 350,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_44",
+    "text": "### 2.3.3.3.Tác dụng không mong muốn\n\nKhoảng 45% trường hợp điều trị với fentanyl có thể xuất hiện tác dụng không mong muốn.\n\n- Toàn thân: chóng mặt, ngủ lợm, lú lẫn, ảo giác, ra mồ hôi, đỏ bừng mặt, sảng khoái.\n- Tiêu hóa: buồn nôn, nôn, táo bón, co thắt túi mật, khô miệng.\n- Tuần hoàn: châm nhip tim, hạ huyết áp thoáng qua, đánh trống ngưc, loạn nhịp.\n- Hô hấp: thở nhanh, suy hô hấp, ngạt thở\n- Cơ xương: co cứng cơ bao gồm cơ lồng ngực, giật rung\n- Mắt: co đồng tử\n- 2.3.3.4.Áp dụng điều trị\n- * Chỉ định\n- Giảm đau trong phẫu thuật.\n- Phối hợp với droperidol để giảm đau, an thần\n- Phối hợp trong gây mê.\n- * Chống chỉ định\n- Các trường hợp đau nhẹ (có thể dùng các thuốc giảm đau khác như acetaminophen)\n- Nhược cơ\n- Thận trọng trong các trường hợp: bệnh phổi mạn tính, chấn thương sọ não và tăng áp lực sọ não, bệnh tim, trầm cảm, phụ nữ có thai.\n\n- **Liều lượng**\n- Dùng cho tiền mê: 50-100 μg, có thể tiêm bắp 30-60 phút trước khi gây mê.\n- Giảm đau trong phẫu thuật: 0,07-1,4 μg/ kg thể trọng, có thể nhắc lại trong 1-2 giờ nếu cần.\n- **2.3.3.5. Tương tác thuốc**\n- Các thuốc ức chế thần kinh trung ương như rượu, thuốc ngủ, thuốc mê, phenothiazin... làm tăng tác dụng giảm đau của fentanyl.\n- Fentanyl làm giảm hấp thu của một số thuốc như metoclopramide, mexiletine... khi dùng phối hợp.\n- Huyết áp giảm mạnh khi phối hợp fentanyl với thuốc ức chế β-adrenergic và thuốc chẹn kênh calci.\n\n#### Sulfentanyl (Sufenta)\n- Tác dụng và chỉ định tương tự fentanyl. Mạnh hơn fentanyl 10 lần, cũng gây cứng cơ.\n- Gắn với protein huyết tương trên 90%, thời gian bán thải 2-3 giờ.\n\n{10}------------------------------------------------\n\n- Thường tiêm tĩnh mạch 8 μg/kg",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.3.3.3.Tác dụng không mong muốn",
+      "chunk_index": 44,
+      "start_line": 350,
+      "end_line": 386,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_45",
+    "text": "# Alfentanil (Alfenta)\n- Tác dụng nhanh và ngắn hơn sulfentanyl nên còn dùng theo đường truyền tĩnh mạch. Thường được dùng để khởi mê và giảm đau, phối hợp với thuốc mê loại barbiturate, nitroxyd.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "Alfentanil (Alfenta)",
+      "chunk_index": 45,
+      "start_line": 386,
+      "end_line": 389,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_46",
+    "text": "# 2.3.4. Propoxyphen\n- **2.3.4.1. Tác dụng**\n- Propoxyphen có công thức gần giống methadone, tác động chủ yếu trên receptor mu. Tác dụng giảm đau kém, chỉ bằng 1/2 đến 2/3 codeine: 90-120 mg propoxyphen hydrochloride theo đường uống, có tác dụng giảm đau tương tự 60 mg codeine hoặc 60 mg aspirin.\n- **2.3.4.2. Dược động học**\n- Sau khi uống 1-2 giờ, thuốc đạt được nồng độ tối đa trong máu. Chuyển hóa chủ yếu qua gan, nhờ phản ứng N-khử methyl. Thời gian bán thải từ 6-12 giờ. Chất chuyển hóa là norpropoxyphen có thời gian bán thải dài hơn (khoảng 30 giờ).\n- **2.3.4.3. Tác dụng không mong muốn**\n- Propoxyphen có thể gây ức chế hô hấp, co giật, hoang tưởng, ảo giác, độc với tim... khi dùng.\n- **2.3.4.4. Áp dụng điều trị**\n- Dùng để giảm đau nhẹ và trung bình. Propoxyphen thường được phối hợp với aspirin hoặc acetaminophen.\n\n**2.3.5.** Các opioid có tác dụng hỗn hợp: vừa hiệp đồng- vừa đối lập, hoặc hiệp đồng một phần (Agonist-antagonist; partial agonist)\n- Có nhiều thuốc gắn trên receptor mu, tranh chấp với morphin và các opioid khác nhưng không gây tác dụng gì, được gọi là thuốc đối lập tranh chấp, ví dụ naloxone, cyclazocin... Ngược lại, một số thuốc sau khi tranh chấp với receptor mu có thể gây ra một số tác dụng dược lý, hoặc trên receptor mu, hoặc trên các recept or khác như delta và kappa. Các thuốc đó được gọi là thuốc có tác dụng hỗn hợp hoặc hiệp đồng một phần, ví dụ: pentazocin, nalbuphine...\n\n#### 2.3.5.1. Pentazocin\n- Pentazocin là một dẫn xuất benzomorphan, cấu trúc có nhiều điểm giống morphin.\n- **Tác dụng**\n- Thuốc có tác dụng đối kháng tại receptor mu nhưng lại có tác dụng hiệp đồng tại receptor kappa 1, gây an thần, giảm đau và ức chế hô hấp\n- Tác dụng giảm đau như morphin nhưng không gây sảng khoái.\n- Khi dùng liều cao, pentazocin làm tăng huyết áp và nhịp tim.\n- **Dược động học**\n- Hấp thu dễ qua đường tiêu hóa. Sau khi uống 1-3 giờ, thuốc đạt được nồng độ tối đa trong máu. Thời gian bán thải khoảng 4-5 giờ. Vì phải qua chuyển hóa lần đầu ở gan nên chỉ 20% pentazocin vào được vòng tuần hoàn. Thuốc qua được hàng rào rau thai.\n- {11}------------------------------------------------\n- Pentazocin có thể gây ra một số tác dụng không mong muốn: an thần, vã mồ hôi, chóng mặt, buồn nôn và nôn... Thuốc ức chế hô hấp khi dùng ở liều cao.\n- # **Áp dụng điều trị**\n- Thuốc được chỉ định trong những cơn đau nặng, mạn tính hoặc khi người bệnh không dùng được các thuốc giảm đau khác.\n- Thường dùng dạng pentazocin lactate chứa 30 mg pentazocin base/1 mL. Tiêm tĩnh mạch hoặc dưới da 30 mg mỗi lần, sau 4 giờ có thể tiêm lại.\n- Hiện nay có những chế phẩm phối hợp giữa pentazocin với aspirin hay acetaminophen.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.3.4. Propoxyphen",
+      "chunk_index": 46,
+      "start_line": 389,
+      "end_line": 417,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_47",
+    "text": "# **Buprenorphin**\n- Là thuốc tổng hợp, dẫn xuất của thebaine. Buprenorphin hiệp đồng 1 phần trên receptor mu, có tác dụng giảm đau mạnh hơn morphin từ 25-50 lần.\n- Hấp thu dễ qua các đường dùng: uống, dưới lưỡi, tiêm bắp... Gắn với protein huyết tương khoảng 96%, thời gian bán thải 3 giờ.\n- Được dùng để giảm đau trên lâm sàng. Thường tiêm bắp hoặc tĩnh mạch 0,3 mg mỗi lần, ngày dùng 3-4 lần.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "**Buprenorphin**",
+      "chunk_index": 47,
+      "start_line": 417,
+      "end_line": 422,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_48",
+    "text": "# **Thuốc đối kháng với opioid**\n- Thay đổi công thức hóa học của morphin, đặc biệt ở vị trí 17 mang nhóm N-methyl, nhóm đặc hiệu kích thích receptor mu, sẽ được các chất đối kháng. Ví dụ:\n- Morphin-nalorphin\n- Levorphanol-evallorphan\n- Oxymorphone-naloxone, naltrexone\n- Các chất này đối lập được các tác dụng do morphin gây ra, chủ yếu là những dấu hiệu ức chế như giảm đau, ức chế hô hấp, an thần, sảng khoái. Thời gian tác dụng nói chung ngắn hơn morphin.\n- Nalorphin không được dùng trên lâm sàng vì ức chế hô hấp, làm chậm nhịp tim, co đồng tử, sảng khoái.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "**Thuốc đối kháng với opioid**",
+      "chunk_index": 48,
+      "start_line": 422,
+      "end_line": 430,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_49",
+    "text": "### **2.4.1.** *Naloxone* (nalonee, narcan, narcanti)\n- **2.4.1.1. Tác dụng**\n- Khác với levallorphan hoặc nalorphin, naloxone ít hoặc không có hoạt tính chủ vận. Ở người đã dùng liều lớn opioid, naloxone đối kháng phần lớn những tác dụng không mong muốn của opioid như ức chế hô hấp, an thần, gây ngủ...\n- Khi dùng, naloxone có thể gây ra hội chứng thiếu thuốc sớm ở người nghiện opioid, tuy vậy dùng liều cao sẽ ngăn chặn được triệu chứng suy hô hấp trong hội chứng này.\n- **2.4.1.2. Dược động học**\n- Mặc dù được hấp thu dễ qua đường tiêu hóa nhưng naloxone bị chuyển hóa ở gan trước khi vào vòng tuần hoàn nên liều uống phải lớn hơn nhiều so với liều tiêm. Thuốc có tác dụng nhanh (1-2 phút sau khi tiêm tĩnh mạch) thời gian tác dụng phụ thuộc vào liều và đường dùng.\n- {12}------------------------------------------------\n- Sau khi tiêm, naloxone phân bố nhanh vào các mô và dịch cơ thể. Thời gian bán thải là 60-90 phút.\n- **2.4.1.3. Tác dụng không mong muốn**\n- Tim mạch: tăng huyết áp (có khi giảm huyết áp), nhịp tim nhanh, loạn nhịp thất.\n- Thần kinh trung ương: mất ngủ, kích thích, lo âu\n- Tiêu hóa: buồn nôn, nôn\n- Nhìn mờ, ban đỏ ngoài da.\n- **2.4.1.4. Áp dụng điều trị**\n- Naloxone được dùng để điều trị ngộ độc cấp các opiate và opioid, cai nghiện opioid\n- Phải hết sức thận trọng khi dùng naloxone cho người có bệnh tim mạch, phụ nữ có thai và cho con bú.\n\nLiều lượng: người lớn: 0,4-2 mg, tiêm tĩnh mạch, 2-3 phút tiêm nhắc lại nếu cần. Tổng liều 10 mg.\n\nVì thời gian tác dụng của naloxon rất ngắn (60 - 90 phút) nên cần truyền liên tục naloxon khi bệnh nhân ngộ độc opium nặng.\n\n#### 2.4.2. Naltrexon\n\nĐối kháng với opioid mạnh hơn naloxon, thường dùng đường uống. Nồng độ tối đa trong máu đạt được sau 1-2 giờ. Thời gian bán thải là 3 giờ.\n\nNaltrexon được chuyển hóa thành 6-naltrexon (có hoạt tính sinh học yếu hơn nhưng thời gian bán thải dài hơn, khoảng 13 giờ).\n\nNaltrexon được dùng để cai nghiện opioid (uống 100 mg/ngày), cai nghiện rượu (phối hợp với disulfiram).",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "**2.4.1.** *Naloxone* (nalonee, narcan, narcanti)",
+      "chunk_index": 49,
+      "start_line": 430,
+      "end_line": 459,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_50",
+    "text": "### 2.5. Morphin nội sinh\n\nHai năm sau khi tìm ra receptor của opiat, một số công trình nghiên cứu cho thấy receptor của morphin còn có ái lực rất mạnh với một số peptid đặc hiệu sẵn có trong cơ thể động vật, những peptid này gây ra những tác dụng giống morphin.\n\nCác morfin nội được chia thành 3 họ:\n\n- Enkephalins (Met-enkephalin và Leu-enkephalin)\n- Endorphins\n- Dynorphins\n\nMỗi loại có tiền thân khác nhau và phân bố ở những vị trí khác nhau trên thần kinh trung ương.\n\nCác morfin nội sinh hoạt động như một chất dẫn truyền thần kinh, hoặc chất điều biến của dẫn truyền hoặc là hormon thần kinh. Vì thế, chúng tham gia vào các cơ chế giảm đau, các cảm giác thèm muốn (ăn uống, tình dục), các quá trình cảm xúc, tâm thần, trí nhớ.\n\n{13}------------------------------------------------\n\nỞ tuỷ sống, morfin nội sinh ức chế giải phóng chất P, là một decapeptid (10 acid amin) được giải phóng tại ngọn dây cảm giác ở sừng sau tuỷ sống. Chất P có vai trò kiểm tra đường cảm giác truyền vào và kích thích các nơron vận động của sừng trước để gây phản xạ tự vệ.\n\nCác enkephalin là pentapeptid có tác dụng giảm đau rất ngắn vì bị giáng hóa nhanh trong cơ thể nhờ các enzym: dipeptidyl amino peptidase, aminopeptidase và enkephalinase. Các endorphin có 4 loại, nhưng chỉ có beta endorphin có tác dụng giảm đau mạnh và lâu (3 - 4 giờ) vì tương đối vững bền.\n\n**3.** THUỐC GIẢM ĐAU KHÔNG PHẢI LOẠI MORPHIN: (xin xem bài thuốc hạ sốt - giảm đau- chống viêm).",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "2.5. Morphin nội sinh",
+      "chunk_index": 50,
+      "start_line": 459,
+      "end_line": 481,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_51",
+    "text": "# 4. THUỐC GIẢM ĐAU HỖ TRỢ\n\nThuốc giảm đau hỗ trợ có tác dụng hiệp đồng, làm tăng tác dụng giảm đau của các opioid và thuốc giảm đau chống viêm không steroid. Các thuốc này đặc biệt hiệu quả đối với đau do nguyên nhân thần kinh.",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "4. THUỐC GIẢM ĐAU HỖ TRỢ",
+      "chunk_index": 51,
+      "start_line": 481,
+      "end_line": 485,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_52",
+    "text": "# 4.1. Thuốc chống trầm cảm:\n\nTác dụng giảm đau không phụ thuộc vào tác dụng chống trầm cảm. Thường dùng trong các trường hợp đau kéo dài, có liên quan đến bệnh lý thần kinh.\n\nNhóm thuốc có tác dụng tốt nhất là thuốc chống trầm cảm loại ba vòng (xin xem thêm bài thuốc chống trầm cảm).",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "4.1. Thuốc chống trầm cảm:",
+      "chunk_index": 52,
+      "start_line": 485,
+      "end_line": 491,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_53",
+    "text": "# 4.2. Thuốc chống động kinh\n\nĐể giảm đau trong bệnh thần kinh do đái tháo đường, đau sau zona, đau dây thần kinh, dự phòng con đau nửa đầu (migraine) có thể dùng các thuốc: phenytoin, carbamazepin và valproat (xin xem thêm bài thuốc chữa động kinh).",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "4.2. Thuốc chống động kinh",
+      "chunk_index": 53,
+      "start_line": 491,
+      "end_line": 495,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 09 - Thuoc giam dau loai Morphin_chunk_54",
+    "text": "# 5. NGUYÊN TẮC SỬ DỤNG THUỐC GIẢM ĐAU\n\n#### 5.1. Chọn thuốc\n\nThuốc giảm đau chỉ điều trị triệu chứng, thuốc có thể che lấp các dấu hiệu của bệnh trong khi bệnh vẫn tiến triển nên phải hết sức cân nhắc khi sử dụng thuốc giảm đau. Khi lựa chọn thuốc cần chú ý đến cường độ và bản chất của đau. Tổ chức Y tế Thế giới khuyến cáo nên uống thuốc theo bác thang giảm đau:\n\n- Bậc 1 (đau nhẹ): dùng thuốc giảm đau không phải opioid như paracetamol, thuốc chống viêm không phải steroid.\n- Bậc 2 (đau vừa): phối hợp thuốc loại opioid yếu (codein, oxycodon) với paracetamol, thuốc viêm không steroid hoặc thuốc giảm đau hỗ trợ.\n- Bậc 3 (đau nặng): dùng thuốc giảm đau loại opioid mạnh: morphin, hydromorphon, methadon... phối hợp với thuốc chống viêm không steroid.\n\n#### 5.2. Đường dùng thuốc\n\nThông thường nên dùng đường uống. Tuy nhiên, trong các cơn đau nặng, cấp tính hoặc sau phẫu thuật lớn... phải dùng ngay các thuốc giảm đau mạnh loại opioid qua đường tiêm để tránh sốc và ảnh hưởng xấu của đau đến tiến triển của bệnh .",
+    "metadata": {
+      "source": "Bai 09 - Thuoc giam dau loai Morphin",
+      "title": "5. NGUYÊN TẮC SỬ DỤNG THUỐC GIẢM ĐAU",
+      "chunk_index": 54,
+      "start_line": 495,
+      "end_line": 508,
+      "method": "recipe_based"
+    }
+  }
+]

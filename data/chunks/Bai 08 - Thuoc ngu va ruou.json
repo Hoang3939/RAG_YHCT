@@ -1,0 +1,218 @@
+[
+  {
+    "id": "Bai 08 - Thuoc ngu va ruou_chunk_0",
+    "text": "# Bài 8: THUỐC NGỦ VÀ RƯỢU\n\nMỤC TIÊU HỌC TẬP: Sau khi học xong bài này, sinh viên có khả năng:\n\n- 1. Nêu được mối liên quan giữa cấu trúc hóa học và tác dụng của barbiturat.\n- 2. Trình bày được các tác dụng dược lý của barbiturat.\n- 3. Nêu được triệu chứng ngộ độc cấp và cách xử lý ngộ độc của thuốc ngủ barbiturat (phenobarbital).\n- 4. Trình bày được tác dụng, ngộ độc cấp và mạn, điều trị ngộ độc rượu ethyllic.",
+    "metadata": {
+      "source": "Bai 08 - Thuoc ngu va ruou",
+      "title": "Bài 8: THUỐC NGỦ VÀ RƯỢU",
+      "chunk_index": 0,
+      "start_line": 2,
+      "end_line": 11,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 08 - Thuoc ngu va ruou_chunk_1",
+    "text": "# 1. ĐAI CƯƠNG\n\nGiấc ngủ là nhu cầu rất cần thiết cho cơ thể. Ở những động vật bậc cao, để cho quá trình sống có thể diễn ra bình thường phải có sự luân phiên của hai trạng thái thức và ngủ.\n\nDo ức chế thần kinh trung ương, thuốc ngủ tạo một giấc ngủ gần giấc ngủ sinh lý. Khi dùng liều thấp, thuốc gây tác dụng an thần, với liều cao có thể gây mê. Thuốc có thể gây ngộ độc và chế t khi dùng ở liều rất cao.\n\nĐể chống mất ngủ, làm giảm trạng thái căng thẳng thần kinh... trước đây thường dùng barbiturat và một số thuốc ngủ khác như dẫn xuất piperidindion, carbamat, rượu, paraldehyd, dẫn xuất benzodiazepin. Ngày nay, hay dùng thuốc an thần- gây ngủ loại benzodiazepin vì ít gây quen thuốc và ít tác dụng không mong muốn.",
+    "metadata": {
+      "source": "Bai 08 - Thuoc ngu va ruou",
+      "title": "1. ĐAI CƯƠNG",
+      "chunk_index": 1,
+      "start_line": 11,
+      "end_line": 19,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 08 - Thuoc ngu va ruou_chunk_2",
+    "text": "### 2. BARBITURAT\n\nCác barbiturat đều là thuốc độc bảng B, hiện nay ít dùng.\n\n#### 2.1. Cấu trúc\n\nAcid barbituric (2, 4, 6 - trioxohexahydropyrimidin) được tạo thành từ acid malonic và ure.\n\n![](https://_page_0_Figure_16.jpeg)\n\nVì là acid mạnh, dễ bị phân ly nên acid barbituric chưa khuếch tán được qua màng sinh học và chưa có tác dụng. Khi thay H ở C<sub>5</sub> bằng các gốc R<sub>1</sub> và R<sub>2</sub>, được các barbiturat (là acid yếu, ít phân ly) có tác dụng ức chế thần kinh trung ương.\n\n#### 2.2. Liên quan giữa cấu trúc và tác dụng\n\nKhi thay đổi cấu trúc, sẽ ảnh hưởng đến độ ion hóa và khả năng tan trong lipid của thuốc, do đó mức độ khuếch tán của thuốc vào não và ái lực của thuốc đối với lipid của cơ thể cũng bị thay đổi, nên cường độ tác dụng cũng thay đổi.\n\nTác dụng sẽ rất yếu khi chỉ thay thế một H ở C<sub>5</sub>.\n\nNếu thay hai H ở C<sub>5</sub> bằng các chuỗi R<sub>1</sub> và R<sub>2</sub> sẽ tăng tác dụng gây ngủ.\n\nTác dụng ức chế thần kinh trung ương sẽ mạnh hơn khi R<sub>1</sub> và R<sub>2</sub> là chuỗi nhánh hoặc gốc carbua hydro vòng hoặc chưa no.\n\nKhi một H ở C<sub>5</sub> được thay bằng một gốc phenyl, sẽ được phenobarbital có tác dụng chống co giật.\n\nThay O ở C<sub>2</sub> bằng S, được thiobarbiturat (thiopental) gây mê nhanh và ngắn.\n\nKhi thay H ở N<sub>1</sub> hoặc N<sub>3</sub> bằng gốc methyl, ta có barbiturat ức chế thần kinh trung ương mạnh và ngắn (hexobarbital).\n\n#### 2.3. Tác dụng dược lý\n\n##### 2.3.1. Trên thần kinh\n\nBarbiturat ức chế thần kinh trung ương. Tuỳ vào liều dùng, cách dùng, tuỳ trạng thái người bệnh và tuỳ loại barbiturat mà được tác dụng an thần, gây ngủ hoặc gây mê.\n\nBarbiturat tạo ra giấc ngủ gần giống giấc ngủ sinh lý, làm cho giấc ngủ đến nhanh, giảm lượng toàn thể của giấc ngủ nghịch thường (pha ngủ nhanh, điện não đồ có sóng nhanh, ngủ rất say nhưng có hiện tượng vận động nhãn cầu nhanh nên pha này còn được gọi là pha ngủ có vận động nhãn cầu nhanh), giảm tỷ lệ của giấc ngủ nghịch thường so với giấc ngủ sinh lý.\n\nVới liều gây mê, barbiturat ức chế tủy sống, làm giảm phản xạ đa synap và có thể làm giảm áp lưc dịch não tuỷ khi dùng ở liều cao.\n\nBarbiturat (ví dụ phenobarbital) còn chống được co giật, chống động kinh, do làm giảm tính bị kích thích của vỏ não. Barbiturat đối lập với cơn co giật do strychnin, picrotoxin, cardiazol, độc tố uốn ván...\n\nCơ chế tác dụng:\n\nGiữa hành não và củ não sinh tư có hệ lưới của não giữa gồm phần trước (phần đi lên) hoạt hóa và phần sau (phần đi xuống) có tính ức chế. Barbiturat tác động bằng cách ức chế chức phận của hệ lưới mà vai trò là dẫn dắt, chọn lọc những thông tin từ ngoại biên vào vỏ não. Thuốc có thể ngăn cản xung tác thần kinh qua các trục hệ lưới - vỏ não, ngoại biên - đồi não - vỏ não, hệ lưới - cá ngưa, vỏ não - đồi não - vỏ não...\n\nBarbiturat tác dụng gián tiếp thông qua GABA, làm tăng thời lượng mở kênh Cl. Với liều cao, barbiturat tác dụng trực tiếp trên kênh Cl, giúp mở kênh, Cl tiến ào ạt vào trong tế bào thần kinh, gây ưu cực hóa. Picrotoxin đối lập với barbiturat ở kênh Cl, ức chế vận chuyển Cl, gây co giật.\n\nBarbiturat có khả năng tăng cường hoặc bắt chước tác dụng ức chế synap của GABA, tuy nhiên tính chọn lọc kém các benzodiazepin.\n\n##### 2.3.2. Trên hệ thống hô hấp\n\nDo ức chế trực tiếp trung tâm hô hấp ở hành não nên barbiturat làm giảm biên độ và tần số các nhịp thở. Liều cao, thuốc huỷ hoại trung tâm hô hấp, làm giảm đáp ứng với CO<sub>2</sub>, có thể gây nhịp thở Cheyne-Stokes.\n\nHo, hắt hơi, nấc và co thắt thanh quản là những dấu hiệu có thể gặp khi dùng barbiturat gây mê. Các barbiturat làm giảm sử dụng oxy ở não trong lúc gây mê (do ức chế hoạt động của neuron).\n\n##### 2.3.3. Trên hệ thống tuần hoàn\n\nVới liều gây ngủ barbiturat ít ảnh hưởng đến tuần hoàn. Liều gây mê, thuốc làm giảm lưu lượng tim và huyết áp. Barbiturat ức chế tim ở liều đôc.\n\n#### 2.4. Độc tính\n\nTrong bài này chúng tôi chỉ đề cập đến độc tính của phenobarbital, một barbiturat còn được dùng nhiều trên lâm sàng.\n\n##### 2.4.1. Tác dụng không mong muốn\n\nKhi dùng phenobarbital, tỉ lệ người gặp các phản ứng có hại chiếm khoảng 1%.\n\n- Toàn thân: buồn ngủ\n- Máu: có hồng cầu khổng lồ trong máu ngoại vi.\n- Thần kinh: rung giật nhãn cầu, mất điều hòa động tác, bị kích thích, lo sợ, lú lẫn (hay gặp ở người bệnh cao tuổi).\n- Da: nổi mẩn do dị ứng (hay gặp ở người bệnh trẻ tuổi). Hiếm gặp hội chứng đau khớp, rối loạn chuyển hóa porphyrin do phenobarbital.\n\n##### 2.4.2. Ngộ độc cấp\n\nNgộ độc cấp phenobarbital phần lớn do người bệnh uống thuốc với mục đích tự tử. Với liều gấp 5-10 lần liều ngủ, thuốc có thể gây nguy hiểm đến tính mạng. Tử vong thường xảy ra khi nồng độ phenobarbital trong máu cao hơn 80 microgam/ml.\n\n##### 2.4.2.1. Triệu chứng nhiễm độc\n\n- Người bệnh buồn ngủ, mất dần phản xạ. Nếu ngộ độc nặng có thể mất hết phản xạ gân xương, kể cả phản xạ giác mạc.\n- Đồng tử giãn, nhưng vẫn còn phản xạ với ánh sáng (chỉ mất nếu người bệnh ngạt thở do tụt lưỡi hoặc suy hô hấp).\n- Giãn mạch da và có thể hạ thân nhiệt (vì thuốc làm giảm chuyển hóa chung nên gây giảm sinh nhiệt).\n- Rối loạn hô hấp, nhịp thở chậm và nông, giảm lưu lượng hô hấp, giảm thông khí phế nang.\n- Rối loạn tuần hoàn: giảm huyết áp, trụy tim mạch. Cuối cùng, người bệnh bị hôn mê và chết do liệt hô hấp, phù não, suy thận cấp.",
+    "metadata": {
+      "source": "Bai 08 - Thuoc ngu va ruou",
+      "title": "2. BARBITURAT",
+      "chunk_index": 2,
+      "start_line": 19,
+      "end_line": 102,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 08 - Thuoc ngu va ruou_chunk_3",
+    "text": "### 2.4.2.2. Xử trí\n\nXử trí cấp cứu phụ thuộc vào mức độ nặng khi bệnh nhân vào viện: loại bỏ chất độc trước hay hồi sức trước.\n\n{3}------------------------------------------------\n\n- Đảm bảo thông khí: đặt ống nội khí quản, hút đờm, hô hấp nhân tạo, mở khí quản nếu có phù thiết hầu, thanh môn.\n- Hạn chế ngộ độc:\n- . Rửa dạ dày bằng dung dịch NaCl 0.9% hoặc KMnO $_4$  0.1%, ngay cả khi đã ngộ độc từ lâu vì khi ngộ độc barbiturat, nhu động dạ dày bị giảm nên thuốc ở lại lâu trong dạ dày.\n\nLấy dịch rửa dạ dày ở lần đầu để xét nghiệm độc chất.\n\n- . Uống than hoạt để tăng đào thải thuốc và rút ngắn thời gian hôn mê hoặc thuốc tẩy sorbitol 1 2 g/kg.\n- Tăng đào thải:\n- . Gây bài niệu cưỡng bức: truyền dung dịch mặn đẳng trương hoặc dung dịch glucose 5% (4 6 lít/ ngày)\n\nDùng thuốc lợi niệu thẩm thấu (truyền tĩnh mạch chậm dung dịch manitol 100 g/ lít) để tăng thải barbiturat.\n\n- . Base hoá huyết tương: truyền tĩnh mạch dung dịch base natribicarbonat 0,14% (0,5 1 lít)\n- . Lọc ngoài thận: là biện pháp thải trừ chất độc rất có hiệu quả nhưng không phải ở tuyến nào cũng có thể làm được, giá thành cao.\n- . Khi bệnh nhân ngộ độc nặng, nồng độ barbiturat trong máu cao nên chạy thận nhân tạo (phải đảm bảo huyết áp bằng truyền dịch, dopamin hay noradrenalin).\n- . Ở những bệnh nhân có tụt huyết áp, suy vành hoặc suy tim, lọc màng bụng sẽ có hiệu quả hơn thận nhân tạo.\n- Đảm bảo tuần hoàn.\n- . Hồi phục nước điện giải, thăng bằng acid base.\n- . Nếu truy mạch: chống sốc, truyền noradrenalin, plasma, máu.\n- Chống bội nhiễm, chú ý tới công tác hộ lý và chăm sóc đặc biệt trong trường hợp bệnh nhân bị hôn mê.\n\n#### 2.4.3. Ngộ độc man tính\n\nNgộ độc man tính barbiturat thường gặp ở các bệnh nhân lạm dụng thuốc dẫn đến nghiện thuốc. Biểu hiện của ngộ độc gồm các triệu chứng: co giật, hoảng loạn tinh thần, mê sảng...",
+    "metadata": {
+      "source": "Bai 08 - Thuoc ngu va ruou",
+      "title": "2.4.2.2. Xử trí",
+      "chunk_index": 3,
+      "start_line": 102,
+      "end_line": 133,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 08 - Thuoc ngu va ruou_chunk_4",
+    "text": "# 2.5. Tương tác thuốc\n\n- Barbiturat gây cảm ứng mạnh microsom gan, do đó sẽ làm giảm tác dụng của những thuốc được chuyển hóa qua microsom gan khi dùng phối hợp, ví dụ như dùng phenobarbital cùng với sulfamid chống đái tháo đường, thuốc chống thụ thai, estrogen, griseofulvin, cortisone, corticoid tổng hợp, diphenylhydantoin, dẫn xuất cumarin, aminazin, diazepam, doxycyclin, lidocain, vitamin D, digitalin...\n- Có một số thuốc có thể làm thay đổi tác dụng của barbiturat như rượu ethyllic, reserpin, aminazin, haloperidol, thuốc chống đái tháo đường, thuốc ức chế microsom gan (cimetidin, cloramphenicol...) làm tăng giấc ngủ barbiturat.\n\n{4}------------------------------------------------",
+    "metadata": {
+      "source": "Bai 08 - Thuoc ngu va ruou",
+      "title": "2.5. Tương tác thuốc",
+      "chunk_index": 4,
+      "start_line": 133,
+      "end_line": 140,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 08 - Thuoc ngu va ruou_chunk_5",
+    "text": "# 3. DẪN XUẤT BENZODIAZEPIN\n\nĐược tổng hợp từ 1956, ngày nay được dùng nhiều hơn barbiturat vì ít độc, ít tương tác với thuốc khác. Benzodiazepin có tác dụng an thần, giải lo, làm dễ ngủ, giãn cơ và chống co giật. Thường dùng để chữa mất ngủ hoặc khó đi vào giấc ngủ do ưu tư lo lắng (xem bài \"Thuốc bình thần\").",
+    "metadata": {
+      "source": "Bai 08 - Thuoc ngu va ruou",
+      "title": "3. DẪN XUẤT BENZODIAZEPIN",
+      "chunk_index": 5,
+      "start_line": 140,
+      "end_line": 144,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 08 - Thuoc ngu va ruou_chunk_6",
+    "text": "# 4. RƯỢU",
+    "metadata": {
+      "source": "Bai 08 - Thuoc ngu va ruou",
+      "title": "4. RƯỢU",
+      "chunk_index": 6,
+      "start_line": 144,
+      "end_line": 146,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 08 - Thuoc ngu va ruou_chunk_7",
+    "text": "# 4.1. Rượu ethyllic (ethanol)",
+    "metadata": {
+      "source": "Bai 08 - Thuoc ngu va ruou",
+      "title": "4.1. Rượu ethyllic (ethanol)",
+      "chunk_index": 7,
+      "start_line": 146,
+      "end_line": 148,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 08 - Thuoc ngu va ruou_chunk_8",
+    "text": "# 4.1.1. Tác dụng\n\n- Thần kinh trung ương: rượu ức chế thần kinh trung ương. Tác dụng của rượu trên thần kinh trung ương phụ thuộc vào nồng độ rượu trong máu: ở nồng độ thấp rượu có tác dụng an thần, làm giảm lo âu, ở nồng độ cao hơn rượu gây rối loạn tâm thần, mất điều hòa, không tự chủ được hành động và có thể bị hôn mê, ức chế hô hấp, nguy hiểm đến tính mạng khi nồng độ rượu trong máu quá cao.\n\nCơ chế tác dụng: Trước đây người ta cho rằng tác dụng ức chế thần kinh trung ương là do rượu làm tan rã lớp lipid của màng, nên ảnh hưởng đến hoạt động của các kênh ion và các protein tác động trên các kênh.\n\nNhững nghiên cứu gần đây cho thấy rượu làm tăng khả năng gắn của GABA trên receptor GABA<sub>A</sub>. Rượu còn tác động trên receptor NMDA glutamat (N - methyl- D- aspartat), ức chế khả năng mở kênh Ca<sup>+</sup> của glutamat.\n\n- Tại chỗ: khi bôi ngoài da rượu có tác dụng sát khuẩn, tốt nhất là rượu 70%. Rượu 90% làm đông protein ở da, làm hẹp các lỗ tiết mồ hôi, do đó rượu không thấm sâu vào trong da được.\n- Tim mạch: rượu nhẹ ít ảnh hưởng đến tim mạch. Dùng rượu mạnh trong thời gian dài có thể gây giãn cơ tim, phì đại tâm thất và xơ hóa.\n- Tiêu hóa: rượu nhẹ (dưới 10%) làm tăng tiết dịch vị, dịch vị có nhiều acid và ít pepsin, tăng nhu động ruột, tăng khả năng hấp thu thức ăn ở niêm mạc ruột. Vì vậy, dùng rượu nhẹ có điều độ sẽ làm tăng thể trọng.\n\nNgược lại, rượu 20% ức chế sự bài tiết dịch vị. Rượu mạnh (40%) gây viêm niêm mạc dạ dày (do ảnh hưởng tới lớp chất nhầy ở dạ dày), nôn, co thắt vùng hạ vị, làm giảm sự hấp thu của một số thuốc qua ruột.\n\n- Cơ trơn: do ức chế trung tâm vận mạch nên rượu gây giãn mạch. Tác dụng giãn mạch của rượu còn do khả năng làm giãn cơ trơn của acetaldehyd (chất chuyển hóa của rượu). Do đó, người ngộ độc rượu dễ bị hạ thân nhiệt và khi gặp lạnh dễ bị chết cóng.\n\nRượu còn làm giãn cơ tử cung.\n\n#### 4.1.2. Dược đông học\n\nRượu hấp thu nhanh qua đường tiêu hóa. Sau khi uống 30 phút, rượu đạt nồng độ tối đa trong máu. Thức ăn làm giảm hấp thu rượu.\n\nSau khi hấp thu, rượu được phân phối nhanh vào các tổ chức và dịch của cơ thể (qua được rau thai). Nồng độ rượu trong tổ chức tương đương với nồng độ trong máu.\n\nTrên 90% rượu được oxy hóa ở gan, phần còn lại được thải trừ nguyên vẹn qua phổi và thận. Có 2 con đường để chuyển hóa rượu thành acetaldehyd.\n\n- Chuyển hóa qua alcool dehydrogenase (ADH): (là con đường chính). ADH là một enzym chứa kẽm, có nhiều ở gan. Người ta còn tìm thấy ADH ở não và dạ dày. ADH chuyển rượu thành acetaldehyd với sự tham gia của NAD<sup>+</sup> (nicotinamid adenin dinucleotid).\n- Chuyển hóa qua hệ microsomal ethanol oxidizing system (MEOS) khi nồng độ rượu trong máu trên 100 mg/ dL (22 mmol/ L), rượu được chuyển hóa qua hệ MEOS. Ở những người nghiện rượu, hoạt tính của các enzym tăng lên, làm tăng chuyển hóa của chính rượu và một số thuốc được chuyển hóa qua hệ này như phenobarbital, meprobamat, carbamazepin, diphenylhydantoin...",
+    "metadata": {
+      "source": "Bai 08 - Thuoc ngu va ruou",
+      "title": "4.1.1. Tác dụng",
+      "chunk_index": 8,
+      "start_line": 148,
+      "end_line": 177,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 08 - Thuoc ngu va ruou_chunk_9",
+    "text": "# 4.1.3. Úng dụng của rượu\n\n- Ngoài da: dùng để sát khuẩn\n- Giảm đau: có thể tiêm rươu vào dây thần kinh bị viêm để giảm đau.",
+    "metadata": {
+      "source": "Bai 08 - Thuoc ngu va ruou",
+      "title": "4.1.3. Úng dụng của rượu",
+      "chunk_index": 9,
+      "start_line": 177,
+      "end_line": 182,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 08 - Thuoc ngu va ruou_chunk_10",
+    "text": "# 4.1.4. Ngô đôc man\n\nỞ những người dùng rượu lâu dài, một số cơ quan như gan, thần kinh, dạ dày, tim mạch... sẽ bị tổn thương.\n\n- Gan dễ bị viêm, nhiễm mỡ gan, xơ gan. Phụ nữ dễ nhạy cảm với độc tính của rượu hơn nam giới.\n- Rượu làm tăng sự bài tiết dịch vị, dịch tụy, ảnh hưởng tới lớp chất nhày ở niêm mạc dẫn tới viêm da dày.\n\nNgười nghiện rượu hay bị tiêu chảy (rượu gây thương tổn ruột non), chán ăn, gầy yếu và thiếu máu.\n\n- Viêm dây thần kinh, rối loạn tâm thần, co giật, giảm khả năng làm việc trí óc, mê sảng... thường gặp ở người nghiện rượu.\n- Uống rượu mạnh và kéo dài, cơ tim dễ bị tổn thương và xơ hóa. 5% người nghiện rượu bị tăng huyết áp.\n- Rượu có ảnh hưởng tới hệ thống miễn dịch (thay đổi sự hóa ứng động bạch cầu, số lượng tế bào limpho T, hoạt tính của NK (natural killer cell) do đó người nghiện rượu dễ mắc các bệnh nhiễm khuẩn như viêm phổi, lao...\n\nKhả năng bị ung thư miệng, thực quản, thanh quản và gan ở người nghiện rượu thường cao hơn người bình thường.",
+    "metadata": {
+      "source": "Bai 08 - Thuoc ngu va ruou",
+      "title": "4.1.4. Ngô đôc man",
+      "chunk_index": 10,
+      "start_line": 182,
+      "end_line": 197,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 08 - Thuoc ngu va ruou_chunk_11",
+    "text": "# 4.1.5. Điều trị ngô độc",
+    "metadata": {
+      "source": "Bai 08 - Thuoc ngu va ruou",
+      "title": "4.1.5. Điều trị ngô độc",
+      "chunk_index": 11,
+      "start_line": 197,
+      "end_line": 199,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 08 - Thuoc ngu va ruou_chunk_12",
+    "text": "## 4.1.5.1. Ngô độc cấp\n\n- Rửa dạ dày nếu bệnh nhân mới bị ngộ độc\n- Đảm bảo thông khí để tránh suy hô hấp\n- Giải quyết tình trạng hạ đường máu, tăng ceton máu bằng truyền glucose.\n- Bệnh nhân nôn nhiều, có thể dùng thêm kali (nếu chức năng thận bình thường)\n- Vitamin B1 và một số vitamin khác như acid folic, vitamin B6 có thể làm giảm bớt các thương tổn thần kinh do rượu gây ra.\n\n{6}------------------------------------------------",
+    "metadata": {
+      "source": "Bai 08 - Thuoc ngu va ruou",
+      "title": "4.1.5.1. Ngô độc cấp",
+      "chunk_index": 12,
+      "start_line": 199,
+      "end_line": 209,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 08 - Thuoc ngu va ruou_chunk_13",
+    "text": "### 4.1.5.2. Ngô độc mạn tính\n\nDùng disulfiram để chữa nghiện rượu\n\nDisulfiram (tetraethylthiuram) ức chế aldehyde dehydrogenase, làm tăng nồng độ acetaldehyde (gấp 5 đến 10 lần) nên gây độc.\n\nSau khi uống, khoảng 80% disulfiram được hấp thu nhanh qua đường tiêu hóa nhưng nồng độ thuốc trong máu thấp vì disulfiram bị chuyển hóa thành diethyldithiocarbamate (chất chuyển hóa còn tác dụng).\n\nLiều thường dùng: 250 mg/ ngày (tối đa 500 mg/ ngày) trong 1 - 2 tuần, sau đó chuyển sang liều duy trì 125 mg/ ngày (tùy thuộc vào mức độ nhạy cảm của bệnh nhân).\n\nSau khi dùng disulfiram 1 giờ, người nghiện uống rượu sẽ bị đỏ bừng mặt, nhức đầu dữ dội, buồn nôn, vã mồ hôi, tụt huyết áp và bối rối. Các dấu hiệu này có thể kéo dài từ 30 phút đến vài giờ, sau đó bệnh nhân ngủ thiếp đi.\n\nMột số thuốc như metronidazol, cephalosporin, sulfamid chống đái tháo đường, khi phối hợp với rượu ethyllic cũng gây những phản ứng như ở disulfiram.\n\nCác nghiên cứu gần đây cho thấy có thể phối hợp Naltrexon (chất đối kháng trên receptor opioid) với disulfiram để chữa nghiện rượu. Sự phối hợp này sẽ làm giảm được độc tính của thuốc đối với gan. Naltrexon được dùng 50 mg/lần/ ngày.",
+    "metadata": {
+      "source": "Bai 08 - Thuoc ngu va ruou",
+      "title": "4.1.5.2. Ngô độc mạn tính",
+      "chunk_index": 13,
+      "start_line": 209,
+      "end_line": 225,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 08 - Thuoc ngu va ruou_chunk_14",
+    "text": "## 4.1.6. Tương tác thuốc\n\n- Các thuốc an thần, thuốc ngủ, chống co giật, thuốc ức chế tâm thần, thuốc giảm đau loại opioid làm tăng tác dụng của rượu trên thần kinh trung ương.\n- Rượu làm tăng tác dụng phụ trên đường tiêu hóa như viêm, loét, chảy máu của các thuốc chống viêm phi steroid (aspirin...), uống rượu cùng với paracetamol làm tăng nguy cơ viêm gan.\n- Khi uống kéo dài, rượu gây cảm ứng một số enzym chuyển hóa thuốc ở microsom gan, làm tăng chuyển hóa và giảm hiệu quả điều trị của một số thuốc: sulfamid hạ đường huyết, thuốc chống đông máu loại cumarin, meprobamat, diphenylhydantoin, carbamazepin...\n- Do tác dụng giãn mạch ngoại vi của rượu, nếu uống đồng thời với các thuốc chống tăng huyết áp, có thể có nguy cơ gây tụt huyết áp đột ngột quá mức cần thiết.\n- Các thuốc hạ đường huyết nhóm biguanid có thể gây tăng acid lactic máu nếu uống nhiều rượu trong thời gian điều trị.",
+    "metadata": {
+      "source": "Bai 08 - Thuoc ngu va ruou",
+      "title": "4.1.6. Tương tác thuốc",
+      "chunk_index": 14,
+      "start_line": 225,
+      "end_line": 233,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 08 - Thuoc ngu va ruou_chunk_15",
+    "text": "### 4.2. Methanol (ruou methylic)\n\nLoại rượu này dùng trong công nghiệp, không dùng trong y tế vì độc. Trong cơ thể, dưới sự xúc tác của alcool dehydrogenase, methanol được oxy hóa thành formaldehyde rất độc (gây đau đầu, buồn nôn, nôn, da lạnh, hemoglobin niệu và có thể dẫn đến mù nế u không được điều trị kịp thời).\n\nAlcohol -\n\n$$CH_3OH$$\n  $\\longrightarrow$   $H_2CO$   $\\longrightarrow$   $HCOO^ \\longrightarrow$   $CO_2 + H_2O$  methanol dehydrogenase formaldehyde formate",
+    "metadata": {
+      "source": "Bai 08 - Thuoc ngu va ruou",
+      "title": "4.2. Methanol (ruou methylic)",
+      "chunk_index": 15,
+      "start_line": 233,
+      "end_line": 242,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 08 - Thuoc ngu va ruou_chunk_16",
+    "text": "# DƯỢC LÝ HỌC 2007 - ĐẠI HỌC Y HÀ NỘI\n\n(SÁCH DÙNG CHO SINH VIÊN HỆ BÁ C SĨ ĐA KHOA)\n\nĐược sử dụng nhiều trong công nghiệp, trong máy điều khí của xe ô tô... Không dùng trong y tế. Khi ngộ độc, ethylenglycol có thể gây acid chuyển hóa và suy thận (do lắng đọng các tinh thể oxalat ở ống thận).",
+    "metadata": {
+      "source": "Bai 08 - Thuoc ngu va ruou",
+      "title": "DƯỢC LÝ HỌC 2007 - ĐẠI HỌC Y HÀ NỘI",
+      "chunk_index": 16,
+      "start_line": 242,
+      "end_line": 248,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 08 - Thuoc ngu va ruou_chunk_17",
+    "text": "# CÂU HỎI TỰ LƯỢNG GIÁ\n\n- 1. Phân tích cấu trúc hóa học và các đặc tính lý hóa của các barbiturat.\n- 2. Phân tích mối liên quan giữa cấu trúc hóa học và tác dụng dược lý của barbiturat.\n- 3. Trình bày các tác dụng dược lý của thuốc ngủ barbiturat.\n- 4. Trình bày các tác dụng không mong muốn của phenobarbital.\n- 5. Trình bày triệu chứng ngộ độc cấp và cách xử trí ngộ độc phenobarbital.\n- 6. Trình bày các tác dụng dược lý của rượu ethyllic.\n- 7. Trình bày triệu chứng ngộ độc và cách xử trí ngộ độc rượu ethyllic.\n- 8. Trình bày các tương tác của rượu ethyllic với các thuốc khác.",
+    "metadata": {
+      "source": "Bai 08 - Thuoc ngu va ruou",
+      "title": "CÂU HỎI TỰ LƯỢNG GIÁ",
+      "chunk_index": 17,
+      "start_line": 248,
+      "end_line": 258,
+      "method": "recipe_based"
+    }
+  }
+]

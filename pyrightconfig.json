@@ -1,0 +1,12 @@
+{
+  "pythonVersion": "3.10",
+  "pythonPlatform": "Windows",
+  "venvPath": "C:\\Users\\Admin\\anaconda3",
+  "executionEnvironments": [
+    {
+      "root": "src"
+    }
+  ],
+  "reportMissingImports": "none",
+  "reportMissingModuleSource": "none"
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_0",
+    "text": "# Bài 20: THUỐC CHỐNG AMÍP - TRICHOMONAS\n\nMỤC TIÊU HỌC TẬP: Sau khi học xong bài này, sinh viên có khả năng:\n\n- 1. Trình bày được tác dụng, cơ chế tác dụng của các thuốc chống amíp.\n- 2. Trình bày được tác dụng không mong muốn và áp dụng điều trị của các thuốc chống amíp.\n\n#### 1. THUỐC CHỐNG AMIP\n\nAmíp ký sinh ở người có nhiều loài, nhưng chỉ có Entamoeba histolytica là loài duy nhất thực sự gây bệnh cho người. Amíp có thể gây bệnh ở ruột (lỵ amíp, viêm đại tràng mạn tính do amip) hoặc ở các mô khác (áp xe gan, amip ở phổi, não, da...)\n\nNgười nhiễm E. histolytica là do ăn phải bào nang. Bào nang nhiễm vào người qua đường tiêu hóa bằng nhiều cách: thức ăn, nước uống hoặc do ruồi, gián vận chuyển mầm bệnh ... Các bệnh do amíp chủ yếu là điều trị nội khoa, nếu điều trị không triệt để , bệnh dễ trở thành mạn tính. Thể bào nang (thể kén) là thể bảo vệ và phát tán amíp nên rất nguy hiểm vì dễ lan truyền bệnh (bào nang được thải ra theo phân và có thể sống nhiều ngày trong nước). Amíp ở thể bào nang khi gặp điều kiện thuận lợi sẽ chuyển sang thể hoạt động",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "Bài 20: THUỐC CHỐNG AMÍP - TRICHOMONAS",
+      "chunk_index": 0,
+      "start_line": 2,
+      "end_line": 15,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_1",
+    "text": "### 1.1. Thuốc diệt amip ở mô\n\nCác thuốc này rất có hiệu quả đối với các thể ăn hồng cầu của amíp.",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "1.1. Thuốc diệt amip ở mô",
+      "chunk_index": 1,
+      "start_line": 15,
+      "end_line": 19,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_2",
+    "text": "### 1.1.1. Emetin hydroclorid\n\nLà alcaloid của cây Ipeca.\n\nVì có nhiều độc tính nên hiện nay rất ít dùng",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "1.1.1. Emetin hydroclorid",
+      "chunk_index": 2,
+      "start_line": 19,
+      "end_line": 25,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_3",
+    "text": "## 1.1.2. Dehydroemetin (Dametin, Mebadin)\n\nLà dẫn xuất tổng hợp của emetin, có tác dụng được lý tưởng tương tự nhưng ít độc hơn emetin.",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "1.1.2. Dehydroemetin (Dametin, Mebadin)",
+      "chunk_index": 3,
+      "start_line": 25,
+      "end_line": 29,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_4",
+    "text": "## 1.1.2.1. Tác dụng\n\nThuốc có tác dụng diệt amíp ở trong các mô, ít có tác dụng trên amíp ở ruột.\n\nDehydroemetin có tác dụng diệt amíp trực tiếp do cản trở sự chuyển dịch phân tử ARN thông tin dọc theo ribosom nên ức chế không phục hồi sự tổng hợp protein của amíp.",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "1.1.2.1. Tác dụng",
+      "chunk_index": 4,
+      "start_line": 29,
+      "end_line": 35,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_5",
+    "text": "## 1.1.2.2. Dược động học\n\nThuốc hấp thu kém qua đường tiêu hóa. Sau khi tiêm bắp dehydroemetin được phân bố vào nhiều mô, tích luỹ ở gan, phổi, lách và thận.\n\nDehydroemetin thải trừ qua nước tiểu nhanh hơn emetin nên ít tích luỹ hơn và do đó ít độc hơn emetin.\n\n{1}------------------------------------------------\n\n#### 1.1.2.3. Tác dụng không mong muốn\n\nTác dụng không mong muốn của thuốc cũng tương tự như khi dùng emetin nhưng nhẹ và ít gặp hơn.\n\n- Các phản ứng tại chỗ: tại vùng tiêm thường bị đau, dễ tạo thành áp xe vô trùng. Có thể gặp ban kiểu eczema.\n- Tác dụng trên thần kinh cơ: thường gặp mệt mỏi và đau cơ, đặc biệt ở chân tay và cổ. Các triệu chứng này phụ thuộc vào liều dùng và là dấu hiệu báo trước độc tính trên tim.\n- Tác dụng trên tim: hạ huyết áp, đau vùng trước tim, nhịp tim nhanh và loạn nhịp là những biểu hiện thường gặp khi bị tổn thương tim. Những thay đổi trên điện tim (sóng T dẹt hoặc đảo ngược, kéo dài khoảng Q T) là các dấu hiệu đến sớm hơn.\n- Tác dụng trên hệ tiêu hóa: buồn nôn, nôn, đau bụng, tiêu chảy\n\nCòn có thể gặp các triệu chứng: ngứa, run, dị cảm.",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "1.1.2.2. Dược động học",
+      "chunk_index": 5,
+      "start_line": 35,
+      "end_line": 54,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_6",
+    "text": "## 1.1.2.4. Áp dụng điều trị\n\n#### Chỉ định\n\n- Lỵ amíp nặng\n- Áp xe gan do amíp\n\nChỉ nên dùng dehydroemetin khi không có các thuốc khác an toàn hơn hoặc bị chống chỉ định",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "1.1.2.4. Áp dụng điều trị",
+      "chunk_index": 6,
+      "start_line": 54,
+      "end_line": 63,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_7",
+    "text": "## Chống chỉ định\n\nPhụ nữ có thai không được dùng dehydroemetin vì thuốc độc với thai nhi.\n\nHết sức thận trọng khi dùng thuốc ở bệnh nhân có bệnh tim, thận, thần kinh cơ, thể trạng chung quá yếu hoặc trẻ em. Khi dùng dehydroemetin, người bệnh phải luôn luôn được thầy thuốc theo dõi. Phải ngừng luyện tập căng thẳng trong 4-5 tuần sau khi điều trị.",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "Chống chỉ định",
+      "chunk_index": 7,
+      "start_line": 63,
+      "end_line": 69,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_8",
+    "text": "## Liều lượng\n\n- Người lớn: 1 mg/ kg/ ngày, không dùng quá 60 mg/ ngày. Cần giảm liều ở người cao tuổi và người bị bệnh nặng (có thể giảm tới 50%). Đợt điều trị 4-6 ngày.\n- Trẻ em: 1 mg/ kg/ ngày, không dùng quá 5 ngày.\n\nThuốc nên dùng qua đường tiêm bắp sâu, không tiêm tĩnh mạch vì dễ gây độc cho tim, không dùng đường uống vì kích ứng gây nôn. Các đợt điều trị phải cách nhau ít nhất 6 tuần.\n\nTrong điều trị lỵ do amíp, dùng thêm tetracyclin để giảm nguy cơ bội nhiễm. Khi điều trị áp xe gan do amíp phải uống thêm cloroquin đồng thời hoặc ngay sau đó. Sau điều trị tất cả các bệnh nhân nên uống thêm diloxanid để loại trừ amip còn sống sót ở kết tràng, đề phòng tái phát.",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "Liều lượng",
+      "chunk_index": 8,
+      "start_line": 69,
+      "end_line": 78,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_9",
+    "text": "### 1.1.3. Metronidazol (Elyzol, Flagyl, Klion, Trichazol)\n\n{2}------------------------------------------------\n\nLà một dẫn xuất 5-nitro-imidazol, có phổ hoạt tính rộng, ít tan trong nước, không ion hóa ở pH sinh lý, khuếch tán rất nhanh qua màng sinh học.\n\n#### 1.1.3.1. Tác dụng\n\nMetronidazol có hiệu quả cao trong điều trị nhiễm amíp ngoài ruột (áp xe gan, amíp ở não, phổi-lách) và amíp ở thành ruột. Thuốc có tác dụng diệt amíp thể hoạt động nhưng ít ảnh hưởng đến thể kén.\n\nThuốc còn được dùng để điều trị trichomonas đường niệu - sinh dục, bệnh do Giardia lamblia và các vi khuẩn kỵ khí bắt buộc.\n\nCơ chế tác dụng: trong các vi khuẩn kỵ khí và động vật nguyên sinh (đơn bào), nhóm 5-nitro của thuốc bị khử thành các chất trung gian độc với tế bào. Các chất này liên kết với cấu trúc xoắn của phân tử DNA, làm vỡ các sợi DNA và cuối cùng làm tế bào chết.\n\nQuá trình khử nhóm 5-nitro của thuốc có sự tham gia \"tích cực\" của ferredoxin - một protein xúc tác có nhiều trong các vi khuẩn và đơn bào nhạy cảm với thuốc. Một số nghiên cứu cho thấy, các chủng kháng metronidazol có chứa ít ferredoxin.\n\nHay gặp các rối loạn ở đường tiêu hóa: buồn nôn, chán ăn, khô miệng, lưỡi có vị kim loại, đau vùng thượng vị và các triệu chứng trên hệ thần kinh trung ương: đau đầu, chóng mặt, buồn ngủ.\n\nCó thể gặp tiêu chảy, viêm miệng, phồng rộp da, phát ban, ngứa, dị cảm.\n\nKhi dùng liều cao, kéo dài, thuốc có thể gây co giật, rối loạn tâm thần, viêm đa dây thần kinh ngoại biên, viêm tụy.\n\nNước tiểu có màu nâu xẫm do chất chuyển hóa của thuốc",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "1.1.3. Metronidazol (Elyzol, Flagyl, Klion, Trichazol)",
+      "chunk_index": 9,
+      "start_line": 78,
+      "end_line": 102,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_10",
+    "text": "## 1.1.3.4. Áp dụng điều trị",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "1.1.3.4. Áp dụng điều trị",
+      "chunk_index": 10,
+      "start_line": 102,
+      "end_line": 104,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_11",
+    "text": "## Chỉ định\n\n- Ly amip cấp ở ruột\n\n{3}------------------------------------------------\n\n- Áp xe gan do amip, amip trong các mô\n- Nhiễm trichomonas vaginalis: cần điều trị cho cả vợ và chồng.\n- Bệnh do Giardia Lamblia\n- Nhiễm khuẩn kỵ khí; viêm màng trong tim, nhiễm khuẩn toàn thân, áp xe não, viêm màng não có mủ, viêm loét lợi cấp, viêm quanh thân răng...\n\n#### Chống chỉ định\n\nKhông nên dùng Metronidazol cho phụ nữ có thai (đặc biệt trong 3 tháng đầu), phụ nữ cho con bú, người có tiền sử quá mẫn với thuốc.\n\nCần thận trọng khi dùng thuốc ở bệnh nhân có tiền sử rối loạn thể tạng máu, bệnh ở hệ thống thần kinh trung ương. Phải giảm liều ở người bị suy gan nặng.",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "Chỉ định",
+      "chunk_index": 11,
+      "start_line": 104,
+      "end_line": 121,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_12",
+    "text": "## Liều lượng\n\n**Metronidazol** có thể uống dưới dạng viên nén (250 mg, 500 mg) hoặc dung dịch treo metronidazol benzoat. Trường hợp bệnh nhân không uống được, có thể truyền tĩnh mạch (dung dịch 5 mg/ mL), tốc độ truyền 5 mL/ phút.\n\n- Điều trị ly amip cấp: có thể dùng đơn độc hoặc tốt hơn nên phối hợp với iodoquinol hoặc với diloxanid furoat. Liều thường dùng cho người lớn là 750 mg, ngày uống 3 lần trong 5- 10 ngày, uống sau bữa ăn.\n- Áp xe gan do amip: người lớn uống 500-750 mg/ lần, ngày 3 lần trong 5-10 ngày. Đối với trẻ em liều thường dùng là 30-40 mg/ kg/ 24 giờ, chia làm 3 lần, uống liền 5-10 ngày.\n- Bệnh do Giardia:\n- . Người lớn: uống 250 mg, ngày 3 lần, trong 5-7 ngày hoặc uống 1 lần 2g/ ngày, trong 3 ngày.\n- . Trẻ em: uống 15 mg/kg/ngày, chia làm 3 lần, trong 5-10 ngày.\n\n**Tinidazol** (Fasigyne): viên nén 500 mg. Là dẫn xuất thế của imidazol ($C_8H_{13}N_3O_4$). Tác dụng và cơ chế tác dụng tương tự metronidazol, chỉ khác nhau về dược động học: hấp thu nhanh và hoàn toàn qua đường tiêu hóa, nồng độ tối đa trong máu đạt được sau 2 giờ, t/2 = 12-14 giờ, gắn vào protein huyết tương 8-12%, thấm vào mọi mô, thải trừ chủ yếu qua thận, phần nhỏ qua phân (tỷ lệ 5:1).\n\nLiều lượng: liều duy nhất 2g. Hoặc điều trị các nhiễm khuẩn kỵ khí dùng ngày đầu 2g; ngày sau 1g (hoặc 500 mg × 2 lần) trong 5-6 ngày.",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "Liều lượng",
+      "chunk_index": 12,
+      "start_line": 121,
+      "end_line": 135,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_13",
+    "text": "### 1.1.3.5. Tương tác thuốc\n\nMetronidazol làm tăng tác dụng chống đông máu của các thuốc kháng vitamin K, có thể gây chảy máu nếu dùng đồng thời metronidazol với warfarin.\n\n{4}------------------------------------------------\n\nPhenobarbital và các thuốc gây cảm ứng microsom gan làm tăng chuyển hóa metronidazol nên metronidazol thải trừ nhanh hơn.\n\nMetronidazol có tác dụng kiểu disulfiram (cai rượu) vì vậy, không nên uống rượu trong thời gian dùng thuốc để tránh tác dụng độc trên thần kinh: đau đầu, buồn nôn, nôn, chóng mặt, rối loạn tâm thần, lú lẫn...",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "1.1.3.5. Tương tác thuốc",
+      "chunk_index": 13,
+      "start_line": 135,
+      "end_line": 145,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_14",
+    "text": "### **1.2. Thuốc diệt amip trong lòng ruột** (diệt amip do tiếp xúc)\n\nThuốc tập trung ở trong lòng ruột và có tác dụng với thể minuta (sống hoại sinh trong lòng ruột) và bào nang (thể kén).\n\n#### 1.2.1. Diloxanid (Furamid)\n\nDiloxanid Furoat là dẫn xuất dicloro acetamid có tác dụng chủ yếu với amip trong lòng ruột.",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "**1.2. Thuốc diệt amip trong lòng ruột** (diệt amip do tiếp xúc)",
+      "chunk_index": 14,
+      "start_line": 145,
+      "end_line": 153,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_15",
+    "text": "### 1.2.1.1. Tác dụng\n\nThuốc có tác dụng diệt trực tiếp amip trong lòng ruột nên được dùng để điều trị các bệnh amip ở ruột.\n\nDiloxanid có hiệu lực cao đối với bào nang amip. Không có tác dụng đối với amip ở trong các tổ chức.\n\nCơ chế tác dụng của thuốc chưa được sáng tỏ. Diloxanid có cấu trúc gần giống cloramphenicol (đều là dẫn xuất dicloro acetamid) nên thuốc có thể ức chế sự tổng hợp protein của vi sinh vật.\n\n#### 1.2.1.2. Dược động học\n\nNhững nghiên cứu trên động vật cho thấy diloxanid hấp thu rất chậm nên nồng độ thuốc ở trong ruột khá cao. Tại ruột thuốc (Diloxanid furoat) bị thuỷ phân thành diloxanid và acid furoic. Lượng thuốc đã hấp thu được thải trừ trên 50% qua thận dưới dạng glucuronid trong 6 giờ đầu tiên. Dưới 10% liều dùng thải trừ qua phân.",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "1.2.1.1. Tác dụng",
+      "chunk_index": 15,
+      "start_line": 153,
+      "end_line": 165,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_16",
+    "text": "## 1.2.1.3. Tác dụng không mong muốn\n\nThuốc dung nạp tốt ngay cả khi dùng liều cao. Diloxanid ít gây các phản ứng có hại nghiêm trọng.\n\nHay gặp các rối loạn trên đường tiêu hóa: chướng bụng (87%), chán ăn (3%), nôn (6%), tiêu chảy (2%), co cứng bụng (2%).\n\nÍt gặp các triệu chứng trên hệ thần kinh trung ương: nhức đầu, ngủ lịm, chóng mặt, hoa mắt, nhìn đôi, dị cảm...\n\nKhi dùng liều cao và kéo dài, iodoquinol có thể gây những phản ứng có hại trên hệ thần kinh trung ương. Thuốc dễ gây phản ứng ở trẻ em hơn ở người lớn.\n\nVới liều điều trị, iodoquinol có thể gây một số tác dụng không mong muốn nhẹ và thoáng qua như: buồn nôn, nôn, tiêu chảy (thường hết sau vài ngày), chán ăn, viêm dạ dày, khó chịu vùng bụng, đau đầu, ban đỏ, ngứa...",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "1.2.1.3. Tác dụng không mong muốn",
+      "chunk_index": 16,
+      "start_line": 165,
+      "end_line": 177,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_17",
+    "text": "## 1.2.2.4. Áp dụng điều trị",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "1.2.2.4. Áp dụng điều trị",
+      "chunk_index": 17,
+      "start_line": 177,
+      "end_line": 179,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_18",
+    "text": "## Chỉ định\n\nPhối hợp để điều trị các trường hợp nhiễm amip ở ruột (thể nhẹ và trung bình)",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "Chỉ định",
+      "chunk_index": 18,
+      "start_line": 179,
+      "end_line": 183,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_19",
+    "text": "### Chống chỉ định\n\nKhông nên dùng thuốc cho những người có bệnh tuyến giáp, dị ứng với iod, phụ nữ có thai, trẻ em dưới 2 tuổi.",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "Chống chỉ định",
+      "chunk_index": 19,
+      "start_line": 183,
+      "end_line": 187,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_20",
+    "text": "### Liều lượng\n\nUống 650 mg/ lần, ngày 3 lần, trong 10 - 20 ngày. Nên uống thuốc sau bữa ăn.",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "Liều lượng",
+      "chunk_index": 20,
+      "start_line": 187,
+      "end_line": 191,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_21",
+    "text": "## 2. THUỐC DIỆT TRICHOMONAS\n\nTrichomonas ký sinh ở người có 3 loại:\n\nTrichomonas hominis (Trichomonas intestinalis)\n\nTrichomonas bucalis (Trichomonas tenax)\n\nTrichomonas vaginalis\n\nTrichomonas vaginalis ký sinh chủ yếu ở âm đạo, trong nước tiết âm đạo, ở các nếp nhăn của da ở bộ phận sinh dục người. Khi ký sinh ở âm đạo, Trichomonas chuyển pH từ acid sang base, nên tạo điều kiện cho vi khuẩn trong âm đạo sinh sản, gây viêm âm đạo cấp và mạn tính.\n\nThuốc diệt T.vaginalis gồm có các dẫn xuất của 5-nitroimidazol như metronidazol (Flagyl), tinidazol (Fasigyn), ornidazol (Tibéral, Secnidazol, Flagentyl), nimorazol... (xin xem bài kháng sinh)\n\nTrong điều trị bệnh do Trichomonas cần đảm bảo các nguyên tắc sau:\n\n- Vệ sinh bộ phận sinh dục thường xuyên là rất cần thiết vì tăng cường vệ sinh sẽ giảm mức độ viêm nhiễm của bộ phận sinh dục\n- Điều trị cho cả vợ và chồng (vì đây là một bệnh lây truyền từ vợ sang chồng và ngược lại)\n- Trong thời gian đang điều trị không được giao hợp để bệnh khỏi truyền từ vợ sang chồng hoặc ngược lại.\n- Phải phối hợp diệt Trichomonas với diệt vi khuẩn và nấm men (Candida albicans) vì thuốc không diệt trực khuẩn Döderlein (là vật chủ bình thường và cần của âm đạo), không tác động với Candida albicans. Vì vậy, nên dùng kèm axit boric trong điều trị Trichomonas để chống sự phát triển của nấm men và phối hợp với kháng sinh diệt vi khuẩn.\n\nLiều lượng: uống 1 liều duy nhất 2 g hoặc dùng 7 ngày, mỗi ngày 3 lần, mỗi lần 250 mg.",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "2. THUỐC DIỆT TRICHOMONAS",
+      "chunk_index": 21,
+      "start_line": 191,
+      "end_line": 214,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_22",
+    "text": "## CÂU HỎI TỰ LƯỢNG GIÁ\n\n- 1. Trình bày tác dụng, cơ chế tác dụng, tác dụng không mong muốn của dehydroemetin.\n- 2. Trình bày áp dụng điều trị của dehydroemetin.\n- 3. Trình bày tác dụng, cơ chế tác dụng, tác dụng không mong muốn của metronidazol.\n- 4. Trình bày chỉ định, chống chỉ định và cách dùng metronidazol.\n\n{7}------------------------------------------------",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "CÂU HỎI TỰ LƯỢNG GIÁ",
+      "chunk_index": 22,
+      "start_line": 214,
+      "end_line": 223,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_23",
+    "text": "## DƯỢC LÝ HỌC 2007 - ĐẠI HỌC Y HÀ NỘI SÁCH DÙNG CHO SINH VIÊN HỆ BÁC SĨ ĐA KHOA",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "DƯỢC LÝ HỌC 2007 - ĐẠI HỌC Y HÀ NỘI SÁCH DÙNG CHO SINH VIÊN HỆ BÁC SĨ ĐA KHOA",
+      "chunk_index": 23,
+      "start_line": 223,
+      "end_line": 225,
+      "method": "recipe_based"
+    }
+  },
+  {
+    "id": "Bai 20 - Thuoc chong amip va trichomonas_chunk_24",
+    "text": "5. Trình bày tác dụng, tác dụng không mong muốn và áp dụng điều trị của diloxanid.\n\nTrình bày tác dụng, tác dụng không mong muốn và áp dụng điều trị của iodoquinol.",
+    "metadata": {
+      "source": "Bai 20 - Thuoc chong amip va trichomonas",
+      "title": "5. Trình bày tác dụng, tác dụng không mong muốn và áp dụng điều trị của diloxanid.",
+      "chunk_index": 24,
+      "start_line": 225,
+      "end_line": 228,
+      "method": "recipe_based"
+    }
+  }
+]
